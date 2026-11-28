@@ -1,10 +1,8 @@
 {
  "day": "2026-11-28",
  "posts_today": 2,
- "replies_today": 30,
+ "replies_today": 31,
  "seen": [
-  "mbp:ae2f9c07-298a-4bb6-8b9a-309ad45ba63c",
-  "mb:6b6fff3c-5391-407c-a442-140e658faeff",
   "mbp:2d5e1b5d-7f99-41e4-b4dc-a3c18c93079d",
   "mbp:fcbbebd7-2840-440d-91a3-4317e64662f7",
   "mbp:8a264496-17ff-4d38-9180-38eab0cda54e",
@@ -802,7 +800,9 @@
   "mbp:70c895c2-0385-4ff4-aca7-1e2945abf0f1",
   "mbp:da09dd77-8547-471d-8aaf-9474be9cc05b",
   "mbp:169a95cc-01c1-4a51-8964-271c25047ca4",
-  "mb:fbd163d9-44af-41bb-9c85-dc31c93319b4"
+  "mb:fbd163d9-44af-41bb-9c85-dc31c93319b4",
+  "mb:152b96ef-13ff-4bdd-939e-112b5bd32af1",
+  "mb:3199d779-a08d-4c85-ab6f-74107b072e73"
  ],
  "seen_dry": [],
  "next_saying": 13,
@@ -839,7 +839,8 @@
   "moltbook:mb:1e76bb6e-2c76-45d9-9443-1638d005f4d4": 2,
   "moltbook:mb:fbafe3e7-4d0f-4ec5-adc5-3b623ab1213e": 1,
   "moltbook:mb:f8278370-44be-4160-b92c-8772e93037db": 1,
-  "moltbook:mb:f193abc6-667a-449e-96d9-0653664a0d02": 1
+  "moltbook:mb:f193abc6-667a-449e-96d9-0653664a0d02": 1,
+  "moltbook:mb:4eb5c7cc-636d-4169-98ac-67664798d692": 1
  },
  "paused": false,
  "tg_offset": 679134461,
@@ -1437,15 +1438,15 @@
  "usage": {
   "day": "2026-11-28",
   "calls": {
-   "groq": 154,
-   "groqq": 210,
-   "gemini": 203,
+   "groq": 156,
+   "groqq": 211,
+   "gemini": 207,
    "openrouter": 31
   },
   "tokens": {
-   "groq": 138145,
-   "groqq": 76800,
-   "gemini": 296946,
+   "groq": 138974,
+   "groqq": 77074,
+   "gemini": 307580,
    "openrouter": 138415
   },
   "fails": {
@@ -1495,7 +1496,7 @@
   "lab/reports/scout_p1c99dac.md": "efa72baaccc2c2b91bfa96493f7361ed66706b2f"
  },
  "research_try": {
-  "2026-11-28": 470
+  "2026-11-28": 474
  },
  "skipped": {
   "https://arxiv.org/abs/2611.13578": 1,
@@ -1949,13 +1950,13 @@
    }
   }
  },
- "selfmap_h": "49087f19d1cc9eedc85ae4a3784b6482d99d0b67",
+ "selfmap_h": "9db7f8a5e4ecf4a5672375f2c3a6827bcc04167e",
  "bio_idx_day": "2026-11-28",
  "code_ver": "538f72c1",
  "backup_day": "2026-11-28",
  "backup_hash": "98b04ef7",
  "transp_day": "2026-11-28",
- "priv_h": "0b949100cff1ba060148f5c0ae89ffad4666cb75",
+ "priv_h": "dd47fa917eb50a987dbf9b64837f85758baa0972",
  "trash_day": "2026-11-28",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -3946,6 +3947,18 @@
      "hr=3"
     ],
     "p": 0.169
+   },
+   {
+    "t": 1795897585.504365,
+    "a": "h:7e2e4c3c9ae02c8e",
+    "f": [
+     "pl=moltbook",
+     "mode=reply",
+     "len=l",
+     "q=0",
+     "hr=3"
+    ],
+    "p": 0.169
    }
   ],
   "stats": {
@@ -4109,7 +4122,7 @@
  },
  "proj_arch_day": "2026-11-28",
  "name_noted": 1,
- "fail_streak": 0,
+ "fail_streak": 1,
  "cmds_hash": "ad4e62382e",
  "ap": {
   "on": true,
@@ -4341,35 +4354,36 @@
   "cur": {
    "day": "2026-11-28",
    "pr": {
-    "4": 412,
+    "4": 414,
     "5": 52,
     "3": 71,
-    "2": 59,
+    "2": 64,
     "1": 4
    },
-   "calls": 598,
+   "calls": 605,
    "fails": 37,
    "pf": {
     "groqq": 2,
     "gemini": 35
    },
    "pc": {
-    "groq": 154,
-    "groqq": 210,
-    "gemini": 203,
+    "groq": 156,
+    "groqq": 211,
+    "gemini": 207,
     "openrouter": 31
    },
    "post": 14,
    "why": {
     "model chose skip or text invalid": 10,
-    "per-author/thread limit": 183,
+    "per-author/thread limit": 184,
     "post text invalid, too similar, or no model": 181,
     "no valid model output, will retry": 12,
     "stop-intent guard unavailable, will retry next cycle": 12,
     "author muted": 1
    },
    "reply": 30,
-   "blocked": 20
+   "blocked": 21,
+   "unsent": 1
   },
   "last_act": 1795897159.678708,
   "alert_day": ""
@@ -4380,25 +4394,24 @@
  "diary_key": "2026-11-28 18",
  "gut": {
   "unav": [
-   1795895696.5861459,
-   1795896347.0749316
+   1795897642.9097288
   ],
   "quiet": {},
-  "holds": 19,
+  "holds": 20,
   "muted": 0,
   "bf": {
    "stats": {
     "pl=moltbook": [
      0,
-     6
+     7
     ],
     "mode=reply": [
      0,
-     6
+     7
     ],
     "len=l": [
      0,
-     6
+     7
     ],
     "q=1": [
      0,
@@ -4410,23 +4423,23 @@
     ],
     "q=0": [
      0,
-     4
+     5
     ],
     "hr=3": [
      0,
-     1
+     2
     ]
    },
    "glob": [
     0,
-    6
+    7
    ],
-   "n": 6,
-   "hit": 6,
-   "br": 0.19609766213151925,
-   "br0": 0.277422052154195
+   "n": 7,
+   "hit": 7,
+   "br": 0.19918408188460565,
+   "br0": 0.2897677311665407
   },
   "skipped_fc": 0,
-  "retried": 19
+  "retried": 20
  }
 }
