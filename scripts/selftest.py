@@ -457,4 +457,20 @@ def run(g):
         for k_, v_ in (("gut", old_g), ("gut_blk", old_b)):
             g["ST"].pop(k_, None)
             if v_ is not None: g["ST"][k_] = v_
+    # 14l: why a check gave no verdict is counted per provider (guard calls only: temperature 0)
+    old_vf = g["ST"].pop("vf", None); old_inner_f = g["_llm_before_fail"]
+    try:
+        seq_ = iter([('{"pass": true}', "groqq:qwen"), ("sorry, thinking...", "groqq:qwen"), (None, None), "HTTP", ("hello", "groq:x")])
+        def _stub(system, user, *a, **k):
+            v_ = next(seq_)
+            if v_ == "HTTP": g["usage"]()["calls"]["groq"] = g["usage"]()["calls"].get("groq", 0) + 1; return (None, None)
+            return v_
+        g["_llm_before_fail"] = _stub; c_groq = g["usage"]()["calls"].get("groq", 0)
+        g["llm"]("s", "u", temp=0); g["llm"]("s", "u", temp=0); g["llm"]("s", "u", temp=0); g["llm"]("s", "u", temp=0); g["llm"]("s", "u"); g["usage"]()["calls"]["groq"] = c_groq
+        d_ = g["ST"]["vf"][g["today"]]
+        check("why-checks-fail counters: ok, not JSON, no provider, connection failure; normal calls are ignored", (d_["n"], d_["ok"], d_["no_json"], d_["no_provider"]) == (4, 1, 1, 1) and d_["http_fail"] == 1 and d_["by"]["groqq"] == [1, 1], d_)
+        check("/gut shows the check counters", "Проверки сегодня" in g["vf_line"]())
+    finally:
+        g["_llm_before_fail"] = old_inner_f; g["ST"].pop("vf", None)
+        if old_vf is not None: g["ST"]["vf"] = old_vf
     return bad
