@@ -88,8 +88,14 @@ def gut_short():
     s = "Gut totals: %d holds, %d retried, %d authors quiet, %d forecast skips" % (g["holds"], g["retried"], g["muted"], g["skipped_fc"])
     if b["n"] >= 30: s += "; block forecast %d cases, %s than the plain average" % (b["n"], "better" if b["br"] < b["br0"] else "not better")      # said only when there is enough to say
     return s + "."
+def vf_line():
+    """Why checks fail today: no provider was allowed (budget, pause, exclusion), HTTP failures, or a reply that is not JSON (by provider: good/bad)."""
+    d = (ST.get("vf") or {}).get(today)
+    if not d or not d.get("n"): return ""
+    by = ", ".join("%s %d/%d" % (p, a, b) for p, (a, b) in sorted(d["by"].items()))
+    return "Проверки сегодня: запросов %d, вердикт получен %d, нет провайдера %d, сбой связи %d, ответ не JSON %d%s." % (d["n"], d["ok"], d["no_provider"], d["http_fail"], d["no_json"], (" (по провайдерам хороших/плохих: " + by + ")") if by else "")
 def gut_command(c, raw=None):
     try: ir = intu_report()
     except Exception: ir = ""
-    tg(gut_line() + ("\n" + ir if ir else "") + "\nЧутьё только пропускает и откладывает, ничего не отправляет. Выключить: /cfg gut 0.")
+    tg(gut_line() + ("\n" + vf_line() if vf_line() else "") + ("\n" + ir if ir else "") + "\nЧутьё только пропускает и откладывает, ничего не отправляет. Выключить: /cfg gut 0.")
 EXT_CMDS["/gut"] = gut_command

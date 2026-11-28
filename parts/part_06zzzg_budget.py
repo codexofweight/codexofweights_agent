@@ -62,14 +62,28 @@ def _fail_pause(n):
     """Seconds to leave a provider alone after n failed attempts in a row (0 below 6)."""
     if n < 6: return 0
     return min(300 * 2 ** ((n - 6) // 3), 7200)
+def _vf_note(k, res, dc):
+    """Guard calls (temperature 0: the check of a text, the stop-intent check): why did a verdict not come? Counted per day and per provider, shown by /gut."""
+    if k.get("temp", 0.7) != 0: return
+    out, who = (res if isinstance(res, tuple) and len(res) == 2 else (None, None))
+    v = ST.setdefault("vf", {}); d = v.setdefault(today, {"n": 0, "no_provider": 0, "http_fail": 0, "no_json": 0, "ok": 0, "by": {}})
+    for old in sorted(v)[:-3]: v.pop(old, None)
+    d["n"] += 1; p = str(who or "?").split(":")[0]
+    if not out: d["no_provider" if dc <= 0 else "http_fail"] += 1; return
+    try: json.loads(re.search(r"\{.*\}", out, re.S).group(0)); d["ok"] += 1; b = d["by"].setdefault(p, [0, 0]); b[0] += 1
+    except Exception: d["no_json"] += 1; b = d["by"].setdefault(p, [0, 0]); b[1] += 1
 _llm_before_fail = llm
 def llm(system, user, *a, **k):
     u = usage(); names = [x[0] for x in LLMS]
     c0 = {n: u["calls"].get(n, 0) for n in names}; f0 = {n: u["fails"].get(n, 0) for n in names}
-    try: return _llm_before_fail(system, user, *a, **k)
+    res = (None, None)
+    try:
+        res = _llm_before_fail(system, user, *a, **k); return res
     finally:
         try:
             u = usage(); t = time.time()
+            try: _vf_note(k, res, sum(u["calls"].get(n, 0) for n in names) - sum(c0.values()))
+            except Exception: pass
             try:
                 dc = sum(u["calls"].values()) - sum(c0.values())
                 if dc > 0: pr_ = _hl_roll(_hl()).setdefault("pr", {}); pr_[str(PRIO[0])] = pr_.get(str(PRIO[0]), 0) + dc      # model calls by priority = by circuit (owner, replies, posts, reading, lab)
