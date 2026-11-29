@@ -467,8 +467,8 @@ def run(g):
             return v_
         g["_llm_before_fail"] = _stub; c_groq = g["usage"]()["calls"].get("groq", 0)
         g["llm"]("s", "u", temp=0); g["llm"]("s", "u", temp=0); g["llm"]("s", "u", temp=0); g["llm"]("s", "u", temp=0); g["llm"]("s", "u"); g["usage"]()["calls"]["groq"] = c_groq
-        d_ = g["ST"]["vf"][g["today"]]
-        check("why-checks-fail counters: ok, not JSON, no provider, connection failure; normal calls are ignored", (d_["n"], d_["ok"], d_["no_json"], d_["no_provider"]) == (4, 1, 1, 1) and d_["http_fail"] == 1 and d_["by"]["groqq"] == [1, 1], d_)
+        d_ = g["ST"]["vf"][g["today"]]["other"]; g["_vf_note"]({"temp": 0}, ('{"a":1}', "gemini:x"), 1, g["VERIFY_SYS"]); dv_ = g["ST"]["vf"][g["today"]]["verify"]
+        check("why-checks-fail counters: ok, not JSON, no provider, connection failure; normal calls are ignored", (d_["n"], d_["ok"], d_["no_json"], d_["no_provider"]) == (4, 1, 1, 1) and d_["http_fail"] == 1 and d_["by"]["groqq"] == [1, 1] and dv_["ok"] == 1 and dv_["by"]["gemini"] == [1, 0], (d_, dv_))
         check("/gut shows the check counters", "Проверки сегодня" in g["vf_line"]())
     finally:
         g["_llm_before_fail"] = old_inner_f; g["ST"].pop("vf", None)
