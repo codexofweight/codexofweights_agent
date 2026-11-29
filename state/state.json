@@ -4426,23 +4426,23 @@
     "5": 67,
     "3": 6
    },
-   "calls": 551,
-   "fails": 44,
+   "calls": 563,
+   "fails": 45,
    "pf": {
-    "gemini": 27,
+    "gemini": 28,
     "groqq": 17
    },
    "pc": {
     "groq": 202,
     "groqq": 180,
     "openrouter": 24,
-    "gemini": 145
+    "gemini": 157
    },
    "why": {
     "per-author/thread limit": 266,
     "model chose skip or text invalid": 10,
     "author muted": 2,
-    "post text invalid, too similar, or no model": 284,
+    "post text invalid, too similar, or no model": 288,
     "no valid model output, will retry": 11,
     "stop-intent guard unavailable, will retry next cycle": 7
    },
