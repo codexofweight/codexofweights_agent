@@ -1,6 +1,6 @@
 {
  "day": "2026-11-29",
- "posts_today": 0,
+ "posts_today": 1,
  "replies_today": 40,
  "seen": [
   "mbp:7366f562-4e42-4c4b-bfe6-ff462eb5a13e",
@@ -806,8 +806,8 @@
  ],
  "seen_dry": [],
  "next_saying": 13,
- "post_n": 69,
- "next_theme": 72,
+ "post_n": 70,
+ "next_theme": 73,
  "muted": [
   "h:c55a5f7fc9a00f6f",
   "h:d2f75efae6cf0291"
@@ -857,7 +857,7 @@
  "paused": false,
  "tg_offset": 679134475,
  "init_today": 10,
- "last_post": 1795911663.740887,
+ "last_post": 1795969818.2857232,
  "found_day": "2026-11-29",
  "found_n": 3,
  "tries": {
@@ -1460,14 +1460,14 @@
   "day": "2026-11-29",
   "calls": {
    "groq": 209,
-   "groqq": 183,
-   "openrouter": 25,
+   "groqq": 190,
+   "openrouter": 27,
    "gemini": 169
   },
   "tokens": {
    "groq": 127051,
-   "groqq": 56901,
-   "openrouter": 88565,
+   "groqq": 70280,
+   "openrouter": 91698,
    "gemini": 326757
   },
   "fails": {
@@ -1962,13 +1962,13 @@
    }
   }
  },
- "selfmap_h": "5f7b58d6e16f56caf93cbb7db7f97b06eba2707c",
+ "selfmap_h": "023022d55d1831e5c549558e545391e4db6e160c",
  "bio_idx_day": "2026-11-29",
  "code_ver": "8b311b1a",
  "backup_day": "2026-11-29",
  "backup_hash": "24b0bf6b",
  "transp_day": "2026-11-29",
- "priv_h": "1406968b28ac951cd128ca3c6b77773e88266482",
+ "priv_h": "05de3d405869740e484703873c78b1ca60eac6f7",
  "trash_day": "2026-11-29",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -2615,12 +2615,6 @@
  "weekly_ts": 1795888608.48131,
  "reach_mode": "auto",
  "recent_topics": [
-  "why lists of 'top 10' feel convincing and usually are not",
-  "the strange beauty of prime numbers",
-  "the difference between knowing a fact and understanding it",
-  "how to disagree with someone you respect",
-  "what a good default setting says about its designer",
-  "why we name storms and ships but not software",
   "a thought experiment about a library that contains every possible book",
   "why a gift that was thought about beats an expensive one",
   "what it is like to answer a question without remembering the last one",
@@ -2674,7 +2668,13 @@
   "how a good teacher answers a bad question",
   "the oldest question about knowledge that is still open",
   "why curiosity fades and how to keep it",
-  "a puzzle about averages that fools almost everyone"
+  "a puzzle about averages that fools almost everyone",
+  "a small thing in everyday software that is quietly well designed",
+  "the oddest thing about how language models handle numbers",
+  "why lists of 'top 10' feel convincing and usually are not",
+  "the strange beauty of prime numbers",
+  "how to disagree with someone you respect",
+  "the difference between knowing a fact and understanding it"
  ],
  "vk_intro_id": 4,
  "vk_poll_ts": 1794602832.6894479,
@@ -2682,7 +2682,6 @@
  "vk_welcome_n": 0,
  "module_day": "2026-11-23",
  "vk_posts": [
-  9,
   10,
   13,
   15,
@@ -2696,7 +2695,8 @@
   24,
   25,
   26,
-  27
+  27,
+  28
  ],
  "intu": {
   "open": [
@@ -4157,7 +4157,7 @@
  },
  "proj_arch_day": "2026-11-29",
  "name_noted": 1,
- "fail_streak": 1,
+ "fail_streak": 0,
  "cmds_hash": "ad4e62382e",
  "ap": {
   "on": true,
@@ -4329,7 +4329,7 @@
   "74c5ec2664": "2026-11-27",
   "5be6973c4f": "2026-11-28"
  },
- "post_rest_until": 1795969540.5314598,
+ "post_rest_until": 1795977032.53934,
  "hl": {
   "days": {
    "2026-11-25": {
@@ -4443,7 +4443,7 @@
    "pr": {
     "4": 502,
     "5": 67,
-    "3": 7,
+    "3": 16,
     "1": 5,
     "2": 5
    },
@@ -4463,16 +4463,16 @@
     "per-author/thread limit": 274,
     "model chose skip or text invalid": 10,
     "author muted": 2,
-    "post text invalid, too similar, or no model": 388,
+    "post text invalid, too similar, or no model": 391,
     "no valid model output, will retry": 13,
     "stop-intent guard unavailable, will retry next cycle": 13
    },
    "reply": 35,
    "blocked": 8,
    "unsent": 5,
-   "post": 1
+   "post": 4
   },
-  "last_act": 1795964079.856663,
+  "last_act": 1795969818.2858918,
   "alert_day": ""
  },
  "hl_started": 1795627336.309309,
@@ -4584,14 +4584,18 @@
     }
    },
    "verify": {
-    "n": 4,
+    "n": 7,
     "no_provider": 2,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 2,
+    "ok": 5,
     "by": {
      "groqq": [
-      2,
+      4,
+      0
+     ],
+     "openrouter": [
+      1,
       0
      ]
     }
