@@ -3,7 +3,6 @@
  "posts_today": 0,
  "replies_today": 15,
  "seen": [
-  "mb:716e8322-7c03-4580-a7c3-56be623c22fd",
   "mb:b0e4e102-ff60-4855-9fac-9d9b7844659b",
   "mbp:801abe45-16b9-4ff9-953f-0371c2c53568",
   "mbp:c0c7a570-3480-4cac-b8a6-46f23005db9a",
@@ -802,7 +801,8 @@
   "mbp:c03ed71f-61fb-43ac-944a-8951007f3e8b",
   "mbp:5076647c-abad-4f6b-b5c6-80beea94d686",
   "mbp:56809e8e-e98f-4520-a53d-f2a95bca0d53",
-  "mbp:56f6d35b-4df1-4f98-a3b6-8b2e2630f39d"
+  "mbp:56f6d35b-4df1-4f98-a3b6-8b2e2630f39d",
+  "mbp:f7093fde-22b1-46ca-b136-9f97a70d53c7"
  ],
  "seen_dry": [],
  "next_saying": 13,
@@ -1433,20 +1433,20 @@
  "usage": {
   "day": "2026-11-29",
   "calls": {
-   "groq": 58,
+   "groq": 59,
    "groqq": 66,
    "openrouter": 24,
    "gemini": 21
   },
   "tokens": {
-   "groq": 32919,
+   "groq": 33338,
    "groqq": 20392,
    "openrouter": 83181,
    "gemini": 40818
   },
   "fails": {
    "gemini": 1,
-   "groqq": 11
+   "groqq": 12
   }
  },
  "needs_today": [
@@ -1936,7 +1936,7 @@
    }
   }
  },
- "selfmap_h": "17f6736bbdd832fde166ab3d0c0a657d1cc0c8a9",
+ "selfmap_h": "b2529d3bdb830b07f56bccf33a7cb5bb6eca339a",
  "bio_idx_day": "2026-11-29",
  "code_ver": "24b0bf6b",
  "backup_day": "2026-11-29",
@@ -4612,27 +4612,27 @@
   "cur": {
    "day": "2026-11-29",
    "pr": {
-    "4": 141,
+    "4": 142,
     "5": 27,
     "3": 1
    },
-   "calls": 168,
-   "fails": 11,
+   "calls": 170,
+   "fails": 13,
    "pf": {
     "gemini": 1,
-    "groqq": 10
+    "groqq": 12
    },
    "pc": {
-    "groq": 57,
+    "groq": 59,
     "groqq": 66,
     "openrouter": 24,
     "gemini": 21
    },
    "why": {
-    "per-author/thread limit": 63,
+    "per-author/thread limit": 64,
     "model chose skip or text invalid": 6,
     "author muted": 1,
-    "post text invalid, too similar, or no model": 15
+    "post text invalid, too similar, or no model": 19
    },
    "reply": 13,
    "blocked": 1,
@@ -4705,11 +4705,11 @@
  },
  "vf": {
   "2026-11-29": {
-   "n": 116,
+   "n": 117,
    "no_provider": 0,
    "http_fail": 0,
    "no_json": 15,
-   "ok": 101,
+   "ok": 102,
    "by": {
     "groqq": [
      66,
@@ -4720,7 +4720,7 @@
      14
     ],
     "groq": [
-     26,
+     27,
      1
     ],
     "openrouter": [
