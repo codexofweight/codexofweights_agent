@@ -89,11 +89,14 @@ def gut_short():
     if b["n"] >= 30: s += "; block forecast %d cases, %s than the plain average" % (b["n"], "better" if b["br"] < b["br0"] else "not better")      # said only when there is enough to say
     return s + "."
 def vf_line():
-    """Why checks fail today: no provider was allowed (budget, pause, exclusion), HTTP failures, or a reply that is not JSON (by provider: good/bad)."""
-    d = (ST.get("vf") or {}).get(today)
-    if not d or not d.get("n"): return ""
-    by = ", ".join("%s %d/%d" % (p, a, b) for p, (a, b) in sorted(d["by"].items()))
-    return "Проверки сегодня: запросов %d, вердикт получен %d, нет провайдера %d, сбой связи %d, ответ не JSON %d%s." % (d["n"], d["ok"], d["no_provider"], d["http_fail"], d["no_json"], (" (по провайдерам хороших/плохих: " + by + ")") if by else "")
+    """Why checks fail today, per kind (text check, stop-intent check, other zero-temperature calls): verdicts, no provider allowed, connection failures, replies that are not JSON (by provider: good/bad)."""
+    dd = (ST.get("vf") or {}).get(today) or {}; names = {"verify": "проверка текста", "stop": "проверка стоп-намерения", "other": "прочие"}; L = []
+    for kind in ("verify", "stop", "other"):
+        d = dd.get(kind)
+        if not d or not d.get("n"): continue
+        by = ", ".join("%s %d/%d" % (p, a, b) for p, (a, b) in sorted(d["by"].items()))
+        L.append("%s: запросов %d, вердикт %d, нет провайдера %d, сбой связи %d, не JSON %d%s" % (names[kind], d["n"], d["ok"], d["no_provider"], d["http_fail"], d["no_json"], (" (" + by + ")") if by else ""))
+    return ("Проверки сегодня (хороших/плохих ответов по провайдерам):\n- " + "\n- ".join(L)) if L else ""
 def gut_command(c, raw=None):
     try: ir = intu_report()
     except Exception: ir = ""

@@ -62,11 +62,12 @@ def _fail_pause(n):
     """Seconds to leave a provider alone after n failed attempts in a row (0 below 6)."""
     if n < 6: return 0
     return min(300 * 2 ** ((n - 6) // 3), 7200)
-def _vf_note(k, res, dc):
+def _vf_note(k, res, dc, system=""):
     """Guard calls (temperature 0: the check of a text, the stop-intent check): why did a verdict not come? Counted per day and per provider, shown by /gut."""
     if k.get("temp", 0.7) != 0: return
     out, who = (res if isinstance(res, tuple) and len(res) == 2 else (None, None))
-    v = ST.setdefault("vf", {}); d = v.setdefault(today, {"n": 0, "no_provider": 0, "http_fail": 0, "no_json": 0, "ok": 0, "by": {}})
+    v = ST.setdefault("vf", {}); dd = v.setdefault(today, {}); kind = "verify" if system == VERIFY_SYS else "stop" if system == STOP_SYS else "other"
+    d = dd.setdefault(kind, {"n": 0, "no_provider": 0, "http_fail": 0, "no_json": 0, "ok": 0, "by": {}})
     for old in sorted(v)[:-3]: v.pop(old, None)
     d["n"] += 1; p = str(who or "?").split(":")[0]
     if not out: d["no_provider" if dc <= 0 else "http_fail"] += 1; return
@@ -82,7 +83,7 @@ def llm(system, user, *a, **k):
     finally:
         try:
             u = usage(); t = time.time()
-            try: _vf_note(k, res, sum(u["calls"].get(n, 0) for n in names) - sum(c0.values()))
+            try: _vf_note(k, res, sum(u["calls"].get(n, 0) for n in names) - sum(c0.values()), system)
             except Exception: pass
             try:
                 dc = sum(u["calls"].values()) - sum(c0.values())
