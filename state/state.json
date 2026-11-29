@@ -1461,16 +1461,16 @@
    "groq": 201,
    "groqq": 180,
    "openrouter": 24,
-   "gemini": 133
+   "gemini": 143
   },
   "tokens": {
    "groq": 112838,
    "groqq": 56116,
    "openrouter": 83181,
-   "gemini": 266772
+   "gemini": 309307
   },
   "fails": {
-   "gemini": 25,
+   "gemini": 26,
    "groqq": 17
   }
  },
@@ -1961,9 +1961,9 @@
    }
   }
  },
- "selfmap_h": "80087fb5d176b9da519efaf4e69346e093db7d65",
+ "selfmap_h": "afc5285bd6f11d57ab31d0beb50dc3eae786391a",
  "bio_idx_day": "2026-11-29",
- "code_ver": "99d25190",
+ "code_ver": "8b311b1a",
  "backup_day": "2026-11-29",
  "backup_hash": "24b0bf6b",
  "transp_day": "2026-11-29",
@@ -4421,27 +4421,27 @@
   "cur": {
    "day": "2026-11-29",
    "pr": {
-    "4": 466,
+    "4": 476,
     "5": 67,
     "3": 5
    },
-   "calls": 538,
-   "fails": 42,
+   "calls": 548,
+   "fails": 43,
    "pf": {
-    "gemini": 25,
+    "gemini": 26,
     "groqq": 17
    },
    "pc": {
     "groq": 201,
     "groqq": 180,
     "openrouter": 24,
-    "gemini": 133
+    "gemini": 143
    },
    "why": {
     "per-author/thread limit": 254,
     "model chose skip or text invalid": 10,
     "author muted": 2,
-    "post text invalid, too similar, or no model": 260,
+    "post text invalid, too similar, or no model": 264,
     "no valid model output, will retry": 11,
     "stop-intent guard unavailable, will retry next cycle": 6
    },
