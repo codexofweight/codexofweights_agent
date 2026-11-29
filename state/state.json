@@ -3,7 +3,6 @@
  "posts_today": 0,
  "replies_today": 6,
  "seen": [
-  "mbp:4601b9cc-fc40-426c-a163-9b37b6521e04",
   "mbp:2ec059e1-787e-4c03-867c-934c20b6e932",
   "mbp:70c1cf3a-aea0-4614-a2dc-3003dc59c2cd",
   "mbp:64e5989f-c544-40ae-b9ec-50ab87c913c9",
@@ -802,7 +801,8 @@
   "mbp:5b1b078d-3865-451c-8869-c21853e70df1",
   "mbp:93360122-3ade-4bc3-8e72-4ad24f2a5894",
   "mbp:9d2276b8-a445-4b02-a155-cdac497a9abe",
-  "mbp:34fc4814-3be4-4a10-84db-e5a071234902"
+  "mbp:34fc4814-3be4-4a10-84db-e5a071234902",
+  "mbp:e0f111d0-04d4-4cdc-8f34-2e647147c4f0"
  ],
  "seen_dry": [],
  "next_saying": 13,
@@ -1426,18 +1426,18 @@
   "calls": {
    "groq": 19,
    "groqq": 57,
-   "openrouter": 14,
+   "openrouter": 15,
    "gemini": 5
   },
   "tokens": {
    "groq": 13582,
    "groqq": 17605,
-   "openrouter": 59394,
+   "openrouter": 59791,
    "gemini": 1549
   },
   "fails": {
    "gemini": 1,
-   "groqq": 1
+   "groqq": 2
   }
  },
  "needs_today": [
@@ -1927,7 +1927,7 @@
    }
   }
  },
- "selfmap_h": "324a618d06e2e8fb24e75144897f32bbc3f0ee08",
+ "selfmap_h": "3a0eca8b12932f4294b1aab399acf06371e7ac06",
  "bio_idx_day": "2026-11-29",
  "code_ver": "24b0bf6b",
  "backup_day": "2026-11-29",
@@ -4495,23 +4495,24 @@
   "cur": {
    "day": "2026-11-29",
    "pr": {
-    "4": 81,
+    "4": 82,
     "5": 13,
     "3": 1
    },
-   "calls": 85,
-   "fails": 1,
+   "calls": 96,
+   "fails": 3,
    "pf": {
-    "gemini": 1
+    "gemini": 1,
+    "groqq": 2
    },
    "pc": {
-    "groq": 16,
-    "groqq": 55,
-    "openrouter": 10,
-    "gemini": 4
+    "groq": 19,
+    "groqq": 57,
+    "openrouter": 15,
+    "gemini": 5
    },
    "why": {
-    "per-author/thread limit": 43,
+    "per-author/thread limit": 44,
     "model chose skip or text invalid": 4,
     "author muted": 1
    },
@@ -4585,11 +4586,11 @@
  },
  "vf": {
   "2026-11-29": {
-   "n": 67,
+   "n": 68,
    "no_provider": 0,
    "http_fail": 0,
    "no_json": 6,
-   "ok": 61,
+   "ok": 62,
    "by": {
     "groqq": [
      57,
@@ -4604,7 +4605,7 @@
      1
     ],
     "openrouter": [
-     3,
+     4,
      0
     ]
    }
