@@ -457,6 +457,12 @@ def run(g):
         for k_, v_ in (("gut", old_g), ("gut_blk", old_b)):
             g["ST"].pop(k_, None)
             if v_ is not None: g["ST"][k_] = v_
+    # 14m: verdict calls get room for the thinking of reasoning models
+    seen_k_ = []; old_i2 = g["_llm_before_fail"]; g["_llm_before_fail"] = lambda system, user, *a, **k: (seen_k_.append(k.get("maxtok")), ("{}", "groq:x"))[1]
+    try:
+        g["llm"]("s", "u", temp=0, maxtok=400); g["llm"]("s", "u", temp=0, maxtok=1500); g["llm"]("s", "u", maxtok=400)
+        check("verdict calls get at least 900 tokens, other calls are not changed", seen_k_ == [900, 1500, 400], seen_k_)
+    finally: g["_llm_before_fail"] = old_i2; g["ST"].pop("vf", None)
     # 14l: why a check gave no verdict is counted per provider (guard calls only: temperature 0)
     old_vf = g["ST"].pop("vf", None); old_inner_f = g["_llm_before_fail"]
     try:
