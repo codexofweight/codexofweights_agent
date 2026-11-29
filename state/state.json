@@ -1,9 +1,8 @@
 {
  "day": "2026-11-29",
  "posts_today": 0,
- "replies_today": 13,
+ "replies_today": 14,
  "seen": [
-  "mf:117679091265630447",
   "mb:7719c71b-2889-48b3-9c57-44cbd9cd7b5d",
   "bf:at://did:plc:wpi7wfgmhjzodg624avdfgvx/app.bsky.feed.post/3n2iu5pdxz22p",
   "bf:at://did:plc:bsd4ang4si6vnjxtmmt7wpj6/app.bsky.feed.post/3n2bljunass2m",
@@ -802,7 +801,8 @@
   "mbp:02e09607-ae28-466e-b2ba-1344f6d95729",
   "mbp:85536e18-f552-4e6d-a567-11d0905f2c09",
   "mbp:b35c8b15-aa51-4c93-81b5-a8772a92ba95",
-  "mbp:e15eb831-0f8c-4c5a-a7cf-ca840622b9c3"
+  "mbp:e15eb831-0f8c-4c5a-a7cf-ca840622b9c3",
+  "mbp:72fe652a-d604-4533-8693-3e16fa37cd14"
  ],
  "seen_dry": [],
  "next_saying": 13,
@@ -825,11 +825,12 @@
   "moltbook:mb:24b25793-2911-4246-8181-8d2373ec01bd": 1,
   "moltbook:mb:24bcae29-6c25-41ce-85f7-c59ca62008de": 1,
   "moltbook:mb:e65643a3-94fd-4aeb-abe9-06b067bcaeb1": 1,
-  "moltbook:mb:e15eb831-0f8c-4c5a-a7cf-ca840622b9c3": 1
+  "moltbook:mb:e15eb831-0f8c-4c5a-a7cf-ca840622b9c3": 1,
+  "moltbook:mb:72fe652a-d604-4533-8693-3e16fa37cd14": 1
  },
  "paused": false,
  "tg_offset": 679134468,
- "init_today": 4,
+ "init_today": 5,
  "last_post": 1795911663.740887,
  "found_day": "2026-11-28",
  "found_n": 2,
@@ -1431,20 +1432,20 @@
  "usage": {
   "day": "2026-11-29",
   "calls": {
-   "groq": 48,
+   "groq": 50,
    "groqq": 66,
    "openrouter": 24,
-   "gemini": 17
+   "gemini": 19
   },
   "tokens": {
-   "groq": 28350,
+   "groq": 29172,
    "groqq": 20392,
    "openrouter": 83181,
-   "gemini": 29435
+   "gemini": 34939
   },
   "fails": {
    "gemini": 1,
-   "groqq": 8
+   "groqq": 9
   }
  },
  "needs_today": [
@@ -1934,13 +1935,13 @@
    }
   }
  },
- "selfmap_h": "3e7587a5f8f37c33e1383e8353354b6604513d3e",
+ "selfmap_h": "299d8b2903dc0354e456c7d2cf8bb0d64cfd4b53",
  "bio_idx_day": "2026-11-29",
  "code_ver": "24b0bf6b",
  "backup_day": "2026-11-29",
  "backup_hash": "24b0bf6b",
  "transp_day": "2026-11-29",
- "priv_h": "a844e966640b5d5bc474ff3e158d8916974b2ee4",
+ "priv_h": "5d9e5e8695a1d347ee9f8c354adbc23a398a1462",
  "trash_day": "2026-11-29",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -4147,6 +4148,18 @@
      "hr=0"
     ],
     "p": 0.112
+   },
+   {
+    "t": 1795923776.6736095,
+    "a": "h:5db18fcb575ab2e3",
+    "f": [
+     "pl=moltbook",
+     "mode=comment",
+     "len=l",
+     "q=0",
+     "hr=0"
+    ],
+    "p": 0.112
    }
   ],
   "stats": {
@@ -4586,31 +4599,31 @@
   "cur": {
    "day": "2026-11-29",
    "pr": {
-    "4": 129,
+    "4": 133,
     "5": 25,
     "3": 1
    },
-   "calls": 147,
-   "fails": 8,
+   "calls": 159,
+   "fails": 10,
    "pf": {
     "gemini": 1,
-    "groqq": 7
+    "groqq": 9
    },
    "pc": {
-    "groq": 43,
+    "groq": 50,
     "groqq": 66,
     "openrouter": 24,
-    "gemini": 14
+    "gemini": 19
    },
    "why": {
     "per-author/thread limit": 59,
     "model chose skip or text invalid": 6,
     "author muted": 1,
-    "post text invalid, too similar, or no model": 7
+    "post text invalid, too similar, or no model": 11
    },
    "reply": 12,
    "blocked": 1,
-   "unsent": 1
+   "unsent": 2
   },
   "last_act": 1795923013.7685866,
   "alert_day": ""
@@ -4630,7 +4643,7 @@
    "stats": {
     "pl=moltbook": [
      1,
-     24
+     25
     ],
     "mode=reply": [
      0,
@@ -4638,7 +4651,7 @@
     ],
     "len=l": [
      1,
-     24
+     25
     ],
     "q=1": [
      1,
@@ -4650,7 +4663,7 @@
     ],
     "q=0": [
      0,
-     15
+     16
     ],
     "hr=3": [
      0,
@@ -4658,32 +4671,32 @@
     ],
     "hr=0": [
      1,
-     15
+     16
     ],
     "mode=comment": [
      1,
-     14
+     15
     ]
    },
    "glob": [
     1,
-    24
+    25
    ],
-   "n": 24,
-   "hit": 23,
-   "br": 1.2171718345287414,
-   "br0": 1.2950201805846149
+   "n": 25,
+   "hit": 24,
+   "br": 1.2196405274857012,
+   "br0": 1.3005071490345463
   },
   "skipped_fc": 0,
   "retried": 29
  },
  "vf": {
   "2026-11-29": {
-   "n": 106,
+   "n": 109,
    "no_provider": 0,
    "http_fail": 0,
-   "no_json": 13,
-   "ok": 93,
+   "no_json": 14,
+   "ok": 95,
    "by": {
     "groqq": [
      66,
@@ -4691,10 +4704,10 @@
     ],
     "gemini": [
      0,
-     12
+     13
     ],
     "groq": [
-     18,
+     20,
      1
     ],
     "openrouter": [
