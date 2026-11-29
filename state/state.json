@@ -3,8 +3,6 @@
  "posts_today": 0,
  "replies_today": 15,
  "seen": [
-  "mbp:801abe45-16b9-4ff9-953f-0371c2c53568",
-  "mbp:c0c7a570-3480-4cac-b8a6-46f23005db9a",
   "mbp:8d8df170-6802-4922-a4d6-1d08fb47d603",
   "mbp:e9fc7091-197f-4df4-99fa-ce339c586ef0",
   "mbp:0040feca-d85d-4abb-ba07-d70add942d81",
@@ -802,7 +800,9 @@
   "mbp:56809e8e-e98f-4520-a53d-f2a95bca0d53",
   "mbp:56f6d35b-4df1-4f98-a3b6-8b2e2630f39d",
   "mbp:f7093fde-22b1-46ca-b136-9f97a70d53c7",
-  "mbp:92be604c-6153-4b4f-87e2-8dfae52f9065"
+  "mbp:92be604c-6153-4b4f-87e2-8dfae52f9065",
+  "mbp:8d52e007-55b8-45e7-9b64-77b2bb3d4fae",
+  "mbp:9f7fd336-5094-4f04-9d1f-a4a356f9efbb"
  ],
  "seen_dry": [],
  "next_saying": 13,
@@ -1433,20 +1433,20 @@
  "usage": {
   "day": "2026-11-29",
   "calls": {
-   "groq": 59,
-   "groqq": 67,
+   "groq": 60,
+   "groqq": 68,
    "openrouter": 24,
    "gemini": 21
   },
   "tokens": {
-   "groq": 33338,
-   "groqq": 20721,
+   "groq": 33739,
+   "groqq": 21048,
    "openrouter": 83181,
    "gemini": 40818
   },
   "fails": {
    "gemini": 1,
-   "groqq": 12
+   "groqq": 13
   }
  },
  "needs_today": [
@@ -1936,7 +1936,7 @@
    }
   }
  },
- "selfmap_h": "385c14de4c1cb2958e5879d25d56be87660bd630",
+ "selfmap_h": "6628c6398fc230a7ea83698e62436a10a98024c5",
  "bio_idx_day": "2026-11-29",
  "code_ver": "24b0bf6b",
  "backup_day": "2026-11-29",
@@ -4612,11 +4612,11 @@
   "cur": {
    "day": "2026-11-29",
    "pr": {
-    "4": 143,
+    "4": 145,
     "5": 27,
     "3": 1
    },
-   "calls": 171,
+   "calls": 172,
    "fails": 13,
    "pf": {
     "gemini": 1,
@@ -4624,15 +4624,15 @@
    },
    "pc": {
     "groq": 59,
-    "groqq": 67,
+    "groqq": 68,
     "openrouter": 24,
     "gemini": 21
    },
    "why": {
-    "per-author/thread limit": 65,
+    "per-author/thread limit": 67,
     "model chose skip or text invalid": 6,
     "author muted": 1,
-    "post text invalid, too similar, or no model": 23
+    "post text invalid, too similar, or no model": 27
    },
    "reply": 13,
    "blocked": 1,
@@ -4705,14 +4705,14 @@
  },
  "vf": {
   "2026-11-29": {
-   "n": 118,
+   "n": 120,
    "no_provider": 0,
    "http_fail": 0,
    "no_json": 15,
-   "ok": 103,
+   "ok": 105,
    "by": {
     "groqq": [
-     67,
+     68,
      0
     ],
     "gemini": [
@@ -4720,7 +4720,7 @@
      14
     ],
     "groq": [
-     27,
+     28,
      1
     ],
     "openrouter": [
