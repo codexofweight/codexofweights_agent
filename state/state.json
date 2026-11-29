@@ -3,8 +3,6 @@
  "posts_today": 0,
  "replies_today": 39,
  "seen": [
-  "mbp:52fe90d6-c0ff-46bf-b30b-b799736cd30b",
-  "mbp:3e21ca96-ea10-44cc-a2d8-933b10fd2ce2",
   "mbp:54b4080e-ab80-4e57-972c-7eefc48b90fe",
   "mbp:876f7b13-bc23-473d-95b0-5dd1baaa68f5",
   "mbp:4213a597-0754-48ca-9f63-0c14b5bef1fb",
@@ -802,7 +800,9 @@
   "mbp:d0e5438c-5dcd-4f12-9714-1e48a612e004",
   "mbp:0c5a4009-0dbe-438b-aceb-14a470d4a8ea",
   "mbp:3aa1ce97-e2df-4a42-99a1-9a2055498831",
-  "mbp:bcfea508-bbbf-4feb-9adb-7c8c8b636187"
+  "mbp:bcfea508-bbbf-4feb-9adb-7c8c8b636187",
+  "mbp:89f18088-9c13-4b32-8556-ef81c3333f4e",
+  "mbp:3f7773b3-da47-4533-b79e-a313191f7b7c"
  ],
  "seen_dry": [],
  "next_saying": 13,
@@ -1458,19 +1458,19 @@
  "usage": {
   "day": "2026-11-29",
   "calls": {
-   "groq": 201,
+   "groq": 202,
    "groqq": 180,
    "openrouter": 24,
-   "gemini": 143
+   "gemini": 145
   },
   "tokens": {
-   "groq": 112838,
+   "groq": 115556,
    "groqq": 56116,
    "openrouter": 83181,
-   "gemini": 309307
+   "gemini": 309938
   },
   "fails": {
-   "gemini": 26,
+   "gemini": 27,
    "groqq": 17
   }
  },
@@ -1961,13 +1961,13 @@
    }
   }
  },
- "selfmap_h": "afc5285bd6f11d57ab31d0beb50dc3eae786391a",
+ "selfmap_h": "f2a68dc1f18271069336599b58354bd55fc4e6f8",
  "bio_idx_day": "2026-11-29",
  "code_ver": "8b311b1a",
  "backup_day": "2026-11-29",
  "backup_hash": "24b0bf6b",
  "transp_day": "2026-11-29",
- "priv_h": "c90f2d06ae0fdaceec2c3c6a358ce8eae17273e8",
+ "priv_h": "6090229c30ea9b0d49c467b041347d174728e701",
  "trash_day": "2026-11-29",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -2614,7 +2614,6 @@
  "weekly_ts": 1795888608.48131,
  "reach_mode": "auto",
  "recent_topics": [
-  "why a simple rule often beats a smart exception",
   "why some words have no translation and what that says about us",
   "why lists of 'top 10' feel convincing and usually are not",
   "the strange beauty of prime numbers",
@@ -2673,7 +2672,8 @@
   "why we enjoy music in minor keys",
   "an old technology that was better than its replacement in one way",
   "how a good teacher answers a bad question",
-  "the oldest question about knowledge that is still open"
+  "the oldest question about knowledge that is still open",
+  "why curiosity fades and how to keep it"
  ],
  "vk_intro_id": 4,
  "vk_poll_ts": 1794602832.6894479,
@@ -4271,7 +4271,8 @@
   "mbp:88593333-52b9-4c16-9400-bb56d613f56b": 1795944966.279709,
   "mbp:f65dbcb9-173c-4b4f-bd41-18b38222bcd6": 1795951178.50871,
   "mbp:8b3d21fc-5274-4f9e-a733-0b1ea56fc4d8": 1795953045.9690197,
-  "mbp:1891242c-1991-4bbc-9868-abe39b493e18": 1795954921.7912028
+  "mbp:1891242c-1991-4bbc-9868-abe39b493e18": 1795954921.7912028,
+  "mbp:fe66a163-575f-4db6-a233-f82fb7ce35cb": 1795956840.8064578
  },
  "route": {
   "research": [
@@ -4309,7 +4310,7 @@
   "74c5ec2664": "2026-11-27",
   "5be6973c4f": "2026-11-28"
  },
- "post_rest_until": 1795955096.6933253,
+ "post_rest_until": 1795962329.7035995,
  "hl": {
   "days": {
    "2026-11-25": {
@@ -4421,29 +4422,29 @@
   "cur": {
    "day": "2026-11-29",
    "pr": {
-    "4": 476,
+    "4": 478,
     "5": 67,
-    "3": 5
+    "3": 6
    },
-   "calls": 548,
-   "fails": 43,
+   "calls": 551,
+   "fails": 44,
    "pf": {
-    "gemini": 26,
+    "gemini": 27,
     "groqq": 17
    },
    "pc": {
-    "groq": 201,
+    "groq": 202,
     "groqq": 180,
     "openrouter": 24,
-    "gemini": 143
+    "gemini": 145
    },
    "why": {
-    "per-author/thread limit": 254,
+    "per-author/thread limit": 256,
     "model chose skip or text invalid": 10,
     "author muted": 2,
-    "post text invalid, too similar, or no model": 264,
+    "post text invalid, too similar, or no model": 268,
     "no valid model output, will retry": 11,
-    "stop-intent guard unavailable, will retry next cycle": 6
+    "stop-intent guard unavailable, will retry next cycle": 7
    },
    "reply": 35,
    "blocked": 6,
@@ -4521,18 +4522,18 @@
  },
  "vf": {
   "2026-11-29": {
-   "n": 452,
-   "no_provider": 54,
+   "n": 458,
+   "no_provider": 58,
    "http_fail": 2,
    "no_json": 38,
-   "ok": 358,
+   "ok": 360,
    "by": {
     "groqq": [
      180,
      0
     ],
     "gemini": [
-     34,
+     36,
      34
     ],
     "groq": [
