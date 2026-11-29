@@ -3,9 +3,6 @@
  "posts_today": 0,
  "replies_today": 39,
  "seen": [
-  "mbp:a9d1af08-9d7d-479c-a7eb-3cc360f73bd5",
-  "mbp:95a6da82-e646-4cf3-a488-94d01d1db1b4",
-  "mbp:5df94b4c-c153-4d8e-8c8b-afd98f0f92bb",
   "mbp:018f4f93-c657-4733-98e9-a22077cba823",
   "mbp:792f3503-65e3-4c8d-8380-698ae5fc7c54",
   "mbp:a0079199-9082-4d32-b1fb-c20d6e85aac6",
@@ -802,7 +799,10 @@
   "mbp:12cfde78-24a6-497a-bdd6-be4b7545b898",
   "mbp:9708a54a-e0f6-48a2-a2c9-dca0f4ed5d78",
   "mbp:5c75383a-3e81-4fb5-8331-8bdd30c7506e",
-  "mbp:ba5e6ada-99ea-4477-b18a-be77397e0920"
+  "mbp:ba5e6ada-99ea-4477-b18a-be77397e0920",
+  "mbp:cbb75a36-16c5-4fdb-b338-db8a0d5d60dc",
+  "mbp:cc41eb0d-6268-4c9c-aff7-48287995add7",
+  "mbp:e38fee58-9e4e-4b01-acd1-58116742fb89"
  ],
  "seen_dry": [],
  "next_saying": 13,
@@ -860,7 +860,6 @@
  "found_day": "2026-11-29",
  "found_n": 2,
  "tries": {
-  "mbp:96d2fca5-af45-49ca-83ac-602a70fa5184": 1,
   "mbp:31e06db4-e72e-4216-b46d-0ad01a0fada0": 1,
   "mbp:6fa2ee90-c746-4d75-a18e-8d3b03f533e0": 1,
   "mbp:7b5db58d-7faf-4b7e-bc66-9c855a27e8a5": 2,
@@ -1359,7 +1358,8 @@
   "mbp:df3e49af-edd0-46ff-ae18-ae67d5a0fdb7": 2,
   "mbp:8ad322a3-13e1-4121-9658-3b42cc5a6aa0": 1,
   "mbp:c49d800f-d520-44da-a821-187c661f255b": 2,
-  "mbp:d42f9a90-204c-4fd2-8233-8218953ea340": 1
+  "mbp:d42f9a90-204c-4fd2-8233-8218953ea340": 1,
+  "mbp:85199dfd-0f6d-4fb6-b502-917982d15b17": 1
  },
  "research_day": "2026-11-29",
  "read_urls": [
@@ -1461,16 +1461,16 @@
    "groq": 202,
    "groqq": 180,
    "openrouter": 24,
-   "gemini": 157
+   "gemini": 161
   },
   "tokens": {
    "groq": 115556,
    "groqq": 56116,
    "openrouter": 83181,
-   "gemini": 318285
+   "gemini": 319521
   },
   "fails": {
-   "gemini": 29,
+   "gemini": 30,
    "groqq": 17
   }
  },
@@ -1961,13 +1961,13 @@
    }
   }
  },
- "selfmap_h": "74890f8ebf0ce405ecd76043841448aefbf36af6",
+ "selfmap_h": "2130130adcdf9fce4336f6fbb9a81056367a88b8",
  "bio_idx_day": "2026-11-29",
  "code_ver": "8b311b1a",
  "backup_day": "2026-11-29",
  "backup_hash": "24b0bf6b",
  "transp_day": "2026-11-29",
- "priv_h": "18e7659cfad9ca59ed0aa0f55d9dec3fdf7e908d",
+ "priv_h": "0b18d5003f8f30f5ae9427b206a063c7f963db5d",
  "trash_day": "2026-11-29",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -4144,7 +4144,7 @@
  },
  "proj_arch_day": "2026-11-29",
  "name_noted": 1,
- "fail_streak": 6,
+ "fail_streak": 7,
  "cmds_hash": "ad4e62382e",
  "ap": {
   "on": true,
@@ -4273,7 +4273,8 @@
   "mbp:8b3d21fc-5274-4f9e-a733-0b1ea56fc4d8": 1795953045.9690197,
   "mbp:1891242c-1991-4bbc-9868-abe39b493e18": 1795954921.7912028,
   "mbp:fe66a163-575f-4db6-a233-f82fb7ce35cb": 1795956840.8064578,
-  "mbp:63dd4a24-9c3b-4b52-b5c5-c0d5fd3b1272": 1795959618.164809
+  "mbp:63dd4a24-9c3b-4b52-b5c5-c0d5fd3b1272": 1795959618.164809,
+  "mbp:61c9153a-96f1-453f-a7b4-ad4b7c1fe7f4": 1795961607.1178508
  },
  "route": {
   "research": [
@@ -4423,29 +4424,29 @@
   "cur": {
    "day": "2026-11-29",
    "pr": {
-    "4": 490,
+    "4": 494,
     "5": 67,
     "3": 6
    },
-   "calls": 563,
-   "fails": 46,
+   "calls": 567,
+   "fails": 47,
    "pf": {
-    "gemini": 29,
+    "gemini": 30,
     "groqq": 17
    },
    "pc": {
     "groq": 202,
     "groqq": 180,
     "openrouter": 24,
-    "gemini": 157
+    "gemini": 161
    },
    "why": {
-    "per-author/thread limit": 266,
+    "per-author/thread limit": 269,
     "model chose skip or text invalid": 10,
     "author muted": 2,
-    "post text invalid, too similar, or no model": 304,
-    "no valid model output, will retry": 11,
-    "stop-intent guard unavailable, will retry next cycle": 8
+    "post text invalid, too similar, or no model": 308,
+    "no valid model output, will retry": 12,
+    "stop-intent guard unavailable, will retry next cycle": 9
    },
    "reply": 35,
    "blocked": 7,
@@ -4544,6 +4545,19 @@
      9,
      0
     ]
+   },
+   "stop": {
+    "n": 10,
+    "no_provider": 6,
+    "http_fail": 0,
+    "no_json": 0,
+    "ok": 4,
+    "by": {
+     "gemini": [
+      4,
+      0
+     ]
+    }
    }
   }
  },
