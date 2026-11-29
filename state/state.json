@@ -1470,7 +1470,7 @@
    "gemini": 193151
   },
   "fails": {
-   "gemini": 15,
+   "gemini": 17,
    "groqq": 17
   }
  },
@@ -1961,7 +1961,7 @@
    }
   }
  },
- "selfmap_h": "55555732665717e7f8c4cfe6cf7e5b7887e05e50",
+ "selfmap_h": "b547d044661d4c10c3d1f9894a3bb5011f413264",
  "bio_idx_day": "2026-11-29",
  "code_ver": "24b0bf6b",
  "backup_day": "2026-11-29",
@@ -4677,23 +4677,23 @@
     "5": 67,
     "3": 3
    },
-   "calls": 488,
-   "fails": 31,
+   "calls": 489,
+   "fails": 34,
    "pf": {
-    "gemini": 14,
+    "gemini": 17,
     "groqq": 17
    },
    "pc": {
     "groq": 199,
     "groqq": 180,
     "openrouter": 24,
-    "gemini": 85
+    "gemini": 86
    },
    "why": {
     "per-author/thread limit": 226,
     "model chose skip or text invalid": 9,
     "author muted": 2,
-    "post text invalid, too similar, or no model": 124,
+    "post text invalid, too similar, or no model": 128,
     "no valid model output, will retry": 11,
     "stop-intent guard unavailable, will retry next cycle": 1
    },
