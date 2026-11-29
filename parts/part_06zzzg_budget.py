@@ -62,6 +62,7 @@ def _fail_pause(n):
     """Seconds to leave a provider alone after n failed attempts in a row (0 below 6)."""
     if n < 6: return 0
     return min(300 * 2 ** ((n - 6) // 3), 7200)
+VERDICT_MIN_TOK = 900
 def _vf_note(k, res, dc, system=""):
     """Guard calls (temperature 0: the check of a text, the stop-intent check): why did a verdict not come? Counted per day and per provider, shown by /gut."""
     if k.get("temp", 0.7) != 0: return
@@ -78,6 +79,7 @@ def llm(system, user, *a, **k):
     u = usage(); names = [x[0] for x in LLMS]
     c0 = {n: u["calls"].get(n, 0) for n in names}; f0 = {n: u["fails"].get(n, 0) for n in names}
     res = (None, None)
+    if k.get("temp", 0.7) == 0 and int(k.get("maxtok", 600) or 0) < VERDICT_MIN_TOK: k["maxtok"] = VERDICT_MIN_TOK      # reasoning models (Gemini, Qwen, gpt-oss) spend part of the limit on thinking: a verdict cut off before its closing brace is "unavailable"
     try:
         res = _llm_before_fail(system, user, *a, **k); return res
     finally:
