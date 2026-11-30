@@ -1,10 +1,8 @@
 {
  "day": "2026-11-30",
  "posts_today": 0,
- "replies_today": 20,
+ "replies_today": 21,
  "seen": [
-  "mbp:cb81ca82-8d96-4cd6-9bd2-32c084884a28",
-  "mbp:34e185d6-c821-4a0c-aabc-9079f6e342ad",
   "mbp:75d313c8-160b-4ac5-b4b1-40173383b384",
   "mbp:33750587-5eec-476c-add1-0e2ad83e35da",
   "mbp:ef98c63b-26b6-427f-97ce-2ac2e496d50b",
@@ -802,7 +800,9 @@
   "mbp:fd748606-e32f-4fb1-beab-16098807934c",
   "mbp:5cea8161-c301-4ba9-be2b-bb639d9e2529",
   "mbp:a0dbed1b-243e-4b41-8a8c-cd3333113f3c",
-  "mbp:982ae7d1-c30c-45a9-bf96-185cabe23291"
+  "mbp:982ae7d1-c30c-45a9-bf96-185cabe23291",
+  "mbp:7d5cb43c-6fa4-4849-a5da-ff63d3f3b379",
+  "mbp:0dbf529f-67e7-4fd4-8665-f980db10dbdc"
  ],
  "seen_dry": [],
  "next_saying": 14,
@@ -832,11 +832,12 @@
   "moltbook:mb:af2ede80-06ca-491c-a430-f91d316e3fc6": 1,
   "moltbook:mb:fd748606-e32f-4fb1-beab-16098807934c": 1,
   "moltbook:mb:5cea8161-c301-4ba9-be2b-bb639d9e2529": 1,
-  "moltbook:mb:982ae7d1-c30c-45a9-bf96-185cabe23291": 1
+  "moltbook:mb:982ae7d1-c30c-45a9-bf96-185cabe23291": 1,
+  "moltbook:mb:7d5cb43c-6fa4-4849-a5da-ff63d3f3b379": 1
  },
  "paused": false,
  "tg_offset": 679134475,
- "init_today": 5,
+ "init_today": 6,
  "last_post": 1795995387.575329,
  "found_day": "2026-11-30",
  "found_n": 3,
@@ -1447,19 +1448,19 @@
  "usage": {
   "day": "2026-11-30",
   "calls": {
-   "groq": 43,
-   "groqq": 105,
+   "groq": 46,
+   "groqq": 107,
    "openrouter": 24,
-   "gemini": 25
+   "gemini": 27
   },
   "tokens": {
-   "groq": 37394,
-   "groqq": 31932,
+   "groq": 39066,
+   "groqq": 32509,
    "openrouter": 107878,
-   "gemini": 31109
+   "gemini": 36487
   },
   "fails": {
-   "groqq": 4,
+   "groqq": 5,
    "gemini": 1
   }
  },
@@ -1954,13 +1955,13 @@
    }
   }
  },
- "selfmap_h": "6d0d039ff660f6d66be8f1929dc56f436ef19271",
+ "selfmap_h": "21e06badc4b7b2dc0f1ba01debb5b97ef8232e55",
  "bio_idx_day": "2026-11-30",
  "code_ver": "8b311b1a",
  "backup_day": "2026-11-30",
  "backup_hash": "8b311b1a",
  "transp_day": "2026-11-30",
- "priv_h": "4d11aff45f4715371dea1ee35dd282cbf84838cf",
+ "priv_h": "09cf06a74799814b189cfabcc92165806c2711dd",
  "trash_day": "2026-11-30",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -2721,18 +2722,6 @@
  ],
  "intu": {
   "open": [
-   {
-    "t": 1795749317.5337598,
-    "a": "h:889d9f07e415d805",
-    "f": [
-     "pl=moltbook",
-     "mode=reply",
-     "len=l",
-     "q=0",
-     "hr=0"
-    ],
-    "p": 0.144
-   },
    {
     "t": 1795758867.0427952,
     "a": "h:0c238503686b0179",
@@ -4220,20 +4209,32 @@
      "hr=0"
     ],
     "p": 0.098
+   },
+   {
+    "t": 1796008844.8754845,
+    "a": "h:45effbdf708d3c25",
+    "f": [
+     "pl=moltbook",
+     "mode=comment",
+     "len=l",
+     "q=0",
+     "hr=0"
+    ],
+    "p": 0.097
    }
   ],
   "stats": {
    "pl=moltbook": [
     34,
-    329
+    330
    ],
    "mode=reply": [
     28,
-    75
+    76
    ],
    "len=l": [
     32,
-    321
+    322
    ],
    "q=1": [
     6,
@@ -4245,7 +4246,7 @@
    ],
    "q=0": [
     30,
-    274
+    275
    ],
    "hr=3": [
     8,
@@ -4257,7 +4258,7 @@
    ],
    "hr=0": [
     10,
-    69
+    70
    ],
    "len=m": [
     4,
@@ -4282,12 +4283,12 @@
   },
   "glob": [
    36,
-   333
+   334
   ],
-  "n": 333,
-  "hit": 297,
-  "br": 37.79164100000005,
-  "br0": 32.70583128066943
+  "n": 334,
+  "hit": 298,
+  "br": 37.81237700000005,
+  "br0": 32.71795748531795
  },
  "idprobe_alert_day": "2026-11-25",
  "lk_day": {
@@ -4716,38 +4717,38 @@
   "cur": {
    "day": "2026-11-30",
    "pr": {
-    "4": 163,
-    "5": 29,
+    "4": 168,
+    "5": 31,
     "3": 2,
     "2": 3
    },
-   "calls": 197,
+   "calls": 203,
    "fails": 5,
    "pf": {
     "groqq": 4,
     "gemini": 1
    },
    "pc": {
-    "groq": 43,
-    "groqq": 105,
+    "groq": 45,
+    "groqq": 107,
     "openrouter": 24,
-    "gemini": 25
+    "gemini": 27
    },
    "why": {
-    "per-author/thread limit": 66,
+    "per-author/thread limit": 67,
     "model chose skip or text invalid": 4,
     "no valid model output, will retry": 1,
-    "post text invalid, too similar, or no model": 20
+    "post text invalid, too similar, or no model": 24
    },
-   "reply": 14,
+   "reply": 15,
    "unsent": 6
   },
-  "last_act": 1796008442.9807248,
+  "last_act": 1796008844.8754761,
   "alert_day": ""
  },
  "hl_started": 1795627336.309309,
  "janitor_day": "2026-11-30",
- "diary_acc": 3,
+ "diary_acc": 4,
  "diary_key": "2026-11-30 03",
  "gut": {
   "unav": [
@@ -4761,7 +4762,7 @@
    "stats": {
     "pl=moltbook": [
      2,
-     73
+     74
     ],
     "mode=reply": [
      0,
@@ -4769,7 +4770,7 @@
     ],
     "len=l": [
      2,
-     72
+     73
     ],
     "q=1": [
      1,
@@ -4781,7 +4782,7 @@
     ],
     "q=0": [
      1,
-     53
+     54
     ],
     "hr=3": [
      0,
@@ -4789,11 +4790,11 @@
     ],
     "hr=0": [
      1,
-     49
+     50
     ],
     "mode=comment": [
      2,
-     61
+     62
     ],
     "hr=1": [
      1,
@@ -4806,12 +4807,12 @@
    },
    "glob": [
     2,
-    73
+    74
    ],
-   "n": 73,
-   "hit": 71,
-   "br": 2.260471653920562,
-   "br0": 2.349145655281127
+   "n": 74,
+   "hit": 72,
+   "br": 2.261166264746865,
+   "br0": 2.3507038270262797
   },
   "skipped_fc": 0,
   "retried": 47
@@ -4903,14 +4904,14 @@
   },
   "2026-11-30": {
    "verify": {
-    "n": 22,
+    "n": 23,
     "no_provider": 0,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 22,
+    "ok": 23,
     "by": {
      "groqq": [
-      19,
+      20,
       0
      ],
      "groq": [
@@ -4920,14 +4921,14 @@
     }
    },
    "stop": {
-    "n": 91,
+    "n": 93,
     "no_provider": 0,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 91,
+    "ok": 93,
     "by": {
      "groqq": [
-      86,
+      87,
       0
      ],
      "openrouter": [
@@ -4935,21 +4936,21 @@
       0
      ],
      "groq": [
-      1,
+      2,
       0
      ]
     }
    },
    "other": {
-    "n": 20,
+    "n": 21,
     "no_provider": 0,
     "http_fail": 0,
-    "no_json": 20,
+    "no_json": 21,
     "ok": 0,
     "by": {
      "gemini": [
       0,
-      20
+      21
      ]
     }
    }
