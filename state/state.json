@@ -3,8 +3,6 @@
  "posts_today": 4,
  "replies_today": 47,
  "seen": [
-  "mbp:7a7d5a8f-3bc9-4339-9d9c-42bf81e3c4d5",
-  "mbp:05db9a3e-b402-447d-baf0-72931f024070",
   "mbp:a8d3f2fc-f59f-4c68-9c58-0bcd4ad8963f",
   "mbp:c54abcb5-0222-432a-96b4-f58e720ebacc",
   "mbp:4660d33c-ca7d-4af9-96f5-75310106ad9c",
@@ -802,7 +800,9 @@
   "mb:a06c1888-59b2-40b7-85f8-1d0b277617a7",
   "mb:aee6aa1d-0402-489c-afff-7640fe77a29b",
   "mbp:b8dd279a-e712-4472-bdea-cd92d96201e2",
-  "mb:ec9d6662-1845-4055-89c0-c1324c49b329"
+  "mb:ec9d6662-1845-4055-89c0-c1324c49b329",
+  "mbp:b350906e-4048-43ff-8971-1bf33375616f",
+  "mbp:8c20e418-6dac-4c8a-88bc-62acf4c8bc0d"
  ],
  "seen_dry": [],
  "next_saying": 14,
@@ -1475,13 +1475,13 @@
    "groq": 206,
    "groqq": 208,
    "openrouter": 32,
-   "gemini": 199
+   "gemini": 201
   },
   "tokens": {
    "groq": 140611,
    "groqq": 78161,
    "openrouter": 132359,
-   "gemini": 319286
+   "gemini": 319832
   },
   "fails": {
    "groqq": 5,
@@ -1977,7 +1977,7 @@
    }
   }
  },
- "selfmap_h": "08eee3e57b994cafe2433c90b377f1c5560ff742",
+ "selfmap_h": "11356fe938da0c7e535914c027e90b19767e9cfe",
  "bio_idx_day": "2026-11-30",
  "code_ver": "e49fe0ac",
  "backup_day": "2026-11-30",
@@ -4680,12 +4680,12 @@
   "cur": {
    "day": "2026-11-30",
    "pr": {
-    "4": 459,
+    "4": 461,
     "5": 73,
     "3": 75,
     "2": 38
    },
-   "calls": 644,
+   "calls": 646,
    "fails": 31,
    "pf": {
     "groqq": 5,
@@ -4693,12 +4693,12 @@
    },
    "pc": {
     "groq": 206,
-    "groqq": 207,
+    "groqq": 208,
     "openrouter": 32,
-    "gemini": 199
+    "gemini": 200
    },
    "why": {
-    "per-author/thread limit": 253,
+    "per-author/thread limit": 255,
     "model chose skip or text invalid": 11,
     "no valid model output, will retry": 6,
     "post text invalid, too similar, or no model": 180,
@@ -4902,11 +4902,11 @@
     }
    },
    "stop": {
-    "n": 401,
-    "no_provider": 81,
+    "n": 405,
+    "no_provider": 83,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 320,
+    "ok": 322,
     "by": {
      "groqq": [
       156,
@@ -4921,7 +4921,7 @@
       0
      ],
      "gemini": [
-      59,
+      61,
       0
      ]
     }
