@@ -1,13 +1,8 @@
 {
  "day": "2026-11-30",
  "posts_today": 0,
- "replies_today": 22,
+ "replies_today": 24,
  "seen": [
-  "mbp:59493e4c-90a5-4f7b-8803-5dfb26f91044",
-  "mbp:1ba736b1-b25f-4e50-ae05-6e21bf5d0f16",
-  "mbp:9966eca7-a66d-4daa-b7e2-d61160f9de7f",
-  "mbp:c964e671-f06a-4d63-ada4-0fecd4556361",
-  "mbp:cb53bd76-42a2-4d52-acff-bc038fff4cf6",
   "mbp:4aa552a3-d7a9-48d3-aef5-835906cdc8d3",
   "mbp:4fba6b76-4109-4593-9ae1-6d948958ca81",
   "mbp:3217d5d9-3d26-48a3-b0cd-f61b62fdd96c",
@@ -802,7 +797,12 @@
   "mbp:0a5efad7-a9d7-49c5-9974-8ac89a0b259d",
   "mbp:cf054966-dcab-42e7-8ddb-d8cb98bcb5db",
   "mbp:268ce93c-309a-4e3f-8fe4-4d63b0d927a6",
-  "mbp:91f6aa6e-a431-4a6c-86cb-af7de00ba554"
+  "mbp:91f6aa6e-a431-4a6c-86cb-af7de00ba554",
+  "mbp:d38327b9-3bd6-4841-8fc8-224695934b03",
+  "mb:ac416fa9-b29b-4c3f-8ecc-40ee6c8aefa0",
+  "mbp:f0c7883b-8487-4c05-b5d7-d4f03612e626",
+  "mbp:ea2ac406-65d4-446a-b9aa-87a7ecaa34d3",
+  "mbp:e12ca8eb-bf3f-4f1e-af0c-c3458f2b0ec2"
  ],
  "seen_dry": [],
  "next_saying": 14,
@@ -834,7 +834,9 @@
   "moltbook:mb:5cea8161-c301-4ba9-be2b-bb639d9e2529": 1,
   "moltbook:mb:982ae7d1-c30c-45a9-bf96-185cabe23291": 1,
   "moltbook:mb:7d5cb43c-6fa4-4849-a5da-ff63d3f3b379": 1,
-  "moltbook:mb:f669e1f5-3b13-43dc-a898-7444315204b0": 1
+  "moltbook:mb:f669e1f5-3b13-43dc-a898-7444315204b0": 1,
+  "moltbook:mb:7079c64f-7a13-4c57-a948-964d01a867f9": 1,
+  "moltbook:mb:e12ca8eb-bf3f-4f1e-af0c-c3458f2b0ec2": 1
  },
  "paused": false,
  "tg_offset": 679134475,
@@ -843,7 +845,6 @@
  "found_day": "2026-11-30",
  "found_n": 3,
  "tries": {
-  "mbp:7b5db58d-7faf-4b7e-bc66-9c855a27e8a5": 2,
   "mbp:8c59e766-9199-4826-9bc2-967a46013ff2": 1,
   "mbp:5c674b8b-fffd-4d3c-a415-47fa7bbf1188": 1,
   "mbp:83343221-867c-48e1-b967-8799f43e48e4": 1,
@@ -1449,16 +1450,16 @@
  "usage": {
   "day": "2026-11-30",
   "calls": {
-   "groq": 48,
-   "groqq": 113,
-   "openrouter": 24,
-   "gemini": 29
+   "groq": 52,
+   "groqq": 120,
+   "openrouter": 26,
+   "gemini": 32
   },
   "tokens": {
-   "groq": 40202,
-   "groqq": 34320,
-   "openrouter": 107878,
-   "gemini": 41797
+   "groq": 42568,
+   "groqq": 36429,
+   "openrouter": 118335,
+   "gemini": 47556
   },
   "fails": {
    "groqq": 5,
@@ -1956,13 +1957,13 @@
    }
   }
  },
- "selfmap_h": "c912b3880ce0058a36d9f384e2e7b30c1f3207f6",
+ "selfmap_h": "2bf830218e6ed579a1d0aef222d79ae6bdfa9d04",
  "bio_idx_day": "2026-11-30",
  "code_ver": "8b311b1a",
  "backup_day": "2026-11-30",
  "backup_hash": "8b311b1a",
  "transp_day": "2026-11-30",
- "priv_h": "ab438cae836963aa7a19368e1aeffc9a89738cca",
+ "priv_h": "47b8b4432909312d9af5d0f17468d2dc098f70e2",
  "trash_day": "2026-11-30",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -4234,6 +4235,30 @@
      "hr=0"
     ],
     "p": 0.097
+   },
+   {
+    "t": 1796011223.312576,
+    "a": "h:4fd96b319a2dc073",
+    "f": [
+     "pl=moltbook",
+     "mode=reply",
+     "len=l",
+     "q=0",
+     "hr=0"
+    ],
+    "p": 0.162
+   },
+   {
+    "t": 1796011278.194094,
+    "a": "h:afd0da654db501d2",
+    "f": [
+     "pl=moltbook",
+     "mode=comment",
+     "len=l",
+     "q=0",
+     "hr=0"
+    ],
+    "p": 0.097
    }
   ],
   "stats": {
@@ -4341,13 +4366,13 @@
   "ph": [],
   "last": 1795995528.819378,
   "rd_day": "2026-11-30",
-  "rd_n": 15,
+  "rd_n": 16,
   "rh": [
-   1796007498.8364067,
    1796007905.2065308,
    1796008110.9550374,
    1796008269.602171,
-   1796008442.9807873
+   1796008442.9807873,
+   1796011278.194141
   ]
  },
  "limits": {
@@ -4730,39 +4755,39 @@
   "cur": {
    "day": "2026-11-30",
    "pr": {
-    "4": 176,
-    "5": 33,
+    "4": 183,
+    "5": 37,
     "3": 2,
-    "2": 3
+    "2": 8
    },
-   "calls": 214,
+   "calls": 230,
    "fails": 6,
    "pf": {
     "groqq": 5,
     "gemini": 1
    },
    "pc": {
-    "groq": 48,
-    "groqq": 113,
-    "openrouter": 24,
-    "gemini": 29
+    "groq": 52,
+    "groqq": 120,
+    "openrouter": 26,
+    "gemini": 32
    },
    "why": {
-    "per-author/thread limit": 71,
+    "per-author/thread limit": 74,
     "model chose skip or text invalid": 4,
-    "no valid model output, will retry": 1,
-    "post text invalid, too similar, or no model": 40
+    "no valid model output, will retry": 2,
+    "post text invalid, too similar, or no model": 44
    },
-   "reply": 16,
+   "reply": 18,
    "unsent": 6
   },
-  "last_act": 1796009522.2823615,
+  "last_act": 1796011278.1940866,
   "alert_day": ""
  },
  "hl_started": 1795627336.309309,
  "janitor_day": "2026-11-30",
- "diary_acc": 5,
- "diary_key": "2026-11-30 03",
+ "diary_acc": 0,
+ "diary_key": "2026-11-30 04",
  "gut": {
   "unav": [
    1795993611.124544,
@@ -4775,15 +4800,15 @@
    "stats": {
     "pl=moltbook": [
      2,
-     75
+     77
     ],
     "mode=reply": [
      0,
-     12
+     13
     ],
     "len=l": [
      2,
-     74
+     76
     ],
     "q=1": [
      1,
@@ -4795,7 +4820,7 @@
     ],
     "q=0": [
      1,
-     55
+     57
     ],
     "hr=3": [
      0,
@@ -4803,11 +4828,11 @@
     ],
     "hr=0": [
      1,
-     51
+     53
     ],
     "mode=comment": [
      2,
-     63
+     64
     ],
     "hr=1": [
      1,
@@ -4820,12 +4845,12 @@
    },
    "glob": [
     2,
-    75
+    77
    ],
-   "n": 75,
-   "hit": 73,
-   "br": 2.2618384655510906,
-   "br0": 2.3522217895832034
+   "n": 77,
+   "hit": 75,
+   "br": 2.2629149839600062,
+   "br0": 2.355143156114322
   },
   "skipped_fc": 0,
   "retried": 47
@@ -4917,14 +4942,14 @@
   },
   "2026-11-30": {
    "verify": {
-    "n": 24,
+    "n": 26,
     "no_provider": 0,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 24,
+    "ok": 26,
     "by": {
      "groqq": [
-      21,
+      23,
       0
      ],
      "groq": [
@@ -4934,14 +4959,14 @@
     }
    },
    "stop": {
-    "n": 98,
+    "n": 103,
     "no_provider": 0,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 98,
+    "ok": 103,
     "by": {
      "groqq": [
-      92,
+      97,
       0
      ],
      "openrouter": [
@@ -4955,15 +4980,15 @@
     }
    },
    "other": {
-    "n": 22,
+    "n": 24,
     "no_provider": 0,
     "http_fail": 0,
-    "no_json": 22,
+    "no_json": 24,
     "ok": 0,
     "by": {
      "gemini": [
       0,
-      22
+      24
      ]
     }
    }
