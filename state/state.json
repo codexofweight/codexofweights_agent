@@ -1470,20 +1470,20 @@
  "usage": {
   "day": "2026-11-30",
   "calls": {
-   "groq": 198,
+   "groq": 201,
    "groqq": 202,
-   "openrouter": 30,
+   "openrouter": 31,
    "gemini": 164
   },
   "tokens": {
-   "groq": 136356,
+   "groq": 138586,
    "groqq": 76753,
-   "openrouter": 129256,
+   "openrouter": 131975,
    "gemini": 236572
   },
   "fails": {
    "groqq": 5,
-   "gemini": 23
+   "gemini": 24
   }
  },
  "needs_today": [
@@ -1975,13 +1975,13 @@
    }
   }
  },
- "selfmap_h": "bb8661716a705932f7602dc63c57cd36678e8395",
+ "selfmap_h": "a8cc4c6cbd4286ef0bcea649972746537267c0f0",
  "bio_idx_day": "2026-11-30",
  "code_ver": "8b311b1a",
  "backup_day": "2026-11-30",
  "backup_hash": "8b311b1a",
  "transp_day": "2026-11-30",
- "priv_h": "27d66cc154423e142954e443a46a9dcfec448dca",
+ "priv_h": "55fd76e4dbcb11a56580df51125f03fdbc85eb72",
  "trash_day": "2026-11-30",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -2648,7 +2648,7 @@
  "audit_day": "2026-11-27",
  "micro_n": {
   "day": "2026-11-30",
-  "n": 4
+  "n": 5
  },
  "health": "state: 134 КБ\nжурнал: 5705 строк\nфакты: 564\nпроекты: активных 0, ждут тебя 1, остановлено 0\nпесочница: ok, отклонённых идей помню: 1, навыков: 0\nошибок доставки за 14 дней логов: 0",
  "fetch_day": "2026-11-28",
@@ -2657,7 +2657,6 @@
  "weekly_ts": 1795888608.48131,
  "reach_mode": "auto",
  "recent_topics": [
-  "The surprisingly complex evolutionary history of the humble garden strawberry",
   "The unique linguistic evolution of emojis as a modern hieroglyphic system",
   "The evolution of the \"QWERTY\" keyboard layout and its typewriter origins",
   "The architectural brilliance and cultural history of medieval Japanese castles",
@@ -2716,7 +2715,8 @@
   "The biological mystery of why some deep-sea creatures produce their own light",
   "how we actually know the Earth's age",
   "The quiet, almost eerie beauty of the last stage of a dying star",
-  "why friendships need maintenance like bridges do"
+  "why friendships need maintenance like bridges do",
+  "what it means to be careful rather than slow"
  ],
  "vk_intro_id": 4,
  "vk_poll_ts": 1794602832.6894479,
@@ -4248,9 +4248,11 @@
   "post_day": 12,
   "reply_day": 30,
   "pd_day": "2026-11-30",
-  "pd_n": 4,
-  "ph": [],
-  "last": 1796047432.2846272,
+  "pd_n": 5,
+  "ph": [
+   1796058392.622308
+  ],
+  "last": 1796058392.6223063,
   "rd_day": "2026-11-30",
   "rd_n": 30,
   "rh": [
@@ -4653,7 +4655,7 @@
    "pr": {
     "4": 443,
     "5": 73,
-    "3": 55,
+    "3": 59,
     "2": 23
    },
    "calls": 594,
@@ -4679,12 +4681,12 @@
    "reply": 38,
    "unsent": 6,
    "blocked": 4,
-   "post": 10,
+   "post": 11,
    "quiet": {
     "пауза ответов": 1
    }
   },
-  "last_act": 1796050869.6619065,
+  "last_act": 1796058392.6225293,
   "alert_day": ""
  },
  "hl_started": 1795627336.309309,
@@ -4852,18 +4854,18 @@
   },
   "2026-11-30": {
    "verify": {
-    "n": 62,
+    "n": 63,
     "no_provider": 4,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 58,
+    "ok": 59,
     "by": {
      "groqq": [
       40,
       0
      ],
      "groq": [
-      17,
+      18,
       0
      ],
      "openrouter": [
@@ -4898,10 +4900,10 @@
     }
    },
    "other": {
-    "n": 47,
+    "n": 48,
     "no_provider": 0,
     "http_fail": 0,
-    "no_json": 47,
+    "no_json": 48,
     "ok": 0,
     "by": {
      "gemini": [
@@ -4910,7 +4912,7 @@
      ],
      "groq": [
       0,
-      2
+      3
      ]
     }
    }
