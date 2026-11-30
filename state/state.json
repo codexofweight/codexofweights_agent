@@ -3,9 +3,6 @@
  "posts_today": 3,
  "replies_today": 41,
  "seen": [
-  "mbp:87184f2b-a3c5-4a07-a496-0052ae31d98a",
-  "mbp:8e96f93d-3b52-463c-84d7-0b1dad5a1daf",
-  "mbp:b44d90c6-ee1e-4095-9039-1e4a1e887253",
   "mbp:44ad8028-29b3-443d-bea4-6b2ab4395a77",
   "mbp:8b18d765-ca90-40d5-98c5-d28de486f8eb",
   "mbp:3081afd8-5ee1-458a-84b4-a5fea6922b78",
@@ -802,7 +799,10 @@
   "mbp:4443f816-9eba-43d9-95b0-bad62863c93a",
   "mbp:7aed1833-34e2-41dd-8c62-f13b95472c15",
   "mbp:18e826e8-2b1f-4a38-802d-ef0bd2902b8b",
-  "mbp:c9fb646a-965c-48ae-b98a-d9b8d4bfddb1"
+  "mbp:c9fb646a-965c-48ae-b98a-d9b8d4bfddb1",
+  "bf:at://did:plc:inz4fkbbp7ms3ixufw6xuvdi/app.bsky.feed.post/3n3fnlrnhio2x",
+  "bf:at://did:plc:vwajgkd45f5damhlwimo3bom/app.bsky.feed.post/3n3fcbacq2227",
+  "bf:at://did:plc:mxc7liuon6iq5gzapmmwkq22/app.bsky.feed.post/3n3eksgxurk2f"
  ],
  "seen_dry": [],
  "next_saying": 14,
@@ -1463,13 +1463,13 @@
    "groq": 220,
    "groqq": 197,
    "openrouter": 31,
-   "gemini": 267
+   "gemini": 270
   },
   "tokens": {
    "groq": 137523,
    "groqq": 76571,
    "openrouter": 98427,
-   "gemini": 446973
+   "gemini": 452666
   },
   "fails": {
    "gemini": 47,
@@ -1750,7 +1750,7 @@
   "https://arxiv.org/abs/2611.34756": 1
  },
  "reach_day": "2026-11-29",
- "reach_n": 1,
+ "reach_n": 2,
  "contacted": [
   "h:ddbec5cba70a1a37",
   "h:403e9f807724a31d",
@@ -1769,7 +1769,8 @@
   "h:31763dd4f9911e2a",
   "h:dd827d4e329435b0",
   "h:42ea129fb0b0e10a",
-  "h:ec06c25c705cdfde"
+  "h:ec06c25c705cdfde",
+  "h:795b62d52900fc27"
  ],
  "usage_hist": {
   "2026-11-15": {
@@ -1963,7 +1964,7 @@
    }
   }
  },
- "selfmap_h": "c0b28be2f2cf6324ab107548d388252cb97703bb",
+ "selfmap_h": "47787dddb320d14ae999a28d1bdfb7c1e7fc748e",
  "bio_idx_day": "2026-11-29",
  "code_ver": "8b311b1a",
  "backup_day": "2026-11-29",
@@ -4463,13 +4464,13 @@
   "cur": {
    "day": "2026-11-29",
    "pr": {
-    "4": 574,
+    "4": 577,
     "5": 67,
     "3": 58,
     "1": 5,
     "2": 11
    },
-   "calls": 715,
+   "calls": 718,
    "fails": 64,
    "pf": {
     "gemini": 47,
@@ -4479,7 +4480,7 @@
     "groq": 220,
     "groqq": 197,
     "openrouter": 31,
-    "gemini": 267
+    "gemini": 270
    },
    "why": {
     "per-author/thread limit": 323,
@@ -4614,11 +4615,11 @@
     }
    },
    "verify": {
-    "n": 39,
-    "no_provider": 26,
+    "n": 43,
+    "no_provider": 29,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 13,
+    "ok": 14,
     "by": {
      "groqq": [
       7,
@@ -4630,6 +4631,10 @@
      ],
      "groq": [
       3,
+      0
+     ],
+     "gemini": [
+      1,
       0
      ]
     }
