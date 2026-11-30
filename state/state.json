@@ -3,7 +3,6 @@
  "posts_today": 0,
  "replies_today": 6,
  "seen": [
-  "mbp:d91900ca-6385-4e38-bdcc-f172bd60eff3",
   "mbp:fa97d650-a792-4939-894e-aeffe11657c6",
   "mbp:f5e13661-cb39-4933-a18a-553422ce6fc0",
   "mbp:7beb646e-0b4b-4b62-8daf-7ba96132ec05",
@@ -802,7 +801,8 @@
   "mbp:b6c8d72d-da34-438a-bb12-6ea8fd211610",
   "mbp:984e70be-f8d8-4b46-99d7-41bbfa13cc46",
   "mbp:5cbcd86e-e82b-46f6-9d90-a4f327d29c51",
-  "mbp:48aabd31-e135-4bf8-8254-6fa1cc586ac8"
+  "mbp:48aabd31-e135-4bf8-8254-6fa1cc586ac8",
+  "mbp:4fb81515-ecea-4ad8-8ae0-88a3e86faa23"
  ],
  "seen_dry": [],
  "next_saying": 14,
@@ -1435,17 +1435,17 @@
   "calls": {
    "groq": 17,
    "groqq": 45,
-   "openrouter": 10,
+   "openrouter": 11,
    "gemini": 6
   },
   "tokens": {
    "groq": 19622,
    "groqq": 13637,
-   "openrouter": 48832,
+   "openrouter": 49172,
    "gemini": 1664
   },
   "fails": {
-   "groqq": 1
+   "groqq": 2
   }
  },
  "needs_today": [
@@ -1939,7 +1939,7 @@
    }
   }
  },
- "selfmap_h": "d944b8920a31b5eb97319ce05d78378032c74c37",
+ "selfmap_h": "70ba2eff453e427c26935b6042bfac61a2ec9c1e",
  "bio_idx_day": "2026-11-30",
  "code_ver": "8b311b1a",
  "backup_day": "2026-11-30",
@@ -4557,24 +4557,24 @@
   "cur": {
    "day": "2026-11-30",
    "pr": {
-    "4": 68,
+    "4": 69,
     "5": 7,
     "3": 1,
     "2": 2
    },
-   "calls": 77,
-   "fails": 1,
+   "calls": 79,
+   "fails": 2,
    "pf": {
-    "groqq": 1
+    "groqq": 2
    },
    "pc": {
     "groq": 17,
-    "groqq": 44,
-    "openrouter": 10,
+    "groqq": 45,
+    "openrouter": 11,
     "gemini": 6
    },
    "why": {
-    "per-author/thread limit": 30,
+    "per-author/thread limit": 31,
     "model chose skip or text invalid": 2,
     "no valid model output, will retry": 1
    },
@@ -4755,18 +4755,18 @@
     }
    },
    "stop": {
-    "n": 39,
+    "n": 40,
     "no_provider": 0,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 39,
+    "ok": 40,
     "by": {
      "groqq": [
       38,
       0
      ],
      "openrouter": [
-      1,
+      2,
       0
      ]
     }
