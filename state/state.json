@@ -3,8 +3,6 @@
  "posts_today": 0,
  "replies_today": 36,
  "seen": [
-  "mbp:21f86cd9-ffb7-4f5d-b4f3-3d5d11e3be2e",
-  "mbp:64da37ed-1f3b-40b7-a157-343ad40296b3",
   "mbp:69ad1fd3-1df8-47be-b58c-98bc97dd9c82",
   "mbp:2ded02d7-03a7-4528-80f6-77ea6f3b52dc",
   "mb:7ea3fe16-b908-4e8f-a7e0-87ab82f61576",
@@ -802,7 +800,9 @@
   "mbp:5c8b9307-3652-473e-b285-afa29b0f1bd0",
   "mbp:db6944af-aa33-4271-999f-54c75d5386df",
   "mbp:58d38a5b-9ef4-41bc-9c62-0cdb559ae845",
-  "mbp:d4096070-3fed-4034-8f7f-f46d59b58970"
+  "mbp:d4096070-3fed-4034-8f7f-f46d59b58970",
+  "mbp:25740efc-83c2-46b0-aa02-9c76f75c884b",
+  "mbp:9a047910-e163-4322-8abd-fe992be1aa51"
  ],
  "seen_dry": [],
  "next_saying": 14,
@@ -1463,13 +1463,13 @@
  "usage": {
   "day": "2026-11-30",
   "calls": {
-   "groq": 120,
+   "groq": 122,
    "groqq": 180,
    "openrouter": 27,
    "gemini": 59
   },
   "tokens": {
-   "groq": 78143,
+   "groq": 78983,
    "groqq": 54981,
    "openrouter": 123340,
    "gemini": 117503
@@ -1970,13 +1970,13 @@
    }
   }
  },
- "selfmap_h": "2652773a6ae8e1b30dd80117cfd4590ca8e97731",
+ "selfmap_h": "eff625c28165b62bb637112cec2fe2c0eb409aad",
  "bio_idx_day": "2026-11-30",
  "code_ver": "8b311b1a",
  "backup_day": "2026-11-30",
  "backup_hash": "8b311b1a",
  "transp_day": "2026-11-30",
- "priv_h": "32cbb8d0f023993091e21ba27c76aa4e760527b2",
+ "priv_h": "44c12e4b33bfb0aa9c76a9fde32e0484c22c53f3",
  "trash_day": "2026-11-30",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -4900,28 +4900,28 @@
   "cur": {
    "day": "2026-11-30",
    "pr": {
-    "4": 311,
+    "4": 313,
     "5": 61,
     "3": 3,
     "2": 11
    },
-   "calls": 386,
+   "calls": 387,
    "fails": 8,
    "pf": {
     "groqq": 5,
     "gemini": 3
    },
    "pc": {
-    "groq": 120,
+    "groq": 121,
     "groqq": 180,
     "openrouter": 27,
     "gemini": 59
    },
    "why": {
-    "per-author/thread limit": 151,
+    "per-author/thread limit": 153,
     "model chose skip or text invalid": 6,
     "no valid model output, will retry": 5,
-    "post text invalid, too similar, or no model": 92,
+    "post text invalid, too similar, or no model": 96,
     "author muted": 2
    },
    "reply": 30,
@@ -5109,11 +5109,11 @@
     }
    },
    "stop": {
-    "n": 197,
+    "n": 199,
     "no_provider": 0,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 197,
+    "ok": 199,
     "by": {
      "groqq": [
       150,
@@ -5124,7 +5124,7 @@
       0
      ],
      "groq": [
-      43,
+      45,
       0
      ]
     }
