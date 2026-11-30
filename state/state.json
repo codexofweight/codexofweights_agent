@@ -3,7 +3,6 @@
  "posts_today": 0,
  "replies_today": 22,
  "seen": [
-  "mbp:33750587-5eec-476c-add1-0e2ad83e35da",
   "mbp:ef98c63b-26b6-427f-97ce-2ac2e496d50b",
   "mbp:48e689fd-4e9b-4f6f-a018-bcb52dac2025",
   "mbp:820b5121-6c08-485b-b87e-979a33697b87",
@@ -802,7 +801,8 @@
   "mbp:982ae7d1-c30c-45a9-bf96-185cabe23291",
   "mbp:7d5cb43c-6fa4-4849-a5da-ff63d3f3b379",
   "mbp:0dbf529f-67e7-4fd4-8665-f980db10dbdc",
-  "mbp:f669e1f5-3b13-43dc-a898-7444315204b0"
+  "mbp:f669e1f5-3b13-43dc-a898-7444315204b0",
+  "mbp:0a5efad7-a9d7-49c5-9974-8ac89a0b259d"
  ],
  "seen_dry": [],
  "next_saying": 14,
@@ -1450,13 +1450,13 @@
   "day": "2026-11-30",
   "calls": {
    "groq": 48,
-   "groqq": 109,
+   "groqq": 110,
    "openrouter": 24,
    "gemini": 29
   },
   "tokens": {
    "groq": 40202,
-   "groqq": 33040,
+   "groqq": 33340,
    "openrouter": 107878,
    "gemini": 41797
   },
@@ -1956,7 +1956,7 @@
    }
   }
  },
- "selfmap_h": "97ab7240aea45a3fdb4d727efbb9f708206bf4bf",
+ "selfmap_h": "61a0346e1c020ab65f45f49626f87f95f02c4bc7",
  "bio_idx_day": "2026-11-30",
  "code_ver": "8b311b1a",
  "backup_day": "2026-11-30",
@@ -4730,12 +4730,12 @@
   "cur": {
    "day": "2026-11-30",
    "pr": {
-    "4": 172,
+    "4": 173,
     "5": 33,
     "3": 2,
     "2": 3
    },
-   "calls": 210,
+   "calls": 211,
    "fails": 6,
    "pf": {
     "groqq": 5,
@@ -4743,15 +4743,15 @@
    },
    "pc": {
     "groq": 48,
-    "groqq": 109,
+    "groqq": 110,
     "openrouter": 24,
     "gemini": 29
    },
    "why": {
-    "per-author/thread limit": 67,
+    "per-author/thread limit": 68,
     "model chose skip or text invalid": 4,
     "no valid model output, will retry": 1,
-    "post text invalid, too similar, or no model": 28
+    "post text invalid, too similar, or no model": 32
    },
    "reply": 16,
    "unsent": 6
@@ -4934,14 +4934,14 @@
     }
    },
    "stop": {
-    "n": 94,
+    "n": 95,
     "no_provider": 0,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 94,
+    "ok": 95,
     "by": {
      "groqq": [
-      88,
+      89,
       0
      ],
      "openrouter": [
