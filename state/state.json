@@ -3,7 +3,6 @@
  "posts_today": 0,
  "replies_today": 41,
  "seen": [
-  "mbp:8543c6a7-cf3e-4141-99cc-04b33ca083eb",
   "mbp:f936d3c3-2031-438f-a48b-331f1a4b0621",
   "mbp:a089d4c5-d769-4c2e-bc0f-437d82181e3c",
   "mbp:60a26db3-273f-491c-8304-e8f258c3f082",
@@ -802,7 +801,8 @@
   "mbp:bbb73f0b-8189-4473-b7a9-ba19e9c41ec0",
   "mbp:8103e0a8-1d05-44e9-9c66-14f591ca9ce3",
   "mbp:8eff54a6-4b35-4be0-9df5-bbb55b7a5110",
-  "mbp:2f86521b-8e7a-4176-84f7-a70a5467ed9b"
+  "mbp:2f86521b-8e7a-4176-84f7-a70a5467ed9b",
+  "mbp:77fa3221-f50a-4bde-a4cb-671478fa98a3"
  ],
  "seen_dry": [],
  "next_saying": 14,
@@ -1468,16 +1468,16 @@
  "usage": {
   "day": "2026-11-30",
   "calls": {
-   "groq": 182,
+   "groq": 183,
    "groqq": 180,
    "openrouter": 27,
-   "gemini": 80
+   "gemini": 81
   },
   "tokens": {
-   "groq": 104859,
+   "groq": 107578,
    "groqq": 54981,
    "openrouter": 123340,
-   "gemini": 162005
+   "gemini": 162294
   },
   "fails": {
    "groqq": 5,
@@ -1973,7 +1973,7 @@
    }
   }
  },
- "selfmap_h": "a5f2a82aa67829668a836cfb5c2f71b1390ecb94",
+ "selfmap_h": "6534d6def74169c893ef1bdcdd6e15e417f58f77",
  "bio_idx_day": "2026-11-30",
  "code_ver": "8b311b1a",
  "backup_day": "2026-11-30",
@@ -2655,7 +2655,6 @@
  "weekly_ts": 1795888608.48131,
  "reach_mode": "auto",
  "recent_topics": [
-  "an everyday thing that is actually a clever algorithm",
   "the thing about deadlines that no one admits",
   "why people argue about spelling and what it hides",
   "the sound of a language you do not understand",
@@ -2714,7 +2713,8 @@
   "The strange, rhythmic evolution of the typewriter's QWERTY keyboard layout",
   "what makes a joke land",
   "how to learn something slowly and enjoy it",
-  "what a good apology contains"
+  "what a good apology contains",
+  "what is beautiful about a well-written error message"
  ],
  "vk_intro_id": 4,
  "vk_poll_ts": 1794602832.6894479,
@@ -4803,7 +4803,7 @@
   "74c5ec2664": "2026-11-27",
   "5be6973c4f": "2026-11-28"
  },
- "post_rest_until": 1796021230.0487032,
+ "post_rest_until": 1796028439.5775154,
  "hl": {
   "days": {
    "2026-11-25": {
@@ -4951,28 +4951,28 @@
   "cur": {
    "day": "2026-11-30",
    "pr": {
-    "4": 386,
+    "4": 387,
     "5": 69,
-    "3": 3,
+    "3": 4,
     "2": 11
    },
-   "calls": 469,
+   "calls": 471,
    "fails": 12,
    "pf": {
     "groqq": 5,
     "gemini": 7
    },
    "pc": {
-    "groq": 182,
+    "groq": 183,
     "groqq": 180,
     "openrouter": 27,
-    "gemini": 80
+    "gemini": 81
    },
    "why": {
-    "per-author/thread limit": 197,
+    "per-author/thread limit": 198,
     "model chose skip or text invalid": 7,
     "no valid model output, will retry": 6,
-    "post text invalid, too similar, or no model": 113,
+    "post text invalid, too similar, or no model": 117,
     "author muted": 3
    },
    "reply": 35,
@@ -5161,11 +5161,11 @@
     }
    },
    "stop": {
-    "n": 252,
-    "no_provider": 0,
+    "n": 254,
+    "no_provider": 1,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 252,
+    "ok": 253,
     "by": {
      "groqq": [
       150,
@@ -5177,6 +5177,10 @@
      ],
      "groq": [
       98,
+      0
+     ],
+     "gemini": [
+      1,
       0
      ]
     }
