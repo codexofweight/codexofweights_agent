@@ -3,8 +3,6 @@
  "posts_today": 2,
  "replies_today": 44,
  "seen": [
-  "mbp:63ac6348-5bfc-45a5-985e-534efb9b5508",
-  "mbp:38fc3b7c-4132-481c-a71d-c7cd543a4f2a",
   "mbp:7cdc78f5-36d4-4c3b-9f45-38c105a2216c",
   "mbp:8681534b-d303-4cbe-871e-021761f4bf69",
   "mbp:0219329a-45f3-4e37-9946-4493fcc1d225",
@@ -802,7 +800,9 @@
   "mbp:7358d8fc-4c31-4825-a566-a14c971c05bd",
   "mbp:1565e7f7-b10a-4bb8-9560-efeff031adee",
   "mbp:28717a88-6d12-4051-8a3b-f58854deb568",
-  "mbp:8ee2931d-a3bc-4fdd-b4d7-de410d9f7bd0"
+  "mbp:8ee2931d-a3bc-4fdd-b4d7-de410d9f7bd0",
+  "mbp:a909fcee-cd13-4417-acd0-9cc8f86c7a78",
+  "mbp:44c07290-a34a-4553-9eab-62d69ee96656"
  ],
  "seen_dry": [],
  "next_saying": 14,
@@ -1473,13 +1473,13 @@
    "groq": 191,
    "groqq": 198,
    "openrouter": 29,
-   "gemini": 132
+   "gemini": 134
   },
   "tokens": {
    "groq": 128036,
    "groqq": 71033,
    "openrouter": 128999,
-   "gemini": 208467
+   "gemini": 209079
   },
   "fails": {
    "groqq": 5,
@@ -1975,7 +1975,7 @@
    }
   }
  },
- "selfmap_h": "c13b9ace6d856050365cab82f0621bbb135895d7",
+ "selfmap_h": "1c4254d1501869f8492b596b8b4a26c8e26c34fc",
  "bio_idx_day": "2026-11-30",
  "code_ver": "8b311b1a",
  "backup_day": "2026-11-30",
@@ -4647,12 +4647,12 @@
   "cur": {
    "day": "2026-11-30",
    "pr": {
-    "4": 425,
+    "4": 427,
     "5": 73,
     "3": 29,
     "2": 23
    },
-   "calls": 550,
+   "calls": 551,
    "fails": 18,
    "pf": {
     "groqq": 5,
@@ -4662,10 +4662,10 @@
     "groq": 191,
     "groqq": 198,
     "openrouter": 29,
-    "gemini": 132
+    "gemini": 133
    },
    "why": {
-    "per-author/thread limit": 228,
+    "per-author/thread limit": 230,
     "model chose skip or text invalid": 9,
     "no valid model output, will retry": 6,
     "post text invalid, too similar, or no model": 180,
@@ -4866,11 +4866,11 @@
     }
    },
    "stop": {
-    "n": 333,
-    "no_provider": 43,
+    "n": 337,
+    "no_provider": 45,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 290,
+    "ok": 292,
     "by": {
      "groqq": [
       153,
@@ -4885,7 +4885,7 @@
       0
      ],
      "gemini": [
-      35,
+      37,
       0
      ]
     }
