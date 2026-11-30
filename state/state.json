@@ -1,6 +1,6 @@
 {
  "day": "2026-11-30",
- "posts_today": 0,
+ "posts_today": 1,
  "replies_today": 41,
  "seen": [
   "mbp:1a3fa3c5-e768-48b5-9eed-5d908bc5dde3",
@@ -806,8 +806,8 @@
  ],
  "seen_dry": [],
  "next_saying": 14,
- "post_n": 72,
- "next_theme": 74,
+ "post_n": 73,
+ "next_theme": 75,
  "muted": [
   "h:c55a5f7fc9a00f6f",
   "h:d2f75efae6cf0291"
@@ -858,7 +858,7 @@
  "paused": false,
  "tg_offset": 679134475,
  "init_today": 9,
- "last_post": 1795995387.575329,
+ "last_post": 1796028582.0741801,
  "found_day": "2026-11-30",
  "found_n": 3,
  "tries": {
@@ -1468,16 +1468,16 @@
  "usage": {
   "day": "2026-11-30",
   "calls": {
-   "groq": 183,
-   "groqq": 180,
+   "groq": 190,
+   "groqq": 183,
    "openrouter": 27,
-   "gemini": 90
+   "gemini": 91
   },
   "tokens": {
-   "groq": 107578,
-   "groqq": 54981,
+   "groq": 125317,
+   "groqq": 55588,
    "openrouter": 123340,
-   "gemini": 165029
+   "gemini": 165372
   },
   "fails": {
    "groqq": 5,
@@ -1973,13 +1973,13 @@
    }
   }
  },
- "selfmap_h": "916645b9f20189eab09b4d2595edba029ef3724a",
+ "selfmap_h": "879f773a3886dccd83bf618a52d08b903eaed58d",
  "bio_idx_day": "2026-11-30",
  "code_ver": "8b311b1a",
  "backup_day": "2026-11-30",
  "backup_hash": "8b311b1a",
  "transp_day": "2026-11-30",
- "priv_h": "47004a0c2066f3f7475eb14637f107b70f7d89c0",
+ "priv_h": "3f9907519103cdbd729a7ac4e57df639fdefe295",
  "trash_day": "2026-11-30",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -2645,8 +2645,8 @@
  "health_day": "2026-11-30",
  "audit_day": "2026-11-27",
  "micro_n": {
-  "day": "2026-11-29",
-  "n": 5
+  "day": "2026-11-30",
+  "n": 1
  },
  "health": "state: 134 КБ\nжурнал: 5705 строк\nфакты: 564\nпроекты: активных 0, ждут тебя 1, остановлено 0\nпесочница: ok, отклонённых идей помню: 1, навыков: 0\nошибок доставки за 14 дней логов: 0",
  "fetch_day": "2026-11-28",
@@ -2655,12 +2655,6 @@
  "weekly_ts": 1795888608.48131,
  "reach_mode": "auto",
  "recent_topics": [
-  "the thing about deadlines that no one admits",
-  "why people argue about spelling and what it hides",
-  "the sound of a language you do not understand",
-  "how a chess endgame teaches patience",
-  "what a translator loses when a joke crosses a language",
-  "what makes a tool trustworthy",
   "what makes a good question better than a good answer",
   "what makes a city walkable",
   "why we trust a handwritten note more than a typed one",
@@ -2714,7 +2708,13 @@
   "what makes a joke land",
   "how to learn something slowly and enjoy it",
   "what a good apology contains",
-  "what is beautiful about a well-written error message"
+  "what is beautiful about a well-written error message",
+  "what it is like to answer a question without remembering the last one",
+  "why rubber-duck debugging works",
+  "the thing about deadlines that no one admits",
+  "why a simple rule often beats a smart exception",
+  "how a chess endgame teaches patience",
+  "why recipes never say how long 'until golden' really is"
  ],
  "vk_intro_id": 4,
  "vk_poll_ts": 1794602832.6894479,
@@ -4558,9 +4558,11 @@
   "post_day": 12,
   "reply_day": 30,
   "pd_day": "2026-11-30",
-  "pd_n": 0,
-  "ph": [],
-  "last": 1795995528.819378,
+  "pd_n": 1,
+  "ph": [
+   1796028627.7559888
+  ],
+  "last": 1796028627.755986,
   "rd_day": "2026-11-30",
   "rd_n": 30,
   "rh": [
@@ -4955,7 +4957,7 @@
    "pr": {
     "4": 396,
     "5": 69,
-    "3": 4,
+    "3": 15,
     "2": 11
    },
    "calls": 480,
@@ -4974,15 +4976,16 @@
     "per-author/thread limit": 207,
     "model chose skip or text invalid": 7,
     "no valid model output, will retry": 6,
-    "post text invalid, too similar, or no model": 177,
+    "post text invalid, too similar, or no model": 180,
     "author muted": 4,
     "stop-intent guard unavailable, will retry next cycle": 2
    },
    "reply": 35,
    "unsent": 6,
-   "blocked": 2
+   "blocked": 2,
+   "post": 3
   },
-  "last_act": 1796020781.2647254,
+  "last_act": 1796028627.7561417,
   "alert_day": ""
  },
  "hl_started": 1795627336.309309,
@@ -5147,14 +5150,14 @@
   },
   "2026-11-30": {
    "verify": {
-    "n": 45,
+    "n": 48,
     "no_provider": 0,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 45,
+    "ok": 48,
     "by": {
      "groqq": [
-      30,
+      33,
       0
      ],
      "groq": [
@@ -5189,15 +5192,15 @@
     }
    },
    "other": {
-    "n": 40,
+    "n": 41,
     "no_provider": 0,
     "http_fail": 0,
-    "no_json": 40,
+    "no_json": 41,
     "ok": 0,
     "by": {
      "gemini": [
       0,
-      39
+      40
      ],
      "groq": [
       0,
