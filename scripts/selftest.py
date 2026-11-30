@@ -479,4 +479,24 @@ def run(g):
     finally:
         g["_llm_before_fail"] = old_inner_f; g["ST"].pop("vf", None)
         if old_vf is not None: g["ST"]["vf"] = old_vf
+    # 14n: silent tidiness: old pending ideas expire by themselves, module proposals are off, nothing is called "owner rejected"
+    import tempfile as _tf
+    old_pd = {k_: g["ST"].get(k_) for k_ in ("pend_day", "pend_seen", "rejected", "asks")}; os.makedirs(g["P"]("tools_pending"), exist_ok=True); os.makedirs(g["P"]("modules_pending"), exist_ok=True)
+    fm_ = g["P"]("modules_pending/zz_tidy_test.md"); ft_ = g["P"]("tools_pending/zz_tidy_tool.json")
+    try:
+        open(fm_, "w").write("x"); open(ft_, "w").write("{}")
+        g["ST"]["pend_day"] = {"zz_tidy_test": "2000-01-01"}; g["ST"]["rejected"] = {}; g["ST"]["pend_seen"] = {}
+        n_ = g["pend_expire"]()
+        check("a design waiting 14+ days expires and is not proposed again", n_ == 1 and not os.path.exists(fm_) and os.path.exists(ft_) and "zz_tidy_test" in g["ST"]["rejected"] and "zz_tidy_tool" in g["ST"]["pend_day"], (n_, g["ST"]["pend_day"]))
+        called_ = []; old_cm = g["_cm_tidy_raw"]; g["_cm_tidy_raw"] = lambda: called_.append(1)
+        try: g["create_module"](); off_ = not called_; g["ST"].setdefault("cfg", {})["propose_modules"] = 1; g["create_module"](); on_ = bool(called_)
+        finally: g["_cm_tidy_raw"] = old_cm; g["ST"].get("cfg", {}).pop("propose_modules", None)
+        check("module proposals are off by default and come back with /cfg propose_modules 1", off_ and on_, (off_, on_))
+    finally:
+        for f_ in (fm_, ft_):
+            try: os.remove(f_)
+            except OSError: pass
+        for k_, v_ in old_pd.items():
+            g["ST"].pop(k_, None)
+            if v_ is not None: g["ST"][k_] = v_
     return bad
