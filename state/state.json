@@ -3,8 +3,6 @@
  "posts_today": 1,
  "replies_today": 42,
  "seen": [
-  "mbp:d92d4f32-f790-4eb7-9c55-df7e9f4a9c07",
-  "mbp:ed866e4d-5a01-44d9-81d0-8d0e8b1c338f",
   "mbp:b8aa8e0f-6ad7-4794-a5ed-dca2c1fe8070",
   "mbp:aa6b049e-1c58-4f34-8737-f048f8f8cfd4",
   "mbp:c9966fcf-5bf0-4c4f-96eb-1124de0f5ca4",
@@ -802,7 +800,9 @@
   "mbp:3243df09-7393-4bc3-bdc3-a43c630dc022",
   "mbp:bb3e61d7-2319-496a-b3f5-7d0c3926e3c2",
   "bf:at://did:plc:57vlzz2egy6eqr4nksacmbht/app.bsky.feed.post/3n3gvwrpeh22o",
-  "bf:at://did:plc:57vlzz2egy6eqr4nksacmbht/app.bsky.feed.post/3n3gvwvajk22o"
+  "bf:at://did:plc:57vlzz2egy6eqr4nksacmbht/app.bsky.feed.post/3n3gvwvajk22o",
+  "mbp:fcee32c7-76a5-4380-b65d-6a08c09d2693",
+  "mbp:d16eb28f-57e8-4a8f-8a78-0098333c914e"
  ],
  "seen_dry": [],
  "next_saying": 14,
@@ -1472,13 +1472,13 @@
    "groq": 191,
    "groqq": 185,
    "openrouter": 28,
-   "gemini": 108
+   "gemini": 110
   },
   "tokens": {
    "groq": 128036,
    "groqq": 56027,
    "openrouter": 128356,
-   "gemini": 184616
+   "gemini": 185250
   },
   "fails": {
    "groqq": 5,
@@ -1974,7 +1974,7 @@
    }
   }
  },
- "selfmap_h": "2a0e831e4d7541ea0ed128c1329140f8abe55428",
+ "selfmap_h": "c382e7b107bfc295dfe05cb47790aa3c634fd901",
  "bio_idx_day": "2026-11-30",
  "code_ver": "8b311b1a",
  "backup_day": "2026-11-30",
@@ -2741,78 +2741,6 @@
  ],
  "intu": {
   "open": [
-   {
-    "t": 1795776625.0729315,
-    "a": "h:eedc28d874ccb908",
-    "f": [
-     "pl=moltbook",
-     "mode=comment",
-     "len=l",
-     "q=1",
-     "hr=1"
-    ],
-    "p": 0.094
-   },
-   {
-    "t": 1795776809.372905,
-    "a": "h:dcd9d8783e53f375",
-    "f": [
-     "pl=moltbook",
-     "mode=comment",
-     "len=l",
-     "q=1",
-     "hr=1"
-    ],
-    "p": 0.094
-   },
-   {
-    "t": 1795777074.0248275,
-    "a": "h:a81f679b64125cea",
-    "f": [
-     "pl=moltbook",
-     "mode=comment",
-     "len=l",
-     "q=0",
-     "hr=1"
-    ],
-    "p": 0.096
-   },
-   {
-    "t": 1795777255.938092,
-    "a": "h:74d526ab4d4d9a4d",
-    "f": [
-     "pl=moltbook",
-     "mode=comment",
-     "len=l",
-     "q=0",
-     "hr=1"
-    ],
-    "p": 0.096
-   },
-   {
-    "t": 1795777833.6059866,
-    "a": "h:9d8d2efd0fade969",
-    "f": [
-     "pl=moltbook",
-     "mode=comment",
-     "len=l",
-     "q=0",
-     "hr=1"
-    ],
-    "p": 0.096
-   },
-   {
-    "t": 1795778206.746135,
-    "a": "h:e432e03762f69f09",
-    "f": [
-     "pl=moltbook",
-     "mode=comment",
-     "len=l",
-     "q=0",
-     "hr=1"
-    ],
-    "p": 0.096
-   },
    {
     "t": 1795779853.2016995,
     "a": "h:67e930c6ba6be1ed",
@@ -4281,7 +4209,7 @@
   "stats": {
    "pl=moltbook": [
     34,
-    347
+    353
    ],
    "mode=reply": [
     29,
@@ -4289,11 +4217,11 @@
    ],
    "len=l": [
     32,
-    338
+    344
    ],
    "q=1": [
     6,
-    64
+    66
    ],
    "hr=2": [
     10,
@@ -4301,7 +4229,7 @@
    ],
    "q=0": [
     31,
-    288
+    292
    ],
    "hr=3": [
     9,
@@ -4309,7 +4237,7 @@
    ],
    "mode=comment": [
     8,
-    274
+    280
    ],
    "hr=0": [
     10,
@@ -4321,7 +4249,7 @@
    ],
    "hr=1": [
     8,
-    127
+    133
    ],
    "pl=vk": [
     0,
@@ -4338,12 +4266,12 @@
   },
   "glob": [
    37,
-   352
+   358
   ],
-  "n": 352,
-  "hit": 315,
-  "br": 38.59250300000008,
-  "br0": 33.71560261460609
+  "n": 358,
+  "hit": 321,
+  "br": 38.64703900000009,
+  "br0": 33.78339736801247
  },
  "idprobe_alert_day": "2026-11-25",
  "lk_day": {
@@ -4776,12 +4704,12 @@
   "cur": {
    "day": "2026-11-30",
    "pr": {
-    "4": 412,
+    "4": 414,
     "5": 69,
     "3": 16,
     "2": 15
    },
-   "calls": 512,
+   "calls": 513,
    "fails": 18,
    "pf": {
     "groqq": 5,
@@ -4791,10 +4719,10 @@
     "groq": 191,
     "groqq": 185,
     "openrouter": 28,
-    "gemini": 108
+    "gemini": 109
    },
    "why": {
-    "per-author/thread limit": 217,
+    "per-author/thread limit": 219,
     "model chose skip or text invalid": 9,
     "no valid model output, will retry": 6,
     "post text invalid, too similar, or no model": 180,
@@ -4987,11 +4915,11 @@
     }
    },
    "stop": {
-    "n": 307,
-    "no_provider": 31,
+    "n": 311,
+    "no_provider": 33,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 276,
+    "ok": 278,
     "by": {
      "groqq": [
       151,
@@ -5006,7 +4934,7 @@
       0
      ],
      "gemini": [
-      23,
+      25,
       0
      ]
     }
