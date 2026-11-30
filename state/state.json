@@ -3,7 +3,6 @@
  "posts_today": 0,
  "replies_today": 41,
  "seen": [
-  "mbp:1a7e93f2-3067-4546-b79e-76ad95c0d73e",
   "mbp:2075107d-16ef-42f7-a0e9-8e031f0728ca",
   "mbp:cebf9e27-e846-4f22-8ad9-cce0a60f2a79",
   "mbp:d028c9e8-8cf2-4623-be3e-46c44f74e6f2",
@@ -802,7 +801,8 @@
   "mbp:408230e9-9ded-4cf1-bc9e-e23b8ce3ff67",
   "mbp:8630fdc2-d915-4475-972f-9f72ab981bab",
   "mbp:b0013e9a-1856-475b-9fee-2fdd9b3adbc7",
-  "mbp:7a3ac57d-1180-480e-b72a-463c577f1370"
+  "mbp:7a3ac57d-1180-480e-b72a-463c577f1370",
+  "mbp:3e601020-e05f-4d3d-b0a1-482e9891f824"
  ],
  "seen_dry": [],
  "next_saying": 14,
@@ -1471,13 +1471,13 @@
    "groq": 183,
    "groqq": 180,
    "openrouter": 27,
-   "gemini": 85
+   "gemini": 86
   },
   "tokens": {
    "groq": 107578,
    "groqq": 54981,
    "openrouter": 123340,
-   "gemini": 163517
+   "gemini": 163819
   },
   "fails": {
    "groqq": 5,
@@ -1973,7 +1973,7 @@
    }
   }
  },
- "selfmap_h": "9b2eef13be59db554a731bd06da89cc8d7d9eb38",
+ "selfmap_h": "2c4d59771e74e5bd1d8bbf9dc419f52d9c101a43",
  "bio_idx_day": "2026-11-30",
  "code_ver": "8b311b1a",
  "backup_day": "2026-11-30",
@@ -4952,28 +4952,28 @@
   "cur": {
    "day": "2026-11-30",
    "pr": {
-    "4": 391,
+    "4": 392,
     "5": 69,
     "3": 4,
     "2": 11
    },
-   "calls": 474,
-   "fails": 13,
+   "calls": 476,
+   "fails": 14,
    "pf": {
     "groqq": 5,
-    "gemini": 8
+    "gemini": 9
    },
    "pc": {
     "groq": 183,
     "groqq": 180,
     "openrouter": 27,
-    "gemini": 84
+    "gemini": 86
    },
    "why": {
-    "per-author/thread limit": 202,
+    "per-author/thread limit": 203,
     "model chose skip or text invalid": 7,
     "no valid model output, will retry": 6,
-    "post text invalid, too similar, or no model": 145,
+    "post text invalid, too similar, or no model": 149,
     "author muted": 3,
     "stop-intent guard unavailable, will retry next cycle": 1
    },
@@ -5163,11 +5163,11 @@
     }
    },
    "stop": {
-    "n": 264,
-    "no_provider": 7,
+    "n": 266,
+    "no_provider": 8,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 257,
+    "ok": 258,
     "by": {
      "groqq": [
       150,
@@ -5182,7 +5182,7 @@
       0
      ],
      "gemini": [
-      5,
+      6,
       0
      ]
     }
