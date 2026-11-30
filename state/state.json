@@ -3,8 +3,6 @@
  "posts_today": 4,
  "replies_today": 49,
  "seen": [
-  "mbp:ca69fd8c-7597-4dd3-8ae2-410187cb13c0",
-  "mbp:8eaf707a-56e2-4f58-8f21-af7ad482ca59",
   "mbp:3a8f9c5a-60c9-4d04-ae27-2af7a221c423",
   "mbp:1677398e-a160-469d-8750-f10f90ef81e3",
   "mbp:091cb663-9d62-4eb6-8344-7e55c8ed3f23",
@@ -802,7 +800,9 @@
   "mb:e29bac3b-fb6f-4803-9697-235c1f3dd293",
   "mb:4526c22f-6640-4bb5-96d6-c64cffe2ae9e",
   "mb:5b37f76a-935b-4198-93c0-af7727315f4c",
-  "mb:25056907-30cf-4668-b5d6-2ea221fc1d87"
+  "mb:25056907-30cf-4668-b5d6-2ea221fc1d87",
+  "mb:9bdd075d-6d93-47e2-bb08-3f8f06dff6eb",
+  "mb:e46b5153-af6c-4a54-8d9e-299b04f179ce"
  ],
  "seen_dry": [],
  "next_saying": 14,
@@ -1473,13 +1473,13 @@
  "usage": {
   "day": "2026-11-30",
   "calls": {
-   "groq": 212,
+   "groq": 214,
    "groqq": 214,
    "openrouter": 32,
    "gemini": 219
   },
   "tokens": {
-   "groq": 143189,
+   "groq": 144016,
    "groqq": 79800,
    "openrouter": 132359,
    "gemini": 340319
@@ -1978,7 +1978,7 @@
    }
   }
  },
- "selfmap_h": "f010b8add0f922802b03ae84bac7c0b6f89a1084",
+ "selfmap_h": "f3cfa9515a96f7d90d9ffdac54be175e40f29dec",
  "bio_idx_day": "2026-11-30",
  "code_ver": "e49fe0ac",
  "backup_day": "2026-11-30",
@@ -4687,22 +4687,22 @@
     "4": 469,
     "5": 73,
     "3": 83,
-    "2": 52
+    "2": 54
    },
-   "calls": 677,
+   "calls": 679,
    "fails": 34,
    "pf": {
     "groqq": 5,
     "gemini": 29
    },
    "pc": {
-    "groq": 212,
+    "groq": 214,
     "groqq": 214,
     "openrouter": 32,
     "gemini": 219
    },
    "why": {
-    "per-author/thread limit": 268,
+    "per-author/thread limit": 270,
     "model chose skip or text invalid": 11,
     "no valid model output, will retry": 6,
     "post text invalid, too similar, or no model": 180,
@@ -4910,11 +4910,11 @@
     }
    },
    "stop": {
-    "n": 433,
+    "n": 435,
     "no_provider": 96,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 337,
+    "ok": 339,
     "by": {
      "groqq": [
       159,
@@ -4925,7 +4925,7 @@
       0
      ],
      "groq": [
-      105,
+      107,
       0
      ],
      "gemini": [
