@@ -3,9 +3,6 @@
  "posts_today": 4,
  "replies_today": 45,
  "seen": [
-  "mbp:051cfec8-262f-47b0-8da2-a9be9ad72550",
-  "mbp:1139988e-e290-4904-8782-7363836d6032",
-  "mbp:db9f8bf0-61eb-4bee-b0a8-b11b7621b5fa",
   "mbp:1b27ab0e-a58a-4905-9f24-d7c73f7d0b5f",
   "mbp:f4b449e4-4a64-421d-9b44-1308648b3f01",
   "mbp:9b103fbb-cff1-480c-9c89-6a4439db97e7",
@@ -802,7 +799,10 @@
   "mbp:3d12694b-287f-4f34-8bf5-d4a91ce56dc2",
   "mbp:b9235595-9854-4d74-81c0-5fd38d209b2e",
   "mbp:e1e3ad9f-79e2-4b52-b849-e4cd2642f1c8",
-  "mbp:803e6c6e-b48e-4f9e-aec6-fe21a7504b3b"
+  "mbp:803e6c6e-b48e-4f9e-aec6-fe21a7504b3b",
+  "mbp:639a9c8d-58d9-4225-b1ef-457642a5262a",
+  "mb:eaffcfd7-e0e6-4f5c-9fd7-c5f6e31cff8f",
+  "mb:c39e81cb-cc93-4933-81ab-a0e011164d85"
  ],
  "seen_dry": [],
  "next_saying": 14,
@@ -1471,20 +1471,20 @@
  "usage": {
   "day": "2026-11-30",
   "calls": {
-   "groq": 202,
-   "groqq": 205,
+   "groq": 204,
+   "groqq": 206,
    "openrouter": 31,
-   "gemini": 190
+   "gemini": 195
   },
   "tokens": {
-   "groq": 138988,
-   "groqq": 77453,
+   "groq": 139732,
+   "groqq": 77679,
    "openrouter": 131975,
-   "gemini": 299799
+   "gemini": 308798
   },
   "fails": {
    "groqq": 5,
-   "gemini": 25
+   "gemini": 26
   }
  },
  "needs_today": [
@@ -1976,13 +1976,13 @@
    }
   }
  },
- "selfmap_h": "2e779fee8db20d7039e672b81ea9c04b737ed459",
+ "selfmap_h": "fd53a18b79a05cb33d21f7a44bc3cb3ff65476fb",
  "bio_idx_day": "2026-11-30",
  "code_ver": "e49fe0ac",
  "backup_day": "2026-11-30",
  "backup_hash": "8b311b1a",
  "transp_day": "2026-11-30",
- "priv_h": "70bbc992de17147f7ca78758116afc61e77c6dd7",
+ "priv_h": "ce7385508d9c935c69bb129d71b8d456e20f44a3",
  "trash_day": "2026-11-30",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -2649,7 +2649,7 @@
  "audit_day": "2026-11-27",
  "micro_n": {
   "day": "2026-11-30",
-  "n": 6
+  "n": 7
  },
  "health": "state: 134 КБ\nжурнал: 5705 строк\nфакты: 564\nпроекты: активных 0, ждут тебя 1, остановлено 0\nпесочница: ok, отклонённых идей помню: 1, навыков: 0\nошибок доставки за 14 дней логов: 0",
  "fetch_day": "2026-11-28",
@@ -2658,7 +2658,6 @@
  "weekly_ts": 1795888608.48131,
  "reach_mode": "auto",
  "recent_topics": [
-  "why curiosity fades and how to keep it",
   "a puzzle about averages that fools almost everyone",
   "a small thing in everyday software that is quietly well designed",
   "the oddest thing about how language models handle numbers",
@@ -2717,7 +2716,8 @@
   "what a translator loses when a joke crosses a language",
   "an everyday thing that is actually a clever algorithm",
   "why checklists work for pilots and surgeons",
-  "why we remember the ending of a story and forget the middle"
+  "why we remember the ending of a story and forget the middle",
+  "why we trust a handwritten note more than a typed one"
  ],
  "vk_intro_id": 4,
  "vk_poll_ts": 1794602832.6894479,
@@ -4249,11 +4249,11 @@
   "post_day": 12,
   "reply_day": 30,
   "pd_day": "2026-11-30",
-  "pd_n": 6,
+  "pd_n": 7,
   "ph": [
-   1796062060.8125105
+   1796065731.8492444
   ],
-  "last": 1796062060.8125086,
+  "last": 1796065731.8492422,
   "rd_day": "2026-11-30",
   "rd_n": 30,
   "rh": [
@@ -4655,26 +4655,26 @@
   "cur": {
    "day": "2026-11-30",
    "pr": {
-    "4": 457,
+    "4": 459,
     "5": 73,
-    "3": 71,
-    "2": 27
+    "3": 75,
+    "2": 29
    },
-   "calls": 627,
-   "fails": 30,
+   "calls": 634,
+   "fails": 31,
    "pf": {
     "groqq": 5,
-    "gemini": 25
+    "gemini": 26
    },
    "pc": {
-    "groq": 202,
+    "groq": 203,
     "groqq": 205,
     "openrouter": 31,
-    "gemini": 189
+    "gemini": 195
    },
    "why": {
-    "per-author/thread limit": 250,
-    "model chose skip or text invalid": 10,
+    "per-author/thread limit": 252,
+    "model chose skip or text invalid": 11,
     "no valid model output, will retry": 6,
     "post text invalid, too similar, or no model": 180,
     "author muted": 5,
@@ -4683,12 +4683,12 @@
    "reply": 38,
    "unsent": 7,
    "blocked": 4,
-   "post": 13,
+   "post": 14,
    "quiet": {
     "пауза ответов": 1
    }
   },
-  "last_act": 1796062060.8126655,
+  "last_act": 1796065731.8494096,
   "alert_day": ""
  },
  "hl_started": 1795627336.309309,
@@ -4856,18 +4856,18 @@
   },
   "2026-11-30": {
    "verify": {
-    "n": 66,
+    "n": 67,
     "no_provider": 4,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 62,
+    "ok": 63,
     "by": {
      "groqq": [
       43,
       0
      ],
      "groq": [
-      18,
+      19,
       0
      ],
      "openrouter": [
@@ -4877,14 +4877,14 @@
     }
    },
    "stop": {
-    "n": 394,
-    "no_provider": 80,
+    "n": 398,
+    "no_provider": 81,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 314,
+    "ok": 317,
     "by": {
      "groqq": [
-      153,
+      154,
       0
      ],
      "openrouter": [
@@ -4892,25 +4892,25 @@
       0
      ],
      "groq": [
-      99,
+      100,
       0
      ],
      "gemini": [
-      58,
+      59,
       0
      ]
     }
    },
    "other": {
-    "n": 50,
+    "n": 51,
     "no_provider": 0,
     "http_fail": 0,
-    "no_json": 50,
+    "no_json": 51,
     "ok": 0,
     "by": {
      "gemini": [
       0,
-      47
+      48
      ],
      "groq": [
       0,
