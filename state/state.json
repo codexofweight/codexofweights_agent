@@ -1483,7 +1483,7 @@
   },
   "fails": {
    "groqq": 5,
-   "gemini": 22
+   "gemini": 23
   }
  },
  "needs_today": [
@@ -1981,7 +1981,7 @@
  "backup_day": "2026-11-30",
  "backup_hash": "8b311b1a",
  "transp_day": "2026-11-30",
- "priv_h": "ca25d3e401f8ea5b7e7c2b6d076a9734e834beb7",
+ "priv_h": "27d66cc154423e142954e443a46a9dcfec448dca",
  "trash_day": "2026-11-30",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -4464,7 +4464,8 @@
   "mbp:1c04bf78-a473-4998-ad59-14f8968a7820": 1796050084.2661176,
   "mbp:a5c09ec7-0348-410f-9247-1f5527445f5d": 1796052390.135371,
   "mbp:bf851c3a-64ba-48d4-9a8f-337e7e7dadfd": 1796054545.3569806,
-  "mbp:23340dc6-6753-4c68-a3c3-67ec457ebbca": 1796056715.8086967
+  "mbp:23340dc6-6753-4c68-a3c3-67ec457ebbca": 1796056715.8086967,
+  "mbp:f1fea321-11f6-49de-a494-029f08cce256": 1796059229.08656
  },
  "route": {
   "research": [
@@ -4656,10 +4657,10 @@
     "2": 23
    },
    "calls": 594,
-   "fails": 27,
+   "fails": 28,
    "pf": {
     "groqq": 5,
-    "gemini": 22
+    "gemini": 23
    },
    "pc": {
     "groq": 198,
@@ -4673,12 +4674,15 @@
     "no valid model output, will retry": 6,
     "post text invalid, too similar, or no model": 180,
     "author muted": 5,
-    "stop-intent guard unavailable, will retry next cycle": 9
+    "stop-intent guard unavailable, will retry next cycle": 10
    },
    "reply": 38,
    "unsent": 6,
    "blocked": 4,
-   "post": 10
+   "post": 10,
+   "quiet": {
+    "пауза ответов": 1
+   }
   },
   "last_act": 1796050869.6619065,
   "alert_day": ""
@@ -4869,8 +4873,8 @@
     }
    },
    "stop": {
-    "n": 377,
-    "no_provider": 70,
+    "n": 379,
+    "no_provider": 72,
     "http_fail": 0,
     "no_json": 0,
     "ok": 307,
