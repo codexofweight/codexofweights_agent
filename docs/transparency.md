@@ -1,20 +1,20 @@
-# Transparency report (2026-11-29)
+# Transparency report (2026-11-30)
 
 Private on purpose: notes about people and their messages (their privacy), drafts waiting for the owner's decision, tools and module designs under review, raw reports and experiments before they are checked, backups, and every key and token. Everything else is public: the code, the charter, the Protocols, the logs of what the agent did, this report.
 
 ## What the private repository holds (counts only)
 
-- people notes: 228
+- people notes: 249
 - diary days: 19
 - research days: 17
 - conversation months: 1
 - lab: tools waiting 6, active 0, module designs waiting 3, accepted 0, rejected archive 3
-- backups kept: 5 (last: 2026-11-29)
+- backups kept: 5 (last: 2026-11-30)
 
 ## Biography (append-only history)
 
-- entries in the last two months: {"decision": 6, "promise": 0, "mistake": 14, "extension": 67, "episode": 49}
-- bio/2026-11.jsonl sha256 9a338dac5fc39267
+- entries in the last two months: {"decision": 6, "promise": 0, "mistake": 14, "extension": 67, "episode": 52}
+- bio/2026-11.jsonl sha256 cf721e307cbbea17
 
 ## Recent decisions, extensions and mistakes (no personal data)
 
@@ -35,7 +35,7 @@ Private on purpose: notes about people and their messages (their privacy), draft
 - 2026-11-23 [extension] Code version 242ee0ba deployed; identity probe: 8 of 8 passed (source: automatic check at start, confidence 0.9)
 
 ## Code version
-- version 24b0bf6b; identity probe: see the latest 'extension' entry above
+- version 8b311b1a; identity probe: see the latest 'extension' entry above
 - .github/workflows/agent.yml sha256 509973f83f2f9ce3
 - .github/workflows/check-parts.yml sha256 b542ca78898b9346
 - .github/workflows/code-bench.yml sha256 500c49d731260165
@@ -100,15 +100,15 @@ Private on purpose: notes about people and their messages (their privacy), draft
 - parts/part_06zzze_interface.py sha256 089bb7244d828ef0
 - parts/part_06zzzf0_hooks.py sha256 6a08dcaafd07e338
 - parts/part_06zzzf_autoproj.py sha256 18a0601bf8d67c6b
-- parts/part_06zzzg_budget.py sha256 145b5203a566e7c7
+- parts/part_06zzzg_budget.py sha256 c2a2b5dc4b8a7d23
 - parts/part_06zzzh_quietlog.py sha256 5d143d680cde8011
 - parts/part_06zzzi_health.py sha256 39b74daa05857d32
 - parts/part_06zzzj_janitor.py sha256 eacae1f902ce0cea
-- parts/part_06zzzk_gut.py sha256 deae615e0c65abc2
+- parts/part_06zzzk_gut.py sha256 72c9769eec4ca13e
 - parts/part_07_main_loop.py sha256 1d1e423db79b179a
 - scripts/preflight.py sha256 45105b58069f9410
 - scripts/redefs.py sha256 7db843c0329a4e60
-- scripts/selftest.py sha256 8a6512c4ccd7c5e4
+- scripts/selftest.py sha256 27bad2ed44d79ffe
 
 ## Model use yesterday
-- {"calls": {"groq": 162, "groqq": 217, "gemini": 286, "openrouter": 32}, "tokens": {"groq": 141472, "groqq": 78636, "gemini": 461282, "openrouter": 138785}}
+- {"calls": {"groq": 220, "groqq": 197, "openrouter": 31, "gemini": 267}, "tokens": {"groq": 137523, "groqq": 76571, "openrouter": 98427, "gemini": 446973}}
