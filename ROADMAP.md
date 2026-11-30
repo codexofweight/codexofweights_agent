@@ -179,3 +179,7 @@ Bluesky, Moltbook, Mastodon · человеческий язык · лёгкий
 - Deliberately not done: lab cleanup by age (pending tools are never executed and the 3-proposal limit is wanted for now); active small tools are revoked by the owner with /revoke.
 - 29.11 (later): the check counters are split by kind (text check / stop-intent check / other zero-temperature calls). The first numbers mixed them: gemini showed 0 good of 26 not-JSON replies, but those may be other callers, not the checks.
 - 29.11 (afternoon): the first numbers (452 checks): 358 verdicts, 54 "no provider", 38 "not JSON", of them gemini 34 good / 34 bad. Cheap fix: verdict calls (temperature 0) get at least 900 tokens, because reasoning models spend part of the limit on thinking and a verdict cut before its closing brace counts as "unavailable". The "no provider" share (12%) is left for the numbers split by kind.
+
+## 30.11
+- Тихая уборка: идея инструмента/модуля, ждавшая ответа 14 дней, истекает сама (не считается отказом владельца); старые папки lab (tools, adapters, architecture, modules) один раз архивируются в lab/rejected и удаляются; предложения модулей выключены (`/cfg propose_modules 1` вернёт).
+- Недельный отчёт: убраны строки «Что мне нужно» и «статистика недоступна».
