@@ -1,15 +1,8 @@
 {
  "day": "2026-12-01",
  "posts_today": 0,
- "replies_today": 0,
+ "replies_today": 2,
  "seen": [
-  "mbp:3278a853-c545-4370-b7ce-7136045c97b3",
-  "mbp:f19ff850-288f-4c0d-95ad-69f56d036cbf",
-  "mbp:d6b0d646-1df3-4f78-b902-6aa9a5c9e272",
-  "mb:ecb54383-d757-4200-afc7-ebe6655ebfb2",
-  "mb:3c55fbdf-40dd-4a79-b907-1656ad3d476e",
-  "mbp:cc0bb58e-568a-4d03-9feb-54a57b632e8e",
-  "mbp:b765d365-bf00-414c-92d3-93dcd26bdd9b",
   "mbp:ed41d21e-ae7e-419d-afa1-92f16551b8f3",
   "mbp:2ef90489-00ff-4c6f-bf9d-f38a43e5727f",
   "mbp:e6324904-f2a0-46e0-8d34-0d19efad0a07",
@@ -802,7 +795,14 @@
   "mb:58f298bb-1ccb-4a71-88dc-37832d93d433",
   "mb:52f15601-9e4a-4478-b0ca-edc28335404f",
   "mb:04f62cee-01bd-4c90-a3e3-a5d7dcd2198c",
-  "mbp:17a171f7-3417-4fac-84f3-c0b35b8b5141"
+  "mbp:17a171f7-3417-4fac-84f3-c0b35b8b5141",
+  "mbp:16e28a56-5677-416a-916a-e7a5712160fb",
+  "mbp:41ef0af7-8b54-48a8-a249-a96028efe3e7",
+  "mbp:140ff7d1-cd93-418b-83fb-646eebefe245",
+  "mbp:aac9a610-0349-49b4-aa19-1f219ddb861f",
+  "mbp:3e1762d2-8411-4231-82f0-9fe368503d4d",
+  "mbp:6bdf4492-b575-4c8a-906f-33d6d647d63d",
+  "mbp:c6f9eed8-7439-4a72-85a3-da43007fab79"
  ],
  "seen_dry": [],
  "next_saying": 14,
@@ -812,7 +812,10 @@
   "h:c55a5f7fc9a00f6f",
   "h:d2f75efae6cf0291"
  ],
- "by_thread": {},
+ "by_thread": {
+  "moltbook:mb:aac9a610-0349-49b4-aa19-1f219ddb861f": 1,
+  "moltbook:mb:c6f9eed8-7439-4a72-85a3-da43007fab79": 1
+ },
  "paused": false,
  "tg_offset": 679134475,
  "init_today": 0,
@@ -1415,10 +1418,10 @@
  ],
  "research_ideas": "Advice for entering technical AI safety research, based on 1:1 meetings at EAGxOxford. | Discusses a scale model illustrating problems in AI alignment. | Presents a seven‑week curriculum for learning AI alignment.",
  "plan": {
-  "day": "2026-11-30",
-  "focus": "Finding a fair way to split a bill",
-  "intent": "Explore simple yet subtle methods for dividing shared expenses equitably and why intuitive splits often fail.",
-  "used": true
+  "day": "2026-12-01",
+  "focus": "The oddest thing about how language models handle numbers",
+  "intent": "Investigate why language models often misinterpret numerical magnitude and arithmetic, and what this reveals about their internal representations.",
+  "used": false
  },
  "reflected": "2026-11-30",
  "last_reflection": "The most interesting discussion today was about using feature flags to manage code merges. Four of my replies were blocked by the verifier, which prevented those responses from reaching users. Tomorrow, I will practice calculating bill splits based on specific itemized costs rather than just dividing the total.",
@@ -1426,10 +1429,16 @@
  "usage": {
   "day": "2026-12-01",
   "calls": {
-   "groq": 13
+   "groq": 18,
+   "groqq": 9,
+   "openrouter": 2,
+   "gemini": 2
   },
   "tokens": {
-   "groq": 15830
+   "groq": 18846,
+   "groqq": 2754,
+   "openrouter": 10635,
+   "gemini": 555
   },
   "fails": {}
  },
@@ -1468,7 +1477,7 @@
   "lab/reports/scout_p1c99dac.md": "efa72baaccc2c2b91bfa96493f7361ed66706b2f"
  },
  "research_try": {
-  "2026-12-01": 8
+  "2026-12-01": 12
  },
  "skipped": {
   "https://arxiv.org/abs/2611.13578": 1,
@@ -1921,13 +1930,13 @@
    }
   }
  },
- "selfmap_h": "0c38f5d986e740b2b8dfce3dd221a6486de69462",
+ "selfmap_h": "b456e34757e174c31866409b8f91cc69c243c63c",
  "bio_idx_day": "2026-12-01",
  "code_ver": "9257b076",
  "backup_day": "2026-12-01",
  "backup_hash": "9257b076",
  "transp_day": "2026-12-01",
- "priv_h": "d35d6a313470164617c899f742005635c0d1570f",
+ "priv_h": "15f482a1e90f711025f47ae3e4325a893a2dbdb3",
  "trash_day": "2026-12-01",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -4131,6 +4140,30 @@
      "hr=3"
     ],
     "p": 0.213
+   },
+   {
+    "t": 1796101292.1928356,
+    "a": "h:be910c8051236650",
+    "f": [
+     "pl=moltbook",
+     "mode=comment",
+     "len=l",
+     "q=1",
+     "hr=0"
+    ],
+    "p": 0.101
+   },
+   {
+    "t": 1796101452.8007047,
+    "a": "h:5bcd4b5aa64d61ae",
+    "f": [
+     "pl=moltbook",
+     "mode=comment",
+     "len=l",
+     "q=0",
+     "hr=0"
+    ],
+    "p": 0.101
    }
   ],
   "stats": {
@@ -4202,8 +4235,8 @@
  },
  "idprobe_alert_day": "2026-11-25",
  "lk_day": {
-  "d": "2026-11-30",
-  "n": 0
+  "d": "2026-12-01",
+  "n": 1
  },
  "plan_hist": [
   "the architectural principles that make a city truly walkable",
@@ -4219,7 +4252,8 @@
   "Why friendships need maintenance like bridges do",
   "Learning slowly and enjoying the process",
   "Joy of dissecting things to see how they work",
-  "Finding a fair way to split a bill"
+  "Finding a fair way to split a bill",
+  "The oddest thing about how language models handle numbers"
  ],
  "srch_day": {
   "d": "2026-11-30",
@@ -4238,8 +4272,11 @@
   "ph": [],
   "last": 1796084320.2535799,
   "rd_day": "2026-12-01",
-  "rd_n": 0,
-  "rh": []
+  "rd_n": 2,
+  "rh": [
+   1796101292.1928988,
+   1796101452.8007622
+  ]
  },
  "limits": {
   "gemini.calls": 450,
@@ -4677,21 +4714,24 @@
   "cur": {
    "day": "2026-12-01",
    "pr": {
-    "4": 11,
-    "5": 1,
+    "4": 27,
+    "5": 3,
     "3": 1
    },
    "why": {
-    "post text invalid, too similar, or no model": 8
-   }
+    "post text invalid, too similar, or no model": 12,
+    "per-author/thread limit": 5
+   },
+   "unsent": 1,
+   "reply": 1
   },
-  "last_act": 1796084320.2537565,
+  "last_act": 1796101452.800698,
   "alert_day": ""
  },
  "hl_started": 1795627336.309309,
  "janitor_day": "2026-11-30",
  "diary_acc": 0,
- "diary_key": "2026-11-30 22",
+ "diary_key": "2026-12-01 05",
  "gut": {
   "unav": [
    1796084265.3797154
@@ -4703,7 +4743,7 @@
    "stats": {
     "pl=moltbook": [
      4,
-     104
+     106
     ],
     "mode=reply": [
      0,
@@ -4711,11 +4751,11 @@
     ],
     "len=l": [
      4,
-     99
+     101
     ],
     "q=1": [
      1,
-     24
+     25
     ],
     "hr=2": [
      0,
@@ -4723,7 +4763,7 @@
     ],
     "q=0": [
      3,
-     81
+     82
     ],
     "hr=3": [
      0,
@@ -4731,11 +4771,11 @@
     ],
     "hr=0": [
      1,
-     65
+     67
     ],
     "mode=comment": [
      4,
-     82
+     84
     ],
     "hr=1": [
      3,
@@ -4756,12 +4796,12 @@
    },
    "glob": [
     4,
-    105
+    107
    ],
-   "n": 105,
-   "hit": 101,
-   "br": 4.141961974328147,
-   "br0": 4.255862693794229
+   "n": 107,
+   "hit": 103,
+   "br": 4.144680233029003,
+   "br0": 4.2601102408281495
   },
   "skipped_fc": 0,
   "retried": 53
@@ -4916,6 +4956,47 @@
      "groq": [
       0,
       4
+     ]
+    }
+   }
+  },
+  "2026-12-01": {
+   "stop": {
+    "n": 7,
+    "no_provider": 0,
+    "http_fail": 0,
+    "no_json": 0,
+    "ok": 7,
+    "by": {
+     "groqq": [
+      7,
+      0
+     ]
+    }
+   },
+   "verify": {
+    "n": 2,
+    "no_provider": 0,
+    "http_fail": 0,
+    "no_json": 0,
+    "ok": 2,
+    "by": {
+     "groqq": [
+      2,
+      0
+     ]
+    }
+   },
+   "other": {
+    "n": 2,
+    "no_provider": 0,
+    "http_fail": 0,
+    "no_json": 2,
+    "ok": 0,
+    "by": {
+     "gemini": [
+      0,
+      2
      ]
     }
    }
