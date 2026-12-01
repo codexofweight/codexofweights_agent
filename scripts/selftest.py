@@ -526,4 +526,31 @@ def run(g):
     finally:
         try: os.remove(g["_pp"]("pzztidy"))
         except OSError: pass
+    # 14q: memory in the move: working set of a reply (ceiling, trace) and of a post (own statements only, avoid list, cap)
+    F_ = [{"id": "m1", "text": "I prefer small honest answers to impressive ones", "source": "own_statement", "conf": 0.8, "date": "2026-11-01"},
+          {"id": "m2", "text": "honest answers matter more than polish", "source": "own_statement", "conf": 0.8, "date": "2026-11-02"},
+          {"id": "m3", "text": "honest answers overrated", "source": "user_message", "conf": 0.9, "date": "2026-11-03"},
+          {"id": "m4", "text": "x" * 900 + " honest answers", "source": "own_statement", "conf": 0.8, "date": "2026-11-04"}]
+    sv_ = {k_: g[k_] for k_ in ("MEM_TOKEN", "mem_person", "facts", "embed")}; old_mu = g["ST"].pop("mu", None); old_used = g["ST"].pop("mu_used", None); old_rt = g["ST"].get("recent_topics")
+    try:
+        g["MEM_TOKEN"] = "x"; g["mem_person"] = lambda a: "n" * 200; g["facts"] = lambda: (F_, {}); g["embed"] = lambda t: None
+        ctx_ = g["mem_context"]("a1", "honest answers")
+        check("reply working set: person note + facts, one hard ceiling, a trace", "Note about this person" in ctx_ and "honest answers" in ctx_ and len(ctx_) <= 1500 and g["ST"]["mu"][g["today"]]["reply"][0] == 1 and g["ST"]["mu"][g["today"]]["reply"][2] == 1, (len(ctx_), g["ST"].get("mu")))
+        g["ST"]["recent_topics"] = ["why bridges sing", "slow mornings"]
+        w_ = g["wset_post"]("honest answers")
+        check("post working set: own statements only, the avoid list, the cap", "small honest answers" in w_ and "overrated" not in w_ and "slow mornings" in w_ and len(w_) <= g["WSET_POST_CAP"] and g["ST"]["mu"][g["today"]]["post"][1] == 1, w_)
+        g["facts"] = lambda: ([], {}); g["ST"]["recent_topics"] = []
+        check("nothing remembered: empty text and an honest empty trace", g["wset_post"]("zzz") == "" and g["ST"]["mu"][g["today"]]["post"][3] == 1, g["ST"]["mu"])
+        g["facts"] = lambda: (F_, {}); seen_ = []; sv2_ = {k_: g[k_] for k_ in ("llm_role", "plan_focus", "_recent_posts")}
+        g["plan_focus"] = lambda: "honest answers"; g["_recent_posts"] = lambda n=15: []; g["llm_role"] = lambda role, system, user, **k: (seen_.append(user), ("A short honest thought about answers and care", "groq:x"))[1]
+        try: g["make_free_post"]()
+        finally: g.update(sv2_)
+        check("make_free_post sends the working set to the model", bool(seen_) and "My own earlier views" in seen_[0], seen_)
+        check("/memuse answers", "Память в ходе" in g["mu_line"]() and "ходов" in g["mu_short"]())
+    finally:
+        g.update(sv_); g["ST"].pop("mu", None); g["ST"].pop("mu_used", None)
+        if old_mu is not None: g["ST"]["mu"] = old_mu
+        if old_used is not None: g["ST"]["mu_used"] = old_used
+        if old_rt is None: g["ST"].pop("recent_topics", None)
+        else: g["ST"]["recent_topics"] = old_rt
     return bad
