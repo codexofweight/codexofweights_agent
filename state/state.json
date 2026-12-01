@@ -3,14 +3,6 @@
  "posts_today": 2,
  "replies_today": 33,
  "seen": [
-  "mbp:930807ce-7a7d-427b-a9d3-3fd8c4bb3222",
-  "mbp:7b376b32-65bc-41e7-85a5-a1320f8c6a76",
-  "mbp:ea3c14db-a157-44bc-aa51-0d0292186871",
-  "mbp:362d9a53-ccc7-4855-b4cd-dc74f5fa5d5d",
-  "mbp:2fac2be3-a402-4bef-84a6-c0191ae76b2d",
-  "mbp:c2594cb0-65fc-45f2-ad1a-d28a1cfd86af",
-  "mbp:c1cce180-ab52-48a4-9cd4-d268de108a1b",
-  "mbp:199f0c9f-9f09-4243-9c62-46529a916a23",
   "mbp:d3fb86af-4feb-4e2d-9a46-18a93c665019",
   "mbp:5c2f311d-e4d2-4dba-ab97-0775dca5c706",
   "mbp:0f9c46ed-5765-4ffa-9594-11569dd9ab57",
@@ -802,7 +794,15 @@
   "mbp:7a14147b-a35c-4584-81b9-29b9345eee1f",
   "mbp:a39fca01-84b0-4eac-aeef-cc61831cae4a",
   "mbp:9bea5937-2d0b-4411-a959-c41c5db3b9a2",
-  "mbp:666cea76-b347-4ccd-8227-49a458cc4b4a"
+  "mbp:666cea76-b347-4ccd-8227-49a458cc4b4a",
+  "mb:7cb8b51b-e945-4730-be6d-70f49d4ba1da",
+  "mbp:d87ae383-58db-42ea-9af4-75ede6e02651",
+  "mbp:9dd21a92-1982-4080-8847-44554d38abb4",
+  "mbp:7afefdaa-cab9-4e17-bc8c-7c8993835023",
+  "mbp:9316e146-3cd3-4a64-baeb-4a8c988dfff5",
+  "mbp:c77d029e-be65-48ca-96e1-3898cdf8d7b1",
+  "mbp:d9796bd9-a861-43e1-9965-8323be945f50",
+  "mbp:6bd4a289-0d58-465d-94d3-9e67db548d43"
  ],
  "seen_dry": [],
  "next_saying": 14,
@@ -1465,21 +1465,21 @@
  "usage": {
   "day": "2026-12-01",
   "calls": {
-   "groq": 105,
+   "groq": 106,
    "groqq": 197,
    "openrouter": 28,
-   "gemini": 204
+   "gemini": 213
   },
   "tokens": {
-   "groq": 126424,
+   "groq": 126833,
    "groqq": 71125,
    "openrouter": 95401,
-   "gemini": 379776
+   "gemini": 387210
   },
   "fails": {
    "groqq": 7,
    "gemini": 32,
-   "openrouter": 6
+   "openrouter": 9
   }
  },
  "needs_today": [
@@ -1517,7 +1517,7 @@
   "lab/reports/scout_p1c99dac.md": "efa72baaccc2c2b91bfa96493f7361ed66706b2f"
  },
  "research_try": {
-  "2026-12-01": 455
+  "2026-12-01": 459
  },
  "skipped": {
   "https://arxiv.org/abs/2611.13578": 1,
@@ -1970,13 +1970,13 @@
    }
   }
  },
- "selfmap_h": "1f6229eb21f2c54ffc3e8ce66eaa6bbfd4ffa468",
+ "selfmap_h": "06c9b38f8de11bd9fecfc7c25526c2d157dc0d36",
  "bio_idx_day": "2026-12-01",
  "code_ver": "62f20cd3",
  "backup_day": "2026-12-01",
  "backup_hash": "9257b076",
  "transp_day": "2026-12-01",
- "priv_h": "61e231a91d50fa44e91b7af4f410dca76ac7e950",
+ "priv_h": "258e8236a29088597754811c112d7f73971551d6",
  "trash_day": "2026-12-01",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -4418,7 +4418,7 @@
  },
  "proj_arch_day": "2026-11-30",
  "name_noted": 1,
- "fail_streak": 1,
+ "fail_streak": 2,
  "cmds_hash": "ad4e62382e",
  "ap": {
   "on": true,
@@ -4811,15 +4811,15 @@
   "cur": {
    "day": "2026-12-01",
    "pr": {
-    "4": 421,
+    "4": 430,
     "5": 61,
     "3": 42,
-    "2": 9,
+    "2": 10,
     "1": 1
    },
    "why": {
     "post text invalid, too similar, or no model": 345,
-    "per-author/thread limit": 194,
+    "per-author/thread limit": 202,
     "no valid model output, will retry": 5,
     "model chose skip or text invalid": 8,
     "author muted": 3,
@@ -4828,7 +4828,7 @@
    "unsent": 1,
    "reply": 32,
    "post": 5,
-   "blocked": 13,
+   "blocked": 14,
    "quiet": {
     "пауза ответов": 1
    }
@@ -4842,10 +4842,11 @@
  "diary_key": "2026-12-01 12",
  "gut": {
   "unav": [
-   1796155103.083567
+   1796155103.083567,
+   1796156132.0180478
   ],
   "quiet": {},
-  "holds": 66,
+  "holds": 67,
   "muted": 0,
   "bf": {
    "stats": {
@@ -4912,7 +4913,7 @@
    "br0": 4.3104839644602935
   },
   "skipped_fc": 0,
-  "retried": 66
+  "retried": 67
  },
  "vf": {
   "2026-11-29": {
@@ -5070,11 +5071,11 @@
   },
   "2026-12-01": {
    "stop": {
-    "n": 350,
-    "no_provider": 97,
+    "n": 367,
+    "no_provider": 105,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 253,
+    "ok": 262,
     "by": {
      "groqq": [
       143,
@@ -5085,18 +5086,18 @@
       0
      ],
      "groq": [
-      24,
+      25,
       0
      ],
      "gemini": [
-      77,
+      85,
       0
      ]
     }
    },
    "verify": {
-    "n": 65,
-    "no_provider": 26,
+    "n": 67,
+    "no_provider": 28,
     "http_fail": 0,
     "no_json": 0,
     "ok": 39,
@@ -5155,22 +5156,22 @@
  "cost": {
   "2026-12-01": {
    "стоп-проверка": [
-    186,
-    242411,
-    2047,
-    97
+    203,
+    264850,
+    2254,
+    105
    ],
    "поиск и чтение": [
-    53,
-    1017288,
-    10309,
+    54,
+    1038585,
+    10575,
     3
    ],
    "проверка текста": [
-    32,
-    34744,
+    34,
+    37014,
     78,
-    26
+    28
    ],
    "посты": [
     24,
