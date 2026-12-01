@@ -32,12 +32,25 @@ def legacy_lab_purge():
                 if not t or not _put("lab/rejected/%s__legacy_%s_%s" % (today, d.split("/")[-1], it["name"]), t, "archive legacy"): continue
             if mem_del(d + "/" + it["name"], it["sha"]): n += 1
     return n
+def proj_wait_expire():
+    """A project (scout, radar...) waiting for the owner's decision for 3 days is stopped quietly: no question stays open. (Finished modules have their own watch.)"""
+    n = 0
+    for q in proj_all():
+        if q.get("status") != "waiting_owner" or q.get("kind") == "make": continue
+        d = q.setdefault("data", {}); ad = d.setdefault("asked_day", today)
+        try: age = (datetime.date.fromisoformat(today) - datetime.date.fromisoformat(ad)).days
+        except Exception: age = 0
+        if age >= 3: q["status"] = "failed"; q["trail"].append("%s no answer in 3 days: stopped" % today); log("project_expired", id=q["id"]); n += 1
+        proj_save(q)
+    return n
 @on_tick
 def _tidy_tick():
     if ST.get("tidy_day") == today: return
     ST["tidy_day"] = today
     try: pend_expire()
     except Exception as ex: print("pend_expire failed:", type(ex).__name__, flush=True)
+    try: proj_wait_expire()
+    except Exception as ex: print("proj_wait_expire failed:", type(ex).__name__, flush=True)
     try:
         if legacy_lab_purge(): print("legacy lab purged", flush=True)
     except Exception as ex: print("legacy purge failed:", type(ex).__name__, flush=True)

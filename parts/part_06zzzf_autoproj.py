@@ -114,7 +114,7 @@ def _dev_watch():
         if age >= 3:
             q["status"] = "failed"; q["trail"].append("%s no answer in 3 days: cancelled" % today); proj_save(q); _dev_log("no answer", d.get("title", q["id"]))
             if d.get("auto"): _ap_res("rej")
-            tg("Модуль «%s» отменён: за три дня не было ответа. Если он всё же нужен, скажи, и я соберу его заново." % (d.get("title") or d.get("name") or q["id"]))
+            print("module cancelled, no answer:", d.get("title") or d.get("name") or q["id"], flush=True)
         elif age >= 1 and not d.get("reminded"):
             d["reminded"] = True; proj_save(q); tg("Напоминаю один раз: ждёт твоего решения модуль %s. Установить: /own ok %s, отклонить: /own no %s. Если ответа не будет, через 2 дня я его отменю." % (d.get("name", ""), q["id"], q["id"]))
         else: proj_save(q)
