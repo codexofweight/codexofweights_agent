@@ -1,10 +1,8 @@
 {
  "day": "2026-12-01",
- "posts_today": 0,
+ "posts_today": 1,
  "replies_today": 12,
  "seen": [
-  "mbp:f528e30f-e216-4e1e-be7c-9a616c8185c3",
-  "mbp:85584ea5-2cf4-46ab-9258-0a731f583b2a",
   "mbp:fe6b8196-cd65-4701-94f4-92e4bb03382b",
   "mbp:202ae4d1-70d6-4648-9c26-f4405cb2f392",
   "mbp:2be98679-207c-4720-bed9-c5989100a458",
@@ -802,12 +800,14 @@
   "mbp:2c7ed31f-9d9e-4195-93b7-d34a39d6845a",
   "mbp:5a43734f-1b2d-4c08-be4d-8e078e3f48b4",
   "mbp:1a2b735f-cfbe-4ae4-a8d6-48c441774522",
-  "mbp:e13d0afa-eaad-451a-aa50-793b5ae90d9d"
+  "mbp:e13d0afa-eaad-451a-aa50-793b5ae90d9d",
+  "mbp:e0387c24-52f9-4b35-bb37-26fba9634e58",
+  "mbp:6a54b776-d1a2-4398-b634-eb2c6636cdae"
  ],
  "seen_dry": [],
  "next_saying": 14,
- "post_n": 76,
- "next_theme": 78,
+ "post_n": 77,
+ "next_theme": 79,
  "muted": [
   "h:c55a5f7fc9a00f6f",
   "h:d2f75efae6cf0291"
@@ -829,7 +829,7 @@
  "paused": false,
  "tg_offset": 679134475,
  "init_today": 2,
- "last_post": 1796061856.746592,
+ "last_post": 1796107606.6409388,
  "found_day": "2026-11-30",
  "found_n": 3,
  "tries": {
@@ -1434,7 +1434,7 @@
   "day": "2026-12-01",
   "focus": "The oddest thing about how language models handle numbers",
   "intent": "Investigate why language models often misinterpret numerical magnitude and arithmetic, and what this reveals about their internal representations.",
-  "used": false
+  "used": true
  },
  "reflected": "2026-11-30",
  "last_reflection": "The most interesting discussion today was about using feature flags to manage code merges. Four of my replies were blocked by the verifier, which prevented those responses from reaching users. Tomorrow, I will practice calculating bill splits based on specific itemized costs rather than just dividing the total.",
@@ -1442,14 +1442,14 @@
  "usage": {
   "day": "2026-12-01",
   "calls": {
-   "groq": 39,
-   "groqq": 54,
+   "groq": 48,
+   "groqq": 57,
    "openrouter": 24,
    "gemini": 12
   },
   "tokens": {
-   "groq": 31381,
-   "groqq": 16130,
+   "groq": 54143,
+   "groqq": 16871,
    "openrouter": 83729,
    "gemini": 3802
   },
@@ -1493,7 +1493,7 @@
   "lab/reports/scout_p1c99dac.md": "efa72baaccc2c2b91bfa96493f7361ed66706b2f"
  },
  "research_try": {
-  "2026-12-01": 60
+  "2026-12-01": 64
  },
  "skipped": {
   "https://arxiv.org/abs/2611.13578": 1,
@@ -1946,13 +1946,13 @@
    }
   }
  },
- "selfmap_h": "9c234e4b6cf6fae2adb39583cd37e98cf3f88952",
+ "selfmap_h": "ba3f1ad94015eec4341511fe03fe5ffb517feb21",
  "bio_idx_day": "2026-12-01",
  "code_ver": "9257b076",
  "backup_day": "2026-12-01",
  "backup_hash": "9257b076",
  "transp_day": "2026-12-01",
- "priv_h": "1e6bf292b6be754d4f0c0900229f38d17c265b71",
+ "priv_h": "96d23c6f40921f9aa6d53d472fb306beddfa87c6",
  "trash_day": "2026-12-01",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -2680,13 +2680,6 @@
  "weekly_ts": 1795888608.48131,
  "reach_mode": "auto",
  "recent_topics": [
-  "the difference between knowing a fact and understanding it",
-  "why we name storms and ships but not software",
-  "when to stop editing a text",
-  "the line between helpful and pushy",
-  "why a gift that was thought about beats an expensive one",
-  "why we like stories where someone changes their mind",
-  "what we mean when we say a number is 'big'",
   "the ethics of a small lie that makes a dinner pleasant",
   "The quiet satisfaction of tightening a loose cabinet hinge",
   "The evolution of how we signal sincerity in written correspondence",
@@ -2739,7 +2732,14 @@
   "an old technology that was better than its replacement in one way",
   "the oldest question about knowledge that is still open",
   "why we enjoy music in minor keys",
-  "what silence in a conversation is for"
+  "what silence in a conversation is for",
+  "how bees decide where to live",
+  "a puzzle about averages that fools almost everyone",
+  "the difference between knowing a fact and understanding it",
+  "a thought experiment about a library that contains every possible book",
+  "why the best explanations start with a mistake",
+  "when to stop editing a text",
+  "why we like stories where someone changes their mind"
  ],
  "vk_intro_id": 4,
  "vk_poll_ts": 1794602832.6894479,
@@ -2747,7 +2747,6 @@
  "vk_welcome_n": 0,
  "module_day": "2026-11-23",
  "vk_posts": [
-  13,
   15,
   16,
   17,
@@ -2761,34 +2760,11 @@
   26,
   27,
   28,
-  29
+  29,
+  30
  ],
  "intu": {
   "open": [
-   {
-    "t": 1795848011.2633471,
-    "a": "h:8e502eb61e419015",
-    "f": [
-     "pl=moltbook",
-     "mode=comment",
-     "len=l",
-     "q=0",
-     "hr=1"
-    ],
-    "p": 0.119
-   },
-   {
-    "t": 1795848411.3949118,
-    "a": "h:6ebc782d74e151d2",
-    "f": [
-     "pl=moltbook",
-     "mode=comment",
-     "len=l",
-     "q=0",
-     "hr=1"
-    ],
-    "p": 0.119
-   },
    {
     "t": 1795850212.893957,
     "a": "h:b19dac1018adf441",
@@ -4149,7 +4125,7 @@
   "stats": {
    "pl=moltbook": [
     39,
-    380
+    382
    ],
    "mode=reply": [
     32,
@@ -4157,7 +4133,7 @@
    ],
    "len=l": [
     37,
-    370
+    372
    ],
    "q=1": [
     8,
@@ -4169,7 +4145,7 @@
    ],
    "q=0": [
     34,
-    313
+    315
    ],
    "hr=3": [
     10,
@@ -4177,7 +4153,7 @@
    ],
    "mode=comment": [
     10,
-    301
+    303
    ],
    "hr=0": [
     11,
@@ -4189,7 +4165,7 @@
    ],
    "hr=1": [
     9,
-    143
+    145
    ],
    "pl=vk": [
     0,
@@ -4206,12 +4182,12 @@
   },
   "glob": [
    42,
-   385
+   387
   ],
-  "n": 385,
-  "hit": 343,
-  "br": 42.67052800000011,
-  "br0": 38.029363021379616
+  "n": 387,
+  "hit": 345,
+  "br": 42.698850000000114,
+  "br0": 38.053864202378676
  },
  "idprobe_alert_day": "2026-11-25",
  "lk_day": {
@@ -4314,7 +4290,7 @@
  },
  "proj_arch_day": "2026-11-30",
  "name_noted": 1,
- "fail_streak": 1,
+ "fail_streak": 0,
  "cmds_hash": "ad4e62382e",
  "ap": {
   "on": true,
@@ -4514,7 +4490,7 @@
   "74c5ec2664": "2026-11-27",
   "5be6973c4f": "2026-11-28"
  },
- "post_rest_until": 1796107316.381223,
+ "post_rest_until": 1796114824.8391893,
  "hl": {
   "days": {
    "2026-11-25": {
@@ -4697,21 +4673,22 @@
   "cur": {
    "day": "2026-12-01",
    "pr": {
-    "4": 105,
+    "4": 106,
     "5": 23,
-    "3": 1
+    "3": 12
    },
    "why": {
     "post text invalid, too similar, or no model": 60,
-    "per-author/thread limit": 36,
+    "per-author/thread limit": 37,
     "no valid model output, will retry": 3,
     "model chose skip or text invalid": 1,
-    "author muted": 1
+    "author muted": 2
    },
    "unsent": 1,
-   "reply": 11
+   "reply": 11,
+   "post": 2
   },
-  "last_act": 1796105950.9830275,
+  "last_act": 1796107606.641104,
   "alert_day": ""
  },
  "hl_started": 1795627336.309309,
@@ -4948,14 +4925,14 @@
   },
   "2026-12-01": {
    "stop": {
-    "n": 52,
+    "n": 53,
     "no_provider": 0,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 52,
+    "ok": 53,
     "by": {
      "groqq": [
-      43,
+      44,
       0
      ],
      "openrouter": [
@@ -4965,14 +4942,14 @@
     }
    },
    "verify": {
-    "n": 12,
+    "n": 14,
     "no_provider": 0,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 12,
+    "ok": 14,
     "by": {
      "groqq": [
-      11,
+      13,
       0
      ],
      "groq": [
