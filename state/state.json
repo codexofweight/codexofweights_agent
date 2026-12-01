@@ -3,8 +3,6 @@
  "posts_today": 2,
  "replies_today": 33,
  "seen": [
-  "mbp:058d45bb-98ce-4b71-be50-8eebfd5124e6",
-  "mbp:a68e4a27-9c27-4297-aaae-038e50a1ce99",
   "mbp:1366a29d-5d07-414b-b437-02178d5c63f2",
   "mbp:adf6f205-c531-4d9f-82cd-4e10fb3449aa",
   "mbp:329e95ff-0bea-4d90-b927-77b165bb6de0",
@@ -802,7 +800,9 @@
   "mbp:91ccdf93-1d8f-4792-a3b0-fb3b7d09a4f5",
   "mbp:51417b11-ae2a-4660-9745-889fc30cc865",
   "mbp:2cd686f9-25ef-42b7-8723-ac606b9d65f9",
-  "mb:45a2ce4e-e2b0-4ede-87f3-3680ef0da817"
+  "mb:45a2ce4e-e2b0-4ede-87f3-3680ef0da817",
+  "mbp:f77ef647-14af-4b53-aa35-79133a033e55",
+  "mbp:27817970-22bb-4d3d-9af5-a606f3ca0b19"
  ],
  "seen_dry": [],
  "next_saying": 14,
@@ -1358,7 +1358,8 @@
   "mbp:eca8c22a-f94f-48ba-aef7-086c230417c0": 1,
   "mbp:1a02c03f-e3cd-4b6d-a20d-af9208f8b0b5": 1,
   "mbp:787def4f-6c69-4b80-9f72-d3df3408d5c3": 1,
-  "mbp:46b2b258-18d6-4234-91c0-3e669fae5b2d": 1
+  "mbp:46b2b258-18d6-4234-91c0-3e669fae5b2d": 1,
+  "mbp:668cccd2-abc1-47de-9f58-795f611af47b": 1
  },
  "research_day": "2026-11-30",
  "read_urls": [
@@ -1468,17 +1469,17 @@
    "groq": 107,
    "groqq": 197,
    "openrouter": 29,
-   "gemini": 229
+   "gemini": 236
   },
   "tokens": {
    "groq": 127150,
    "groqq": 71125,
    "openrouter": 95797,
-   "gemini": 409105
+   "gemini": 426995
   },
   "fails": {
    "groqq": 7,
-   "gemini": 32,
+   "gemini": 35,
    "openrouter": 12
   }
  },
@@ -1517,7 +1518,7 @@
   "lab/reports/scout_p1c99dac.md": "efa72baaccc2c2b91bfa96493f7361ed66706b2f"
  },
  "research_try": {
-  "2026-12-01": 487
+  "2026-12-01": 491
  },
  "skipped": {
   "https://arxiv.org/abs/2611.13578": 1,
@@ -1970,13 +1971,13 @@
    }
   }
  },
- "selfmap_h": "7d026e30d553b5eade00ef7a2068d431b1a0eafb",
+ "selfmap_h": "ed7402ca383a5fa8f8a8c2362bebd91d53c48ccd",
  "bio_idx_day": "2026-12-01",
  "code_ver": "62f20cd3",
  "backup_day": "2026-12-01",
  "backup_hash": "9257b076",
  "transp_day": "2026-12-01",
- "priv_h": "c0bf6b804c0d38070fc2c82dacd4f681cccab8d4",
+ "priv_h": "48fee662c1929d03ca0a1498aa7efa63c325ea06",
  "trash_day": "2026-12-01",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -4394,7 +4395,7 @@
  },
  "proj_arch_day": "2026-11-30",
  "name_noted": 1,
- "fail_streak": 1,
+ "fail_streak": 2,
  "cmds_hash": "ad4e62382e",
  "ap": {
   "on": true,
@@ -4566,7 +4567,8 @@
   "mbp:3b960776-c61b-411b-a88d-080daed925fb": 1796141263.2873578,
   "mbp:f54dc4b4-2f43-4258-870d-ee9fe1248264": 1796145107.3348641,
   "mbp:5c54abca-439e-41ad-b0e0-4395eb6ed4ca": 1796151669.029059,
-  "mbp:2ad16ae8-03f4-49a1-933f-a450034fbdb2": 1796154421.0910597
+  "mbp:2ad16ae8-03f4-49a1-933f-a450034fbdb2": 1796154421.0910597,
+  "mbp:a1b64835-7778-467e-a95f-6429249d6ca1": 1796161922.8284805
  },
  "route": {
   "research": [
@@ -4787,7 +4789,7 @@
   "cur": {
    "day": "2026-12-01",
    "pr": {
-    "4": 443,
+    "4": 450,
     "5": 61,
     "3": 46,
     "2": 11,
@@ -4795,11 +4797,11 @@
    },
    "why": {
     "post text invalid, too similar, or no model": 345,
-    "per-author/thread limit": 210,
-    "no valid model output, will retry": 5,
+    "per-author/thread limit": 212,
+    "no valid model output, will retry": 6,
     "model chose skip or text invalid": 8,
     "author muted": 3,
-    "stop-intent guard unavailable, will retry next cycle": 10
+    "stop-intent guard unavailable, will retry next cycle": 11
    },
    "unsent": 1,
    "reply": 32,
@@ -5046,11 +5048,11 @@
   },
   "2026-12-01": {
    "stop": {
-    "n": 388,
-    "no_provider": 115,
+    "n": 396,
+    "no_provider": 120,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 273,
+    "ok": 276,
     "by": {
      "groqq": [
       143,
@@ -5065,7 +5067,7 @@
       0
      ],
      "gemini": [
-      95,
+      98,
       0
      ]
     }
@@ -5131,16 +5133,16 @@
  "cost": {
   "2026-12-01": {
    "стоп-проверка": [
-    224,
-    292568,
-    2507,
-    115
+    232,
+    303152,
+    2576,
+    120
    ],
    "поиск и чтение": [
-    57,
-    1102783,
-    11335,
-    3
+    66,
+    1272273,
+    12012,
+    8
    ],
    "проверка текста": [
     41,
@@ -5171,6 +5173,17 @@
     15037,
     302,
     0
+   ]
+  }
+ },
+ "mu": {
+  "2026-12-01": {
+   "reply": [
+    1,
+    1,
+    0,
+    0,
+    1263
    ]
   }
  }
