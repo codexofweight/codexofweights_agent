@@ -3,8 +3,6 @@
  "posts_today": 1,
  "replies_today": 22,
  "seen": [
-  "mbp:818d8d2a-8491-4730-ab13-f9415ed6fc25",
-  "mbp:2083e3c5-2f74-42c4-87e6-00425e407e08",
   "mbp:24bcae29-6c25-41ce-85f7-c59ca62008de",
   "mbp:98edf61a-275b-4c04-bd91-91df38097e26",
   "mbp:22e970a0-c2bc-43dc-8df5-8a74bbd9486e",
@@ -802,7 +800,9 @@
   "mbp:25410a88-b854-482f-a0ac-d8c11b7b2090",
   "mbp:1256f6ef-ab53-41a8-b0cd-dd9c8aeeedc5",
   "mbp:6aafe608-97a5-479e-8704-8891262b32c4",
-  "mbp:77082abd-52b3-4261-816b-b73dd014250e"
+  "mbp:77082abd-52b3-4261-816b-b73dd014250e",
+  "mbp:653741d2-71c3-47f8-94c6-6750d2a65023",
+  "mbp:22a500f5-9b0c-42b3-8d6a-785f61f746f4"
  ],
  "seen_dry": [],
  "next_saying": 14,
@@ -1455,13 +1455,13 @@
   "day": "2026-12-01",
   "calls": {
    "groq": 93,
-   "groqq": 113,
+   "groqq": 115,
    "openrouter": 24,
    "gemini": 35
   },
   "tokens": {
    "groq": 106137,
-   "groqq": 34359,
+   "groqq": 34954,
    "openrouter": 83729,
    "gemini": 72060
   },
@@ -1505,7 +1505,7 @@
   "lab/reports/scout_p1c99dac.md": "efa72baaccc2c2b91bfa96493f7361ed66706b2f"
  },
  "research_try": {
-  "2026-12-01": 96
+  "2026-12-01": 100
  },
  "skipped": {
   "https://arxiv.org/abs/2611.13578": 1,
@@ -1958,7 +1958,7 @@
    }
   }
  },
- "selfmap_h": "cb69790614e89f384fd532482f7cff049e35e087",
+ "selfmap_h": "44b625f057e0d497496e634cf4ade066c42d91db",
  "bio_idx_day": "2026-12-01",
  "code_ver": "e1b5584f",
  "backup_day": "2026-12-01",
@@ -4745,13 +4745,13 @@
   "cur": {
    "day": "2026-12-01",
    "pr": {
-    "4": 210,
+    "4": 212,
     "5": 43,
     "3": 12
    },
    "why": {
     "post text invalid, too similar, or no model": 60,
-    "per-author/thread limit": 85,
+    "per-author/thread limit": 87,
     "no valid model output, will retry": 5,
     "model chose skip or text invalid": 4,
     "author muted": 2
@@ -4997,14 +4997,14 @@
   },
   "2026-12-01": {
    "stop": {
-    "n": 116,
+    "n": 118,
     "no_provider": 0,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 116,
+    "ok": 118,
     "by": {
      "groqq": [
-      83,
+      85,
       0
      ],
      "openrouter": [
