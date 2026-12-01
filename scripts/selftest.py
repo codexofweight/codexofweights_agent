@@ -180,7 +180,7 @@ def run(g):
         check("one reminder after a day", len(sent8) == 1 and "Напоминаю один раз" in sent8[0] and q["data"]["reminded"] is True, sent8)
         g["_dev_watch"](); check("no second reminder", len(sent8) == 1, sent8)
         q["data"]["asked_day"] = "2026-12-07"; g["_dev_watch"]()
-        check("no answer in three days cancels the module", q["status"] == "failed" and any("отменён" in x for x in sent8), (q["status"], sent8))
+        check("no answer in three days cancels the module, quietly", q["status"] == "failed" and not any("отменён" in x for x in sent8), (q["status"], sent8))
         # radar: fetch -> pick -> launch into the scouting chain; nothing fitting ends quietly
         old_rf, old_lr = g["_radar_fetch"], g["llm_role"]; made.clear(); sent8.clear()
         g["_radar_fetch"] = lambda: [{"t": "A memory index for agents", "u": "https://x.org/a", "s": "arxiv"}]
@@ -518,4 +518,12 @@ def run(g):
     finally:
         g["PRIO"][0] = old_pr; g["ST"].pop("cost", None)
         if old_c is not None: g["ST"]["cost"] = old_c
+    # 14p: a scout project waiting for the owner is stopped quietly after 3 days
+    pj_ = {"id": "pzztidy", "kind": "scout", "status": "waiting_owner", "trail": [], "data": {"asked_day": "2000-01-01"}}; g["proj_save"](pj_)
+    try:
+        n_ = g["proj_wait_expire"](); q_ = g["proj_load"]("pzztidy")
+        check("a scout waiting 3+ days for the owner is stopped quietly", n_ >= 1 and q_["status"] == "failed", q_)
+    finally:
+        try: os.remove(g["_pp"]("pzztidy"))
+        except OSError: pass
     return bad
