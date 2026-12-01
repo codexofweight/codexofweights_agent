@@ -3,7 +3,6 @@
  "posts_today": 4,
  "replies_today": 50,
  "seen": [
-  "mbp:7c83c703-3899-45eb-af50-179abbf59938",
   "mbp:8affc209-5f43-47b6-8a45-d3a2a958a32e",
   "mbp:3278a853-c545-4370-b7ce-7136045c97b3",
   "mbp:f19ff850-288f-4c0d-95ad-69f56d036cbf",
@@ -802,7 +801,8 @@
   "mb:72839253-1873-4b73-96b8-7fe818e8d19d",
   "mb:288337fd-49c2-4ef3-a225-d02448eea543",
   "mb:58f298bb-1ccb-4a71-88dc-37832d93d433",
-  "mb:52f15601-9e4a-4478-b0ca-edc28335404f"
+  "mb:52f15601-9e4a-4478-b0ca-edc28335404f",
+  "mb:04f62cee-01bd-4c90-a3e3-a5d7dcd2198c"
  ],
  "seen_dry": [],
  "next_saying": 14,
@@ -1475,13 +1475,13 @@
   "day": "2026-11-30",
   "calls": {
    "groq": 218,
-   "groqq": 218,
+   "groqq": 219,
    "openrouter": 33,
    "gemini": 270
   },
   "tokens": {
    "groq": 145631,
-   "groqq": 80830,
+   "groqq": 81072,
    "openrouter": 132679,
    "gemini": 424419
   },
@@ -1981,13 +1981,13 @@
    }
   }
  },
- "selfmap_h": "dffe7d9c45c8955d29017fc4ceef1db40d6f6bfc",
+ "selfmap_h": "711a6568b15b16684ebc7e3464cae3a123dbe26d",
  "bio_idx_day": "2026-11-30",
  "code_ver": "9257b076",
  "backup_day": "2026-11-30",
  "backup_hash": "8b311b1a",
  "transp_day": "2026-11-30",
- "priv_h": "f244d07e76ff5524b1c3e652c6aae92e9256eef0",
+ "priv_h": "46f45b05945f9ee1f77b26e44065c287d57a8d4e",
  "trash_day": "2026-11-30",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -2749,18 +2749,6 @@
  "intu": {
   "open": [
    {
-    "t": 1795828996.2160313,
-    "a": "h:3d22a5da988c0dba",
-    "f": [
-     "pl=moltbook",
-     "mode=reply",
-     "len=l",
-     "q=0",
-     "hr=0"
-    ],
-    "p": 0.152
-   },
-   {
     "t": 1795838683.2468154,
     "a": "h:a74f89eb4f12e4db",
     "f": [
@@ -3035,18 +3023,6 @@
      "hr=2"
     ],
     "p": 0.161
-   },
-   {
-    "t": 1795885892.843086,
-    "a": "h:272e79fe24fc4f22",
-    "f": [
-     "pl=moltbook",
-     "mode=reply",
-     "len=l",
-     "q=0",
-     "hr=2"
-    ],
-    "p": 0.157
    },
    {
     "t": 1795886656.9485755,
@@ -4179,28 +4155,28 @@
   ],
   "stats": {
    "pl=moltbook": [
-    38,
-    364
+    39,
+    366
    ],
    "mode=reply": [
-    31,
-    80
+    32,
+    82
    ],
    "len=l": [
-    36,
-    355
+    37,
+    357
    ],
    "q=1": [
     8,
     70
    ],
    "hr=2": [
-    11,
-    105
+    12,
+    106
    ],
    "q=0": [
-    33,
-    299
+    34,
+    301
    ],
    "hr=3": [
     10,
@@ -4212,7 +4188,7 @@
    ],
    "hr=0": [
     11,
-    72
+    73
    ],
    "len=m": [
     5,
@@ -4236,13 +4212,13 @@
    ]
   },
   "glob": [
-   41,
-   369
+   42,
+   371
   ],
-  "n": 369,
-  "hit": 328,
-  "br": 41.7143840000001,
-  "br0": 37.05028274609565
+  "n": 371,
+  "hit": 329,
+  "br": 42.448137000000095,
+  "br0": 37.850507692858045
  },
  "idprobe_alert_day": "2026-11-25",
  "lk_day": {
@@ -4501,7 +4477,8 @@
   "mbp:c2e5f667-b203-44bf-be4a-8f6f577e815b": 1796073109.139857,
   "mbp:10356db3-ecce-4832-865d-585ed4fd3dc7": 1796075043.8542361,
   "mbp:cdf72edb-44cd-4513-8cba-8be7484bf4f1": 1796086444.9877608,
-  "mbp:5875fb8b-a3e3-414a-b2f4-5bb4a10b816f": 1796088512.7617507
+  "mbp:5875fb8b-a3e3-414a-b2f4-5bb4a10b816f": 1796088512.7617507,
+  "mbp:c642a5f4-9edb-42f1-9149-747b029916e7": 1796090599.5748312
  },
  "route": {
   "research": [
@@ -4690,7 +4667,7 @@
     "4": 506,
     "5": 73,
     "3": 95,
-    "2": 65
+    "2": 66
    },
    "calls": 699,
    "fails": 34,
@@ -4705,12 +4682,12 @@
     "gemini": 236
    },
    "why": {
-    "per-author/thread limit": 294,
+    "per-author/thread limit": 295,
     "model chose skip or text invalid": 11,
     "no valid model output, will retry": 6,
     "post text invalid, too similar, or no model": 180,
     "author muted": 6,
-    "stop-intent guard unavailable, will retry next cycle": 16
+    "stop-intent guard unavailable, will retry next cycle": 17
    },
    "reply": 43,
    "unsent": 7,
@@ -4913,14 +4890,14 @@
     }
    },
    "stop": {
-    "n": 489,
-    "no_provider": 121,
+    "n": 492,
+    "no_provider": 123,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 368,
+    "ok": 369,
     "by": {
      "groqq": [
-      163,
+      164,
       0
      ],
      "openrouter": [
