@@ -499,4 +499,23 @@ def run(g):
         for k_, v_ in old_pd.items():
             g["ST"].pop(k_, None)
             if v_ is not None: g["ST"][k_] = v_
+    # 14o: cost of circuits is measured per day and circuit; calls without an answer are counted as empty
+    old_c = g["ST"].pop("cost", None); old_pr = g["PRIO"][0]
+    try:
+        g["PRIO"][0] = 3; g["_cost_note"]("sys", "u" * 350, ('{"a":1}', "groq:x")); g["_cost_note"]("sys", "u" * 350, (None, None)); g["PRIO"][0] = 2; g["_cost_note"](g["VERIFY_SYS"], "t", ("{}", "groq:x"))
+        d_ = g["ST"]["cost"][g["today"]]
+        check("cost counters: calls, characters in/out, empty calls, circuit by priority and guard kind", d_["посты"][0] == 2 and d_["посты"][3] == 1 and d_["посты"][1] == 2 * 353 and d_["проверка текста"][0] == 1, d_)
+        check("/cost line and daily short line", "посты" in g["cost_line"]() and "посты" in g["cost_short"]() and "пустых вызовов 1 из 3" in g["cost_short"](), g["cost_short"]())
+        sent_ = []; old_tg = g["tg"]; g["tg"] = lambda t, *a, **k: sent_.append(t)
+        try: g["EXT_CMDS"]["/cost"]("/cost", "/cost")
+        finally: g["tg"] = old_tg
+        check("/cost answers", bool(sent_) and "Расход" in sent_[0], sent_)
+        g["_llm_before_fail"], old_l = (lambda system, user, *a, **k: ("{}", "groq:x")), g["_llm_before_fail"]
+        try:
+            g["ST"].pop("cost", None); g["llm"]("s", "hello")
+            check("every model call goes through the cost counter", sum(r[0] for r in g["ST"]["cost"][g["today"]].values()) == 1, g["ST"].get("cost"))
+        finally: g["_llm_before_fail"] = old_l
+    finally:
+        g["PRIO"][0] = old_pr; g["ST"].pop("cost", None)
+        if old_c is not None: g["ST"]["cost"] = old_c
     return bad
