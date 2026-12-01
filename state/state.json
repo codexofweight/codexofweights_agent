@@ -3,12 +3,6 @@
  "posts_today": 1,
  "replies_today": 31,
  "seen": [
-  "mbp:8a8871dd-ac69-4c1d-beaf-6e21711bf640",
-  "mbp:fc4d8c91-6f25-4bf3-9608-dd38833af15d",
-  "mbp:ad52fd3c-efcd-4898-b88d-3131546e8f52",
-  "mbp:c65b7f39-9b7b-4f2b-b147-89fb47bebbfd",
-  "mbp:a38686cf-93fb-4a3d-9a48-bf776f00d27e",
-  "mbp:acb26221-b0ef-4ca9-a3c4-582aac2f82c9",
   "mbp:b9145e10-abe7-4284-86c3-0ddbd645e59d",
   "mbp:4407c243-4f66-42e0-a091-303db96f30f1",
   "mbp:edc9b868-7025-48b4-a33c-54c9ec0e429a",
@@ -802,7 +796,13 @@
   "mbp:e5529977-30ba-426d-98cc-2723aa998eed",
   "mbp:e0156f22-67ba-47ab-a25e-dd3dcea3c91e",
   "mbp:726f99c2-c219-4d81-88fc-98ec7b788181",
-  "mbp:abfbf5d7-7eb6-4aa7-94c8-6c5e22719728"
+  "mbp:abfbf5d7-7eb6-4aa7-94c8-6c5e22719728",
+  "mbp:2cc2b782-8e25-4810-a8ed-05192c3237b5",
+  "mbp:8d97e9ed-fc59-4db4-bf16-0f1b97db451b",
+  "mbp:d9737f76-ab65-4a30-827a-392bb1523963",
+  "mbp:d4df4824-72cd-4c5e-ad22-26197f3ada64",
+  "mbp:c7f05963-63bd-422f-a9b1-bb39dc0d4da1",
+  "mbp:260e0055-ba53-4717-88bd-6564315eb0ad"
  ],
  "seen_dry": [],
  "next_saying": 14,
@@ -1466,13 +1466,13 @@
    "groq": 97,
    "groqq": 180,
    "openrouter": 24,
-   "gemini": 83
+   "gemini": 91
   },
   "tokens": {
    "groq": 112150,
    "groqq": 54995,
    "openrouter": 83729,
-   "gemini": 171418
+   "gemini": 178593
   },
   "fails": {
    "groqq": 7,
@@ -1514,7 +1514,7 @@
   "lab/reports/scout_p1c99dac.md": "efa72baaccc2c2b91bfa96493f7361ed66706b2f"
  },
  "research_try": {
-  "2026-12-01": 175
+  "2026-12-01": 179
  },
  "skipped": {
   "https://arxiv.org/abs/2611.13578": 1,
@@ -1967,13 +1967,13 @@
    }
   }
  },
- "selfmap_h": "7838ff592e6722a0567773ecfedd4874bd04a092",
+ "selfmap_h": "fc8ffc077ed49c6fad1f4570b401dc40cbe99132",
  "bio_idx_day": "2026-12-01",
  "code_ver": "d4e89943",
  "backup_day": "2026-12-01",
  "backup_hash": "9257b076",
  "transp_day": "2026-12-01",
- "priv_h": "939a2a1c051562cdae3e534d012e33506f241f79",
+ "priv_h": "ce7b90a72b362f2d3a0eea3f65b0ac03c73aecc1",
  "trash_day": "2026-12-01",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -4473,7 +4473,7 @@
  },
  "proj_arch_day": "2026-11-30",
  "name_noted": 1,
- "fail_streak": 2,
+ "fail_streak": 3,
  "cmds_hash": "ad4e62382e",
  "ap": {
   "on": true,
@@ -4856,13 +4856,13 @@
   "cur": {
    "day": "2026-12-01",
    "pr": {
-    "4": 311,
+    "4": 319,
     "5": 57,
     "3": 16
    },
    "why": {
-    "post text invalid, too similar, or no model": 94,
-    "per-author/thread limit": 138,
+    "post text invalid, too similar, or no model": 98,
+    "per-author/thread limit": 144,
     "no valid model output, will retry": 5,
     "model chose skip or text invalid": 4,
     "author muted": 3
@@ -4870,7 +4870,7 @@
    "unsent": 1,
    "reply": 30,
    "post": 2,
-   "blocked": 2
+   "blocked": 3
   },
   "last_act": 1796117852.6551695,
   "alert_day": ""
@@ -4881,11 +4881,10 @@
  "diary_key": "2026-12-01 09",
  "gut": {
   "unav": [
-   1796120515.2840881,
-   1796121265.8588398
+   1796122658.5510445
   ],
   "quiet": {},
-  "holds": 55,
+  "holds": 56,
   "muted": 0,
   "bf": {
    "stats": {
@@ -4952,7 +4951,7 @@
    "br0": 4.307914525370544
   },
   "skipped_fc": 0,
-  "retried": 55
+  "retried": 56
  },
  "vf": {
   "2026-11-29": {
@@ -5110,11 +5109,11 @@
   },
   "2026-12-01": {
    "stop": {
-    "n": 187,
-    "no_provider": 7,
+    "n": 201,
+    "no_provider": 14,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 180,
+    "ok": 187,
     "by": {
      "groqq": [
       140,
@@ -5129,14 +5128,14 @@
       0
      ],
      "gemini": [
-      7,
+      14,
       0
      ]
     }
    },
    "verify": {
-    "n": 37,
-    "no_provider": 4,
+    "n": 39,
+    "no_provider": 6,
     "http_fail": 0,
     "no_json": 0,
     "ok": 33,
@@ -5191,22 +5190,22 @@
  "cost": {
   "2026-12-01": {
    "стоп-проверка": [
-    23,
-    30393,
-    368,
-    7
+    37,
+    48915,
+    529,
+    14
    ],
    "поиск и чтение": [
-    10,
-    190923,
-    2200,
+    11,
+    212309,
+    2427,
     0
    ],
    "проверка текста": [
-    4,
-    4570,
+    6,
+    6762,
     0,
-    4
+    6
    ],
    "посты": [
     2,
