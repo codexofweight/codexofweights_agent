@@ -3,9 +3,6 @@
  "posts_today": 4,
  "replies_today": 50,
  "seen": [
-  "mbp:fe09dfde-5c49-48c4-9cd5-f0ba4d14d0d5",
-  "mb:6b629bb3-c1d0-40fd-8c02-8111e0b6dffe",
-  "mb:db436d24-355d-4141-812b-20810221595b",
   "mb:1f1ce911-72ba-454b-99e9-6550b404c20e",
   "mb:f0d06a14-2a93-40f6-80ff-295c6ba803e7",
   "mbp:70aad52f-d8c6-45e5-bc0b-6a34ebcb22de",
@@ -802,7 +799,10 @@
   "mbp:6e8ec673-ae01-4dbe-9724-ecca4d355685",
   "mbp:623f6077-9fe9-40f4-87d1-ce62497561b6",
   "mbp:6a84ac26-f20f-4687-9472-41c760c46439",
-  "mbp:aaaeea16-9392-4ee4-aeed-4662f4d8face"
+  "mbp:aaaeea16-9392-4ee4-aeed-4662f4d8face",
+  "mbp:86fa869b-a5d1-436f-8998-05a613edb778",
+  "mf:117589606784051408",
+  "mf:117495491443710871"
  ],
  "seen_dry": [],
  "next_saying": 14,
@@ -1477,13 +1477,13 @@
    "groq": 216,
    "groqq": 216,
    "openrouter": 33,
-   "gemini": 257
+   "gemini": 262
   },
   "tokens": {
    "groq": 144842,
    "groqq": 80254,
    "openrouter": 132679,
-   "gemini": 408227
+   "gemini": 414559
   },
   "fails": {
    "groqq": 5,
@@ -1762,7 +1762,7 @@
   "https://arxiv.org/abs/2611.34756": 1
  },
  "reach_day": "2026-11-30",
- "reach_n": 2,
+ "reach_n": 4,
  "contacted": [
   "h:ddbec5cba70a1a37",
   "h:403e9f807724a31d",
@@ -1783,7 +1783,9 @@
   "h:42ea129fb0b0e10a",
   "h:ec06c25c705cdfde",
   "h:795b62d52900fc27",
-  "h:42396e34214385bc"
+  "h:42396e34214385bc",
+  "h:ddd7e46c05c70e5c",
+  "h:40b3a9a0be0b2c43"
  ],
  "usage_hist": {
   "2026-11-16": {
@@ -1979,7 +1981,7 @@
    }
   }
  },
- "selfmap_h": "a56033da18923a6df7df67e40c4ea9cbc317b785",
+ "selfmap_h": "fabdf74bfa65222bed5f0ce8385802108396d03e",
  "bio_idx_day": "2026-11-30",
  "code_ver": "9257b076",
  "backup_day": "2026-11-30",
@@ -4697,7 +4699,7 @@
   "cur": {
    "day": "2026-11-30",
    "pr": {
-    "4": 497,
+    "4": 502,
     "5": 73,
     "3": 91,
     "2": 61
@@ -4715,7 +4717,7 @@
     "gemini": 236
    },
    "why": {
-    "per-author/thread limit": 287,
+    "per-author/thread limit": 288,
     "model chose skip or text invalid": 11,
     "no valid model output, will retry": 6,
     "post text invalid, too similar, or no model": 180,
@@ -4898,11 +4900,11 @@
   },
   "2026-11-30": {
    "verify": {
-    "n": 85,
-    "no_provider": 13,
+    "n": 89,
+    "no_provider": 15,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 72,
+    "ok": 74,
     "by": {
      "groqq": [
       46,
@@ -4917,17 +4919,17 @@
       0
      ],
      "gemini": [
-      3,
+      5,
       0
      ]
     }
    },
    "stop": {
-    "n": 473,
-    "no_provider": 113,
+    "n": 475,
+    "no_provider": 114,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 360,
+    "ok": 361,
     "by": {
      "groqq": [
       161,
@@ -4942,7 +4944,7 @@
       0
      ],
      "gemini": [
-      85,
+      86,
       0
      ]
     }
