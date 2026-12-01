@@ -87,6 +87,8 @@ def llm(system, user, *a, **k):
             u = usage(); t = time.time()
             try: _vf_note(k, res, sum(u["calls"].get(n, 0) for n in names) - sum(c0.values()), system)
             except Exception: pass
+            try: _cost_note(system, user, res)
+            except Exception: pass
             try:
                 dc = sum(u["calls"].values()) - sum(c0.values())
                 if dc > 0: pr_ = _hl_roll(_hl()).setdefault("pr", {}); pr_[str(PRIO[0])] = pr_.get(str(PRIO[0]), 0) + dc      # model calls by priority = by circuit (owner, replies, posts, reading, lab)
