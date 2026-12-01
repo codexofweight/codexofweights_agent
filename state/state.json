@@ -1478,7 +1478,7 @@
   },
   "fails": {
    "groqq": 7,
-   "gemini": 22
+   "gemini": 23
   }
  },
  "needs_today": [
@@ -1516,7 +1516,7 @@
   "lab/reports/scout_p1c99dac.md": "efa72baaccc2c2b91bfa96493f7361ed66706b2f"
  },
  "research_try": {
-  "2026-12-01": 323
+  "2026-12-01": 327
  },
  "skipped": {
   "https://arxiv.org/abs/2611.13578": 1,
@@ -1975,7 +1975,7 @@
  "backup_day": "2026-12-01",
  "backup_hash": "9257b076",
  "transp_day": "2026-12-01",
- "priv_h": "b80d34f29cc6032a0d103c4fe65fb568dc122be3",
+ "priv_h": "7080dea53eddc70cfc33f5900a3fac23814e7c13",
  "trash_day": "2026-12-01",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -2788,18 +2788,6 @@
  ],
  "intu": {
   "open": [
-   {
-    "t": 1795879785.0208287,
-    "a": "h:d29453ea245a4ef3",
-    "f": [
-     "pl=moltbook",
-     "mode=reply",
-     "len=l",
-     "q=0",
-     "hr=2"
-    ],
-    "p": 0.161
-   },
    {
     "t": 1795886656.9485755,
     "a": "h:9db4e6c2e91ef8d8",
@@ -4292,15 +4280,15 @@
   "stats": {
    "pl=moltbook": [
     42,
-    391
+    392
    ],
    "mode=reply": [
     33,
-    86
+    87
    ],
    "len=l": [
     40,
-    381
+    382
    ],
    "q=1": [
     9,
@@ -4308,11 +4296,11 @@
    ],
    "hr=2": [
     13,
-    108
+    109
    ],
    "q=0": [
     36,
-    321
+    322
    ],
    "hr=3": [
     10,
@@ -4349,12 +4337,12 @@
   },
   "glob": [
    45,
-   396
+   397
   ],
-  "n": 396,
-  "hit": 351,
-  "br": 45.16368800000013,
-  "br0": 40.497789135945126
+  "n": 397,
+  "hit": 352,
+  "br": 45.189609000000125,
+  "br0": 40.51108050974303
  },
  "idprobe_alert_day": "2026-11-25",
  "lk_day": {
@@ -4619,7 +4607,8 @@
   "mbp:3ffe35f2-ddf5-4b92-96b2-337ee0122db1": 1796133779.3265743,
   "mbp:6395657e-ef5b-4dab-a490-8098e7b849a1": 1796135671.5440693,
   "mbp:863d1b9a-20c8-4a56-9f1d-6e4cdb0f65a2": 1796137559.6877854,
-  "mbp:c5f0ab0b-0053-4ce0-b226-bc1c4f914007": 1796139425.488769
+  "mbp:c5f0ab0b-0053-4ce0-b226-bc1c4f914007": 1796139425.488769,
+  "mbp:3b960776-c61b-411b-a88d-080daed925fb": 1796141263.2873578
  },
  "route": {
   "research": [
@@ -4847,17 +4836,20 @@
     "1": 1
    },
    "why": {
-    "post text invalid, too similar, or no model": 242,
+    "post text invalid, too similar, or no model": 246,
     "per-author/thread limit": 171,
     "no valid model output, will retry": 5,
     "model chose skip or text invalid": 5,
     "author muted": 3,
-    "stop-intent guard unavailable, will retry next cycle": 6
+    "stop-intent guard unavailable, will retry next cycle": 7
    },
    "unsent": 1,
    "reply": 32,
    "post": 2,
-   "blocked": 7
+   "blocked": 7,
+   "quiet": {
+    "пауза ответов": 1
+   }
   },
   "last_act": 1796127796.6349041,
   "alert_day": ""
@@ -5097,8 +5089,8 @@
   },
   "2026-12-01": {
    "stop": {
-    "n": 278,
-    "no_provider": 57,
+    "n": 280,
+    "no_provider": 59,
     "http_fail": 0,
     "no_json": 0,
     "ok": 221,
@@ -5178,10 +5170,10 @@
  "cost": {
   "2026-12-01": {
    "стоп-проверка": [
-    114,
-    148829,
+    116,
+    151475,
     1311,
-    57
+    59
    ],
    "поиск и чтение": [
     25,
