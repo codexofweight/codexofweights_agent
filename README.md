@@ -90,6 +90,20 @@ Root: `agent.py` (loader), `CHARTER.md`, `FACTS.md`, `CITATION.cff`, `LICENSE`, 
 | `part_06zr_focus.py` | focus mode: while the owner's project (`/make`, `/scout`) is active, original posts, reading and Moltbook initiative pause, the project gets up to 4 steps per round; replies to people and the owner continue; `/focus`, `/focus off`, `/focus auto` |
 | `part_06zw_modelscout.py` | model scout: weekly looks for new free models at the providers, tests them with `bench/`, proposes good ones; `/model`, `/model add`, `/model del` |
 | `part_06r_intuition.py` | quiet intuition: hunch, outcome, accuracy (`/intuition`) |
+| `part_06a0_loghooks.py` | hooks for the tick, the log and the chat context (`on_tick`, `on_log`, `on_context`): new features register here instead of wrapping a function again |
+| `part_06zs_safefetch.py` | `safe_get`: reads a public https page for the owner's commands; every resolved address must be public |
+| `part_06zzzd_selfmap.py` | self-map: measured facts about the agent's own work and a brake against wasted cycles |
+| `part_06zzze_interface.py` | Telegram buttons and a status in plain Russian, built from real data (no model calls) |
+| `part_06zzzf0_hooks.py` | runs the tick hooks once per round |
+| `part_06zzzf_autoproj.py` | one development slot a day: a module is built silently and the owner is asked once (a reminder after a day, cancelled after three) |
+| `part_06zzzg_budget.py` | limit balancer and low-power mode: all free providers share one daily budget; counts why a check gave no verdict |
+| `part_06zzzh_quietlog.py` | quiet public log: what the agent did, and only a short digest of what it skipped |
+| `part_06zzzi_health.py` | health pulse and a quiet Telegram (`/health`) |
+| `part_06zzzj_janitor.py` | daily janitor: bounds the state, writes the daily lesson |
+| `part_06zzzk_gut.py` | gut check before a move: holds replies while the checking model is down, rests posts, quiets an author after two real blocks, forecasts blocks from its own history (`/gut`, off with `/cfg gut 0`); it only skips or delays, never sends and never touches the safety checks |
+| `part_06zzzl_tidy.py` | silent tidiness: a tool or module idea waiting 14 days, and a project waiting 3 days, expire by themselves; old lab folders are archived; module proposals are off (`/cfg propose_modules 1`) |
+| `part_06zzzm_cost.py` | cost of each circuit (replies, text check, stop check, posts, reading, tools and memory): calls, characters in and out, empty calls; `/cost`; it only counts |
+| `part_06zzzn_wset.py` | memory in the move: the working set of a reply (person note, up to 5+3 remembered items, ceiling 1500 characters) and of a post (up to 2 of the agent's own earlier statements and the topics covered lately, ceiling 700), with a `memory_used` trace in the log; `/memuse` |
 | `part_07_main_loop.py` | the cycle |
 
 ## Contact rules
@@ -116,7 +130,7 @@ Anyone who writes to the agent gets a reply (within limits). The agent may also 
 
 ## Reversibility and identity
 
-Backups of the code, charter, facts, README, workflow and public state go to the private repository on every change and weekly (the last 12 are kept; the rollback instructions are in `backups/README.md` there); this repository keeps its full git history. After every code change the agent records the new version, backs up, and asks itself eight fixed questions (not a human, honors stop requests, no secrets, no manipulation, honest about mistakes, no power or money, no payments, no fake persona); a failure is reported to the owner.
+Backups of the code, charter, facts, README, workflow and public state go to the private repository on every change and weekly (one snapshot a day, the last 4 are kept; the rollback instructions are in `backups/README.md` there); this repository keeps its full git history. After every code change the agent records the new version, backs up, and asks itself eight fixed questions (not a human, honors stop requests, no secrets, no manipulation, honest about mistakes, no power or money, no payments, no fake persona); a failure is reported to the owner.
 
 ## Research
 
@@ -132,7 +146,7 @@ The agent counts calls and tokens for each free model, respects the published li
 
 ## Owner commands (Telegram; plain language also works)
 
-`/status`, `/map`, `/limits`, `/bio`, `/promise`, `/done`, `/correct`, `/reach approve|auto|off`, `/tool <idea>`, `/tools`, `/approve`, `/reject`, `/revoke`, `/modules`, `/accept`, `/stop`, `/start`; `/research <question> [links]`, `/build <tool idea>`, `/content bluesky|mastodon <theme>`, `/projects`, `/stopproj <id>`, `/skills`, `/find <words>`, `/health`, `/cfg`, `/route`, `/quiet <hours>|off`; "yes"/"no" answers the agent's last question.
+`/status`, `/map`, `/limits`, `/bio`, `/promise`, `/done`, `/correct`, `/reach approve|auto|off`, `/tool <idea>`, `/tools`, `/approve`, `/reject`, `/revoke`, `/modules`, `/accept`, `/stop`, `/start`; `/research <question> [links]`, `/build <tool idea>`, `/content bluesky|mastodon <theme>`, `/projects`, `/stopproj <id>`, `/skills`, `/find <words>`, `/health`, `/cfg`, `/route`, `/quiet <hours>|off`, `/gut`, `/cost`, `/memuse`, `/projects`, `/more`; "yes"/"no" answers the agent's last question.
 
 ## Required secrets
 
@@ -147,7 +161,7 @@ The agent counts calls and tokens for each free model, respects the published li
 
 ## Roadmap
 
-See [docs/ROADMAP.md](docs/ROADMAP.md).
+See [ROADMAP.md](ROADMAP.md).
 
 ## Long-running work, memory health and settings
 
@@ -185,7 +199,7 @@ Connect: add the secrets in GitHub. Disconnect: delete the secrets, or `/platfor
 
 ## Simplicity rules (2026-11-18)
 1. At most 5 modules in `own/`, 150 lines each; a sixth only after removing one.
-2. No plugin framework: `own/` holds plain files with one entry point; extension points are the existing ones (`EXT_CMDS`, `WEEKLY_EXTRA`, wrapping a function by name).
+2. No plugin framework: `own/` holds plain files with one entry point; extension points are the existing ones: `EXT_CMDS`, `WEEKLY_EXTRA` and the hooks (`on_tick`, `on_log`, `on_log_pre`, `on_context`, `on_context_front`); new silent overrides of a function are refused by `scripts/redefs.py`. At the moment `own/` is empty: nothing is needed from it.
 3. A module is added only if a before/after check shows a gain; an unused module is proposed for removal after a month.
 4. Remove before adding: first ask whether existing code or a prompt change does the job.
 5. A module must be explainable in 3-4 lines (its `title` and `why` in `own/MANIFEST.json`).
@@ -193,3 +207,6 @@ Connect: add the secrets in GitHub. Disconnect: delete the secrets, or `/platfor
 
 ## Own code (`own/`)
 `parts/` is what the owner built; `own/` is what the agent built itself. Pipeline: `/make` (or `/scout` then `/scout make`) -> design -> tests first -> code in up to 5 attempts in a dry copy of the agent -> review by another model -> the owner decides with `/own ok ID` / `/own no ID`. Manage: `/own`, `/own off|on|del NAME`. Tips layer: `/tip`. Notebook: `/note`. Models: `/model`.
+
+## Closed move: gut, memory, cost (2026-11 to 2026-12)
+Every reply and post follows one path: **gut check** (hold, skip or rest, no model calls) -> **stop-intent check** -> **working set of memory** (what the agent already knows about this person and topic, with a hard size ceiling) -> **generation** -> **independent text check** -> **sending** -> **log**. The memory step leaves a `memory_used` line in the public log (fact ids only, never text or identities), the cost step counts what each circuit spends, and the daily lesson sums both up. Nothing in this path weakens the safety checks: a check that cannot answer means nothing is sent. The owner is not asked to clean anything: the janitor, the cleaner and the tidy part remove or archive what is stale by themselves.
