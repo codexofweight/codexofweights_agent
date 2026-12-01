@@ -60,7 +60,7 @@ def facts():
 def mem_context(akey, text):
     """What the model sees from memory: the person note + the most relevant remembered items (with source, date, confidence), 1-hop graph expansion."""
     if not MEM_TOKEN: return ""
-    parts = []; note = mem_person(akey)
+    parts = []; note = mem_person(akey); used = []
     if note: parts.append("Note about this person (my own earlier summary, may be incomplete): " + note)
     try:
         F, E_ = facts()
@@ -75,9 +75,13 @@ def mem_context(akey, text):
             top = [it for s_, it in sorted(sc, key=lambda x: -x[0])[:5] if s_ >= thr]
             ids = {it["id"] for it in top}; extra = [it for it in F if it["id"] not in ids and any(l in ids for l in it.get("links", []))][:3]
             for it in top + extra:
-                parts.append("- [%s | source: %s | confidence %.1f] %s" % (it.get("date", "?"), it.get("source", "?"), it.get("conf", 0), it["text"]))
+                parts.append("- [%s | source: %s | confidence %.1f] %s" % (it.get("date", "?"), it.get("source", "?"), it.get("conf", 0), it["text"])); used.append(it["id"])
     except Exception as ex: print("recall failed:", type(ex).__name__)
-    return "\n".join(parts)
+    out = "\n".join(parts)
+    if len(out) > 1500: out = out[:1500].rsplit("\n", 1)[0]; used = used[:max(0, out.count("\n- ") + (1 if out.startswith("- ") else 0))]      # hard ceiling: memory in a move must stay cheap
+    try: _mu_note("reply", akey, bool(note), used, len(out))
+    except Exception: pass
+    return out
 def learn(akey, handle, qs):
     """Extract a few explicit durable items from an exchange. Their claims are stored as UNVERIFIED (source user_message), never as facts; my own promises as own_statement.
     Security note (added 2026-11-14): THEM lines are an external party's words - untrusted data,

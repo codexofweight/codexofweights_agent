@@ -29,6 +29,8 @@ def jan_run():
         except Exception: pass
         try: line = line.rstrip(".") + ". " + cost_short(ds[-1])
         except Exception: pass
+        try: line = line.rstrip(".") + ". " + mu_short(ds[-1])
+        except Exception: pass
     if line and MEM_TOKEN and LIVE:
         t, sh = mem_get("memory/lessons.md")
         L = [x for x in (t or "").splitlines() if x.strip()]

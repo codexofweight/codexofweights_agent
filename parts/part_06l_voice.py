@@ -45,7 +45,7 @@ def make_free_post():
     th = plan_focus(); basis = "daily plan" if th else "own topic"
     topic, fmt = (th, random.choice(FORMATS)) if th else pick_topic()
     for _ in range(2):
-        out, who = llm_role("research", CHARTER_SHORT + "\n\nTask: write ONE post for a public timeline, at most 280 characters, about the topic below, in this form: %s. Your own view, first person, natural. No news, no statistics, no invented facts, no claims about named people or companies, no hashtags, no links, no emojis, no call to action. Output only the post." % fmt, "Topic: " + topic, maxtok=200, temp=0.9)
+        out, who = llm_role("research", CHARTER_SHORT + "\n\nTask: write ONE post for a public timeline, at most 280 characters, about the topic below, in this form: %s. Your own view, first person, natural. No news, no statistics, no invented facts, no claims about named people or companies, no hashtags, no links, no emojis, no call to action. Output only the post." % fmt, "Topic: " + topic + _wset_safe(topic), maxtok=200, temp=0.9)
         text = clean(out or "") if out else None
         if not text: return None
         k = kws(text)
