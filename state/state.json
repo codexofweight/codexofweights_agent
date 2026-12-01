@@ -3,15 +3,6 @@
  "posts_today": 1,
  "replies_today": 31,
  "seen": [
-  "mbp:edc9b868-7025-48b4-a33c-54c9ec0e429a",
-  "mbp:5653e65b-c0ca-4e3e-8072-c53fb6fe66d5",
-  "mbp:a02add13-891f-481c-8506-21acd18e599d",
-  "mbp:eaf3e65b-def3-4a3f-9d24-6dfe61d84867",
-  "mbp:8e3610d1-d972-4561-9e0b-0908b9edc14f",
-  "mbp:b6f9e381-b258-44c5-8614-c64c5e325f13",
-  "mbp:a829bc61-2dc8-43b8-8683-03409ac57c1b",
-  "mbp:27237ef5-54c0-4bce-b9b6-cc6b06e45270",
-  "mbp:183d82fc-2371-44ce-ab52-82bc8059cb7d",
   "mbp:0d90a294-d1b0-43d3-9bcc-b8bd8d816e40",
   "mbp:601a5f3a-b3ee-47e9-b5e3-158a9cb42d81",
   "mbp:e44eefe1-1a65-40b5-bd60-0fbf04c563b6",
@@ -802,7 +793,16 @@
   "mbp:c7f05963-63bd-422f-a9b1-bb39dc0d4da1",
   "mbp:260e0055-ba53-4717-88bd-6564315eb0ad",
   "mbp:1654a4b6-84e1-4023-baec-395318c07b70",
-  "mbp:16f75d58-68a3-42cd-8f38-b9929cb3556a"
+  "mbp:16f75d58-68a3-42cd-8f38-b9929cb3556a",
+  "mbp:bd2bc9db-6f98-4f20-a3a3-0bbf8acf7d05",
+  "mbp:ff6a599d-de07-4928-b216-b37c691d5dfd",
+  "mbp:5cf14bc1-79aa-4d08-9017-6129654b4532",
+  "mbp:17e48500-2495-4c6f-83e8-06186e62cb3c",
+  "mbp:3edff904-1169-4977-9841-dadba14672cf",
+  "mbp:3be1123a-2de4-43f9-85ae-c38560922e18",
+  "mbp:e33b8a78-5c2c-48e4-9ee7-3f5ddd77c99f",
+  "mbp:49ee6965-f1f8-42d0-b6de-375b438ef174",
+  "mbp:4c4f78be-3593-45ca-8552-f483e330083b"
  ],
  "seen_dry": [],
  "next_saying": 14,
@@ -1466,17 +1466,17 @@
    "groq": 97,
    "groqq": 180,
    "openrouter": 24,
-   "gemini": 93
+   "gemini": 105
   },
   "tokens": {
    "groq": 112150,
    "groqq": 54995,
    "openrouter": 83729,
-   "gemini": 179196
+   "gemini": 191959
   },
   "fails": {
    "groqq": 7,
-   "gemini": 10
+   "gemini": 12
   }
  },
  "needs_today": [
@@ -1514,7 +1514,7 @@
   "lab/reports/scout_p1c99dac.md": "efa72baaccc2c2b91bfa96493f7361ed66706b2f"
  },
  "research_try": {
-  "2026-12-01": 199
+  "2026-12-01": 203
  },
  "skipped": {
   "https://arxiv.org/abs/2611.13578": 1,
@@ -1967,13 +1967,13 @@
    }
   }
  },
- "selfmap_h": "5d7a7ff7f80ec0bacf33de378f7080fc6c734f62",
+ "selfmap_h": "6c6a5a3d8c0023bb4dd3d947e993de3ed19fca8a",
  "bio_idx_day": "2026-12-01",
  "code_ver": "d4e89943",
  "backup_day": "2026-12-01",
  "backup_hash": "9257b076",
  "transp_day": "2026-12-01",
- "priv_h": "ed70916cc11dbc40b86ac390b824b783224ecb6f",
+ "priv_h": "8c4e603b94d5b9b46685ed5c46e0c7277a88c1e9",
  "trash_day": "2026-12-01",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -4473,7 +4473,7 @@
  },
  "proj_arch_day": "2026-11-30",
  "name_noted": 1,
- "fail_streak": 3,
+ "fail_streak": 4,
  "cmds_hash": "ad4e62382e",
  "ap": {
   "on": true,
@@ -4857,22 +4857,22 @@
   "cur": {
    "day": "2026-12-01",
    "pr": {
-    "4": 321,
+    "4": 333,
     "5": 57,
     "3": 16
    },
    "why": {
-    "post text invalid, too similar, or no model": 118,
-    "per-author/thread limit": 146,
+    "post text invalid, too similar, or no model": 122,
+    "per-author/thread limit": 154,
     "no valid model output, will retry": 5,
-    "model chose skip or text invalid": 4,
+    "model chose skip or text invalid": 5,
     "author muted": 3,
     "stop-intent guard unavailable, will retry next cycle": 1
    },
    "unsent": 1,
    "reply": 30,
    "post": 2,
-   "blocked": 3
+   "blocked": 4
   },
   "last_act": 1796117852.6551695,
   "alert_day": ""
@@ -4883,10 +4883,10 @@
  "diary_key": "2026-12-01 09",
  "gut": {
   "unav": [
-   1796122658.5510445
+   1796125696.5632095
   ],
   "quiet": {},
-  "holds": 56,
+  "holds": 57,
   "muted": 0,
   "bf": {
    "stats": {
@@ -4953,7 +4953,7 @@
    "br0": 4.307914525370544
   },
   "skipped_fc": 0,
-  "retried": 56
+  "retried": 57
  },
  "vf": {
   "2026-11-29": {
@@ -5111,11 +5111,11 @@
   },
   "2026-12-01": {
    "stop": {
-    "n": 207,
-    "no_provider": 18,
+    "n": 227,
+    "no_provider": 28,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 189,
+    "ok": 199,
     "by": {
      "groqq": [
       140,
@@ -5130,14 +5130,14 @@
       0
      ],
      "gemini": [
-      16,
+      26,
       0
      ]
     }
    },
    "verify": {
-    "n": 39,
-    "no_provider": 6,
+    "n": 41,
+    "no_provider": 8,
     "http_fail": 0,
     "no_json": 0,
     "ok": 33,
@@ -5192,22 +5192,22 @@
  "cost": {
   "2026-12-01": {
    "стоп-проверка": [
-    43,
-    56853,
-    575,
-    18
+    63,
+    82199,
+    805,
+    28
    ],
    "поиск и чтение": [
-    11,
-    212309,
-    2427,
+    13,
+    254641,
+    2690,
     0
    ],
    "проверка текста": [
-    6,
-    6762,
+    8,
+    8992,
     0,
-    6
+    8
    ],
    "посты": [
     2,
