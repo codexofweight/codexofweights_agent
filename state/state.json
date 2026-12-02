@@ -3,7 +3,6 @@
  "posts_today": 0,
  "replies_today": 5,
  "seen": [
-  "mbp:40e5fd67-492e-4ba1-a79c-b923c8a7b739",
   "mbp:56f3efc3-4abf-471b-bd3b-615eba3d5ff0",
   "mbp:64023e19-7329-4868-a9e2-2332a363eb1d",
   "mbp:8b1f03b8-7079-41fa-b5f2-d3721f30ec2b",
@@ -802,7 +801,8 @@
   "mbp:92f4082f-176c-4bad-8535-8e778901a6d4",
   "mbp:8dbebb54-9783-46d4-b1c5-a1319cf16994",
   "mbp:e07bc14d-caba-432f-b438-de5396d6d645",
-  "mbp:8366cb95-88dc-467b-af48-6700ab803bba"
+  "mbp:8366cb95-88dc-467b-af48-6700ab803bba",
+  "mbp:2f225314-1dab-45eb-8f6b-3b834945eb2c"
  ],
  "seen_dry": [],
  "next_saying": 15,
@@ -1441,13 +1441,13 @@
   "day": "2026-12-02",
   "calls": {
    "groq": 21,
-   "groqq": 25,
+   "groqq": 26,
    "openrouter": 3,
    "gemini": 8
   },
   "tokens": {
    "groq": 19956,
-   "groqq": 7735,
+   "groqq": 8077,
    "openrouter": 15823,
    "gemini": 16548
   },
@@ -1496,7 +1496,7 @@
   "lab/reports/scout_p1c99dac.md": "efa72baaccc2c2b91bfa96493f7361ed66706b2f"
  },
  "research_try": {
-  "2026-12-02": 32
+  "2026-12-02": 36
  },
  "skipped": {
   "https://arxiv.org/abs/2611.13578": 1,
@@ -1951,7 +1951,7 @@
    }
   }
  },
- "selfmap_h": "0b534ffc533d0f08e9f129441155bb3567d5eef2",
+ "selfmap_h": "4f545642b4d6ed5b5d97bbc90518181d47666daa",
  "bio_idx_day": "2026-12-02",
  "code_ver": "19735e09",
  "backup_day": "2026-12-02",
@@ -4719,14 +4719,14 @@
   "cur": {
    "day": "2026-12-02",
    "pr": {
-    "4": 45,
+    "4": 46,
     "5": 11,
     "3": 1
    },
    "why": {
     "no valid model output, will retry": 1,
-    "per-author/thread limit": 19,
-    "post text invalid, too similar, or no model": 1
+    "per-author/thread limit": 20,
+    "post text invalid, too similar, or no model": 5
    },
    "reply": 5
   },
@@ -4953,14 +4953,14 @@
   },
   "2026-12-02": {
    "stop": {
-    "n": 25,
+    "n": 26,
     "no_provider": 0,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 25,
+    "ok": 26,
     "by": {
      "groqq": [
-      21,
+      22,
       0
      ],
      "groq": [
@@ -5080,9 +5080,9 @@
     1
    ],
    "стоп-проверка": [
-    25,
-    32952,
-    577,
+    26,
+    34275,
+    600,
     0
    ],
    "проверка текста": [
