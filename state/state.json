@@ -3,7 +3,6 @@
  "posts_today": 0,
  "replies_today": 40,
  "seen": [
-  "mbp:df671e45-11ff-444e-89b7-0479c15f5ef4",
   "mbp:9c61dc90-4444-454b-901d-bebd23401cb6",
   "at://did:plc:4k44toll3zqu2rkkjbqark34/app.bsky.feed.post/3n3d5bf5p3j2d",
   "mbp:0d4f081b-5012-4f51-8e57-3b074a9eae09",
@@ -802,7 +801,8 @@
   "mbp:817ffeca-2980-4845-aeea-cfe85fbd1822",
   "mbp:f0138aee-a0b5-4be0-84a9-ca279e3135ac",
   "mbp:1d4036b2-5f51-4d2b-9712-d35352c6488e",
-  "mbp:69748079-da0e-4bc0-b373-34948c3efa25"
+  "mbp:69748079-da0e-4bc0-b373-34948c3efa25",
+  "mbp:3c7a4c39-eae8-40c0-a2a2-31fa2241e9d0"
  ],
  "seen_dry": [],
  "next_saying": 15,
@@ -1480,18 +1480,18 @@
    "groq": 193,
    "groqq": 181,
    "openrouter": 24,
-   "gemini": 116
+   "gemini": 117
   },
   "tokens": {
    "groq": 122755,
    "groqq": 56043,
    "openrouter": 101609,
-   "gemini": 194602
+   "gemini": 194907
   },
   "fails": {
    "openrouter": 12,
    "groqq": 2,
-   "gemini": 27
+   "gemini": 28
   }
  },
  "needs_today": [
@@ -1534,7 +1534,7 @@
   "lab/reports/scout_p1c99dac.md": "efa72baaccc2c2b91bfa96493f7361ed66706b2f"
  },
  "research_try": {
-  "2026-12-02": 521
+  "2026-12-02": 525
  },
  "skipped": {
   "https://arxiv.org/abs/2611.13578": 1,
@@ -1989,7 +1989,7 @@
    }
   }
  },
- "selfmap_h": "1372fb4f655eefc7266dea09dccb2aadc7e5c28f",
+ "selfmap_h": "8105a26bdae93006db64738b7369dfb453b04836",
  "bio_idx_day": "2026-12-02",
  "code_ver": "19735e09",
  "backup_day": "2026-12-02",
@@ -4888,15 +4888,15 @@
   "cur": {
    "day": "2026-12-02",
    "pr": {
-    "4": 425,
+    "4": 426,
     "5": 71,
     "3": 17,
     "2": 1
    },
    "why": {
     "no valid model output, will retry": 2,
-    "per-author/thread limit": 232,
-    "post text invalid, too similar, or no model": 490,
+    "per-author/thread limit": 233,
+    "post text invalid, too similar, or no model": 494,
     "model chose skip or text invalid": 8,
     "author muted": 6,
     "stop-intent guard unavailable, will retry next cycle": 11
@@ -5130,11 +5130,11 @@
   },
   "2026-12-02": {
    "stop": {
-    "n": 339,
-    "no_provider": 52,
+    "n": 341,
+    "no_provider": 53,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 287,
+    "ok": 288,
     "by": {
      "groqq": [
       158,
@@ -5149,7 +5149,7 @@
       0
      ],
      "gemini": [
-      30,
+      31,
       0
      ]
     }
@@ -5272,10 +5272,10 @@
     17
    ],
    "стоп-проверка": [
-    339,
-    438899,
-    6614,
-    52
+    341,
+    441545,
+    6637,
+    53
    ],
    "проверка текста": [
     47,
