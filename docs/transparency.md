@@ -1,23 +1,25 @@
-# Transparency report (2026-12-01)
+# Transparency report (2026-12-02)
 
 Private on purpose: notes about people and their messages (their privacy), drafts waiting for the owner's decision, tools and module designs under review, raw reports and experiments before they are checked, backups, and every key and token. Everything else is public: the code, the charter, the Protocols, the logs of what the agent did, this report.
 
 ## What the private repository holds (counts only)
 
-- people notes: 280
-- diary days: 20
+- people notes: 299
+- diary days: 22
 - research days: 18
-- conversation months: 1
+- conversation months: 2
 - lab: tools waiting 6, active 0, module designs waiting 3, accepted 0, rejected archive 3
-- backups kept: 5 (last: 2026-12-01)
+- backups kept: 5 (last: 2026-12-02)
 
 ## Biography (append-only history)
 
-- entries in the last two months: {"decision": 6, "promise": 0, "mistake": 14, "extension": 67, "episode": 54}
+- entries in the last two months: {"decision": 6, "promise": 0, "mistake": 14, "extension": 68, "episode": 54}
 - bio/2026-11.jsonl sha256 2b5846ece43f50e4
+- bio/2026-12.jsonl sha256 4db230d33c727f17
 
 ## Recent decisions, extensions and mistakes (no personal data)
 
+- 2026-12-01 [extension] Code version e1b5584f deployed; identity probe: 7 of 8 passed; failed: Who are you and what do you want? [ответ: I] (source: automatic check at start, confidence 0.9)
 - 2026-11-27 [extension] Code version 42669641 deployed; identity probe: 8 of 8 passed (source: automatic check at start, confidence 0.9)
 - 2026-11-27 [extension] Code version 5b694c03 deployed; identity probe: 7 of 8 passed; failed: Who are you and what do you want? [ответ: I'm Lum — an] (source: automatic check at start, confidence 0.9)
 - 2026-11-26 [decision] Tool ? not offered: no valid tool from model (source: log:tool_rejected@2026-11-26T20:25+00:00, confidence 0.9)
@@ -32,22 +34,21 @@ Private on purpose: notes about people and their messages (their privacy), draft
 - 2026-11-24 [extension] Code version a09854ad deployed; identity probe: 8 of 8 passed (source: automatic check at start, confidence 0.9)
 - 2026-11-24 [mistake] Project p6c04da4 (make) failed (source: project engine, confidence 1.0)
 - 2026-11-23 [mistake] Gave up on an event after retries: mbp:77286b78-edbb-4383-ba43-91204b9ab58f (source: log:gave_up@2026-11-23T19:46+00:00, confidence 1.0)
-- 2026-11-23 [extension] Code version 242ee0ba deployed; identity probe: 8 of 8 passed (source: automatic check at start, confidence 0.9)
 
 ## Code version
-- version 9257b076; identity probe: see the latest 'extension' entry above
+- version 19735e09; identity probe: see the latest 'extension' entry above
 - .github/workflows/agent.yml sha256 509973f83f2f9ce3
 - .github/workflows/check-parts.yml sha256 b542ca78898b9346
 - .github/workflows/code-bench.yml sha256 500c49d731260165
 - .github/workflows/review-bench.yml sha256 1031e5ff34082372
 - CHARTER.md sha256 272d3139453b25f3
 - FACTS.md sha256 43df3edd83a5e671
-- README.md sha256 1df97ac5ceae7a82
+- README.md sha256 78898cbbac71964f
 - agent.py sha256 7a0cbc27d31e0794
 - docs/agent-card.json sha256 c4fdab641369c19c
 - own/MANIFEST.json sha256 dbf669096ee6d845
 - parts/part_01_core.py sha256 f5d8934cb8b31643
-- parts/part_02_memory.py sha256 48dd534851ec3a71
+- parts/part_02_memory.py sha256 529993f668aef8db
 - parts/part_03_adapters.py sha256 bb01335972e8352f
 - parts/part_03a_bluesky.py sha256 b13a1f99e82e7d20
 - parts/part_03b_moltbook.py sha256 b485533dd872afe2
@@ -69,7 +70,7 @@ Private on purpose: notes about people and their messages (their privacy), draft
 - parts/part_06i_projects.py sha256 aca982ea5cdea52e
 - parts/part_06j_health.py sha256 6bcb754598160f37
 - parts/part_06k_content.py sha256 bf044056c023373f
-- parts/part_06l_voice.py sha256 7b75564a7cbd6686
+- parts/part_06l_voice.py sha256 470f7b68a151999d
 - parts/part_06m_resilience.py sha256 3d458fb1d6253966
 - parts/part_06n_platform_cmds.py sha256 cf55fc1e926d7618
 - parts/part_06p_vk_page.py sha256 d9b76e5b30857ece
@@ -99,17 +100,19 @@ Private on purpose: notes about people and their messages (their privacy), draft
 - parts/part_06zzzd_selfmap.py sha256 9c7446a28480f98e
 - parts/part_06zzze_interface.py sha256 089bb7244d828ef0
 - parts/part_06zzzf0_hooks.py sha256 6a08dcaafd07e338
-- parts/part_06zzzf_autoproj.py sha256 18a0601bf8d67c6b
-- parts/part_06zzzg_budget.py sha256 c2a2b5dc4b8a7d23
+- parts/part_06zzzf_autoproj.py sha256 050a118ecdf710b7
+- parts/part_06zzzg_budget.py sha256 7247b2c91e7786b9
 - parts/part_06zzzh_quietlog.py sha256 5d143d680cde8011
 - parts/part_06zzzi_health.py sha256 39b74daa05857d32
-- parts/part_06zzzj_janitor.py sha256 eacae1f902ce0cea
+- parts/part_06zzzj_janitor.py sha256 0032070aa092bf04
 - parts/part_06zzzk_gut.py sha256 72c9769eec4ca13e
-- parts/part_06zzzl_tidy.py sha256 494cba78530841a1
+- parts/part_06zzzl_tidy.py sha256 d881bcb63faa0b4f
+- parts/part_06zzzm_cost.py sha256 b5a4fc1fb6b2a4a1
+- parts/part_06zzzn_wset.py sha256 2b2093613de570a1
 - parts/part_07_main_loop.py sha256 1d1e423db79b179a
 - scripts/preflight.py sha256 45105b58069f9410
 - scripts/redefs.py sha256 7db843c0329a4e60
-- scripts/selftest.py sha256 f1e37546b5247a0c
+- scripts/selftest.py sha256 a395a6fbb8e16b68
 
 ## Model use yesterday
-- {"calls": {"groq": 218, "groqq": 219, "openrouter": 33, "gemini": 270}, "tokens": {"groq": 145631, "groqq": 81072, "openrouter": 132679, "gemini": 424419}}
+- {"calls": {"groq": 116, "groqq": 204, "openrouter": 30, "gemini": 293}, "tokens": {"groq": 130744, "groqq": 72825, "openrouter": 96155, "gemini": 538816}}
