@@ -3,7 +3,6 @@
  "posts_today": 0,
  "replies_today": 25,
  "seen": [
-  "mbp:6e248040-ab80-48e3-8bad-688d069e4397",
   "mbp:220c76ad-bdf6-4f6f-bb72-005bb24b8470",
   "mbp:477cb30b-4e1b-4aa7-8ff1-430660fda347",
   "mbp:60ded565-5736-40ab-b4f7-3187fbd4eb00",
@@ -802,7 +801,8 @@
   "mbp:30aba151-8432-44fd-8f4c-9f0bcdebc337",
   "mbp:17f02d62-46ed-47d1-bf16-d69f1d1e9999",
   "mbp:7c179621-fcef-4c6b-b9c7-4340fe8e6ad9",
-  "mbp:f63ba876-368d-443b-8026-8de132959489"
+  "mbp:f63ba876-368d-443b-8026-8de132959489",
+  "mbp:9981f7e6-abe1-476a-93f9-444fc5728d9c"
  ],
  "seen_dry": [],
  "next_saying": 15,
@@ -1463,13 +1463,13 @@
   "calls": {
    "groq": 71,
    "groqq": 180,
-   "openrouter": 19,
+   "openrouter": 20,
    "gemini": 34
   },
   "tokens": {
    "groq": 55471,
    "groqq": 55828,
-   "openrouter": 99480,
+   "openrouter": 99970,
    "gemini": 66438
   },
   "fails": {
@@ -1518,7 +1518,7 @@
   "lab/reports/scout_p1c99dac.md": "efa72baaccc2c2b91bfa96493f7361ed66706b2f"
  },
  "research_try": {
-  "2026-12-02": 112
+  "2026-12-02": 116
  },
  "skipped": {
   "https://arxiv.org/abs/2611.13578": 1,
@@ -1973,7 +1973,7 @@
    }
   }
  },
- "selfmap_h": "0e7ec57dfec6f142d65d7cce93c5038ef55153e4",
+ "selfmap_h": "b9b0ce5b37b28a34d7d16d39d54f3898a0b5a9c9",
  "bio_idx_day": "2026-12-02",
  "code_ver": "19735e09",
  "backup_day": "2026-12-02",
@@ -4741,14 +4741,14 @@
   "cur": {
    "day": "2026-12-02",
    "pr": {
-    "4": 248,
+    "4": 249,
     "5": 51,
     "3": 5
    },
    "why": {
     "no valid model output, will retry": 2,
-    "per-author/thread limit": 130,
-    "post text invalid, too similar, or no model": 81,
+    "per-author/thread limit": 131,
+    "post text invalid, too similar, or no model": 85,
     "model chose skip or text invalid": 5,
     "author muted": 2
    },
@@ -4977,11 +4977,11 @@
   },
   "2026-12-02": {
    "stop": {
-    "n": 162,
+    "n": 163,
     "no_provider": 0,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 162,
+    "ok": 163,
     "by": {
      "groqq": [
       157,
@@ -4989,6 +4989,10 @@
      ],
      "groq": [
       5,
+      0
+     ],
+     "openrouter": [
+      1,
       0
      ]
     }
@@ -5108,9 +5112,9 @@
     5
    ],
    "стоп-проверка": [
-    162,
-    210916,
-    3740,
+    163,
+    212239,
+    3763,
     0
    ],
    "проверка текста": [
