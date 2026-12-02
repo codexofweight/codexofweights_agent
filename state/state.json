@@ -1491,7 +1491,7 @@
   "fails": {
    "openrouter": 12,
    "groqq": 2,
-   "gemini": 25
+   "gemini": 26
   }
  },
  "needs_today": [
@@ -1534,7 +1534,7 @@
   "lab/reports/scout_p1c99dac.md": "efa72baaccc2c2b91bfa96493f7361ed66706b2f"
  },
  "research_try": {
-  "2026-12-02": 445
+  "2026-12-02": 449
  },
  "skipped": {
   "https://arxiv.org/abs/2611.13578": 1,
@@ -1995,7 +1995,7 @@
  "backup_day": "2026-12-02",
  "backup_hash": "19735e09",
  "transp_day": "2026-12-02",
- "priv_h": "d63c644ecf2842d767c13d5bc6f1e1da2042708e",
+ "priv_h": "8ac71ec5116e506418cca0eb7da07f1cb83277ae",
  "trash_day": "2026-12-02",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -4641,7 +4641,8 @@
   "mbp:089b4285-636c-42ed-9f17-4dd52b7d1ccc": 1796225422.880071,
   "mbp:2dab22ca-4ae3-4255-9f5d-d6a44bec84c2": 1796227593.385342,
   "mbp:74511603-b83c-4d8d-b596-1427a0a7d55d": 1796229993.7559438,
-  "mbp:b51f65b4-bc3d-4861-8552-0223f2c3657a": 1796232098.168584
+  "mbp:b51f65b4-bc3d-4861-8552-0223f2c3657a": 1796232098.168584,
+  "mbp:771ddad2-26bd-4e2d-a80e-401abe7dc81d": 1796233950.0649352
  },
  "route": {
   "research": [
@@ -4894,14 +4895,17 @@
    "why": {
     "no valid model output, will retry": 2,
     "per-author/thread limit": 229,
-    "post text invalid, too similar, or no model": 414,
+    "post text invalid, too similar, or no model": 418,
     "model chose skip or text invalid": 8,
     "author muted": 6,
-    "stop-intent guard unavailable, will retry next cycle": 9
+    "stop-intent guard unavailable, will retry next cycle": 10
    },
    "reply": 38,
    "blocked": 3,
-   "unsent": 2
+   "unsent": 2,
+   "quiet": {
+    "пауза ответов": 1
+   }
   },
   "last_act": 1796204037.5226505,
   "alert_day": ""
@@ -5125,8 +5129,8 @@
   },
   "2026-12-02": {
    "stop": {
-    "n": 327,
-    "no_provider": 44,
+    "n": 329,
+    "no_provider": 46,
     "http_fail": 0,
     "no_json": 0,
     "ok": 283,
@@ -5267,10 +5271,10 @@
     15
    ],
    "стоп-проверка": [
-    327,
-    423023,
+    329,
+    425669,
     6522,
-    44
+    46
    ],
    "проверка текста": [
     45,
