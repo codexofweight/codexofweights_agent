@@ -3,8 +3,6 @@
  "posts_today": 0,
  "replies_today": 5,
  "seen": [
-  "mf:117697999744492162",
-  "mbp:282efd85-0e61-4a7d-a37c-c86e5230e852",
   "mbp:0c6e5172-bfb9-4b90-8f95-d187d83a4fcf",
   "mbp:40e5fd67-492e-4ba1-a79c-b923c8a7b739",
   "mbp:56f3efc3-4abf-471b-bd3b-615eba3d5ff0",
@@ -802,7 +800,9 @@
   "mbp:b4de197a-b802-48ea-831a-34dd52e2edc9",
   "mbp:cb7dbf77-ab5e-410e-8930-8a280d571dfe",
   "mbp:90f2e525-d26b-4e7f-b9cb-a7be7c0dfbcb",
-  "mbp:92f4082f-176c-4bad-8535-8e778901a6d4"
+  "mbp:92f4082f-176c-4bad-8535-8e778901a6d4",
+  "mbp:8dbebb54-9783-46d4-b1c5-a1319cf16994",
+  "mbp:e07bc14d-caba-432f-b438-de5396d6d645"
  ],
  "seen_dry": [],
  "next_saying": 15,
@@ -1441,13 +1441,13 @@
   "day": "2026-12-02",
   "calls": {
    "groq": 21,
-   "groqq": 22,
+   "groqq": 24,
    "openrouter": 3,
    "gemini": 8
   },
   "tokens": {
    "groq": 19956,
-   "groqq": 6778,
+   "groqq": 7413,
    "openrouter": 15823,
    "gemini": 16548
   },
@@ -1496,7 +1496,7 @@
   "lab/reports/scout_p1c99dac.md": "efa72baaccc2c2b91bfa96493f7361ed66706b2f"
  },
  "research_try": {
-  "2026-12-02": 24
+  "2026-12-02": 28
  },
  "skipped": {
   "https://arxiv.org/abs/2611.13578": 1,
@@ -1951,7 +1951,7 @@
    }
   }
  },
- "selfmap_h": "39d6893825996c9ed6f12656045adb75a5685281",
+ "selfmap_h": "ed80fe554002555b334cec57665668e87331a89a",
  "bio_idx_day": "2026-12-02",
  "code_ver": "19735e09",
  "backup_day": "2026-12-02",
@@ -4719,13 +4719,13 @@
   "cur": {
    "day": "2026-12-02",
    "pr": {
-    "4": 42,
+    "4": 44,
     "5": 11,
     "3": 1
    },
    "why": {
     "no valid model output, will retry": 1,
-    "per-author/thread limit": 16
+    "per-author/thread limit": 18
    },
    "reply": 5
   },
@@ -4952,14 +4952,14 @@
   },
   "2026-12-02": {
    "stop": {
-    "n": 22,
+    "n": 24,
     "no_provider": 0,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 22,
+    "ok": 24,
     "by": {
      "groqq": [
-      18,
+      20,
       0
      ],
      "groq": [
@@ -5079,9 +5079,9 @@
     1
    ],
    "стоп-проверка": [
-    22,
-    28983,
-    508,
+    24,
+    31629,
+    554,
     0
    ],
    "проверка текста": [
