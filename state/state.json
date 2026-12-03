@@ -3,7 +3,6 @@
  "posts_today": 1,
  "replies_today": 35,
  "seen": [
-  "mbp:8d7d5c4c-728f-405f-953e-7f5d4466d0c9",
   "mbp:09ef06e2-d4ef-4082-8ed7-78450a4cacf2",
   "mbp:f513241e-b547-49b7-a4dd-aeb261259420",
   "mbp:954b51df-db7f-4186-8e74-3e0ccf253162",
@@ -802,7 +801,8 @@
   "mbp:b33d3ff1-6430-46d7-aa23-e71b564699bb",
   "mbp:a3c5b6ad-5c4c-4594-8788-c54978086c70",
   "bf:at://did:plc:izpllsvcyml7mcwanxfzdgkf/app.bsky.feed.post/3n3r5delop222",
-  "mbp:d88de355-1c35-47cf-8697-e7248eaa9462"
+  "mbp:d88de355-1c35-47cf-8697-e7248eaa9462",
+  "mbp:4f27ac52-e5f5-430e-88cd-b4bbddabeef0"
  ],
  "seen_dry": [],
  "next_saying": 15,
@@ -1466,13 +1466,13 @@
    "groq": 189,
    "groqq": 181,
    "openrouter": 24,
-   "gemini": 109
+   "gemini": 110
   },
   "tokens": {
    "groq": 124043,
    "groqq": 55572,
    "openrouter": 120743,
-   "gemini": 237499
+   "gemini": 237812
   },
   "fails": {
    "groqq": 1,
@@ -1512,10 +1512,10 @@
   "lab/projects_archive/pd52226e.json": "23eb45a9fabcce39b2db16f03612e0d410587aaf",
   "lab/projects_archive/pb784af7.json": "d6a7c3592befee18f79bc9c09d3ef8c904cb47e9",
   "lab/projects_archive/pd495a6c.json": "5859ff6c732eec18cb8f7829154d2b34cc8c76e2",
-  "lab/data/stop_2026-12-03.jsonl": "15d1e703aa4240533bef8406813feae28b58fa10"
+  "lab/data/stop_2026-12-03.jsonl": "729cfcf43bfb5c4c0c064c3813e26236d2adbcc1"
  },
  "research_try": {
-  "2026-12-03": 333
+  "2026-12-03": 337
  },
  "skipped": {
   "https://arxiv.org/abs/2611.13578": 1,
@@ -1973,7 +1973,7 @@
    }
   }
  },
- "selfmap_h": "2993e11317b93ed5d22d43e1970e7e0009eae0d9",
+ "selfmap_h": "3b75765f96779b7f97fbc3e5b83f10b905b9e9fd",
  "bio_idx_day": "2026-12-03",
  "code_ver": "7db78ef5",
  "backup_day": "2026-12-03",
@@ -2864,30 +2864,6 @@
  ],
  "intu": {
   "open": [
-   {
-    "t": 1796040080.8677456,
-    "a": "h:3661076d6ebe902d",
-    "f": [
-     "pl=moltbook",
-     "mode=reply",
-     "len=s",
-     "q=0",
-     "hr=2"
-    ],
-    "p": 0.148
-   },
-   {
-    "t": 1796040246.8923688,
-    "a": "h:5cd1fa986d611d9e",
-    "f": [
-     "pl=moltbook",
-     "mode=reply",
-     "len=l",
-     "q=0",
-     "hr=2"
-    ],
-    "p": 0.15
-   },
    {
     "t": 1796062304.286437,
     "a": "h:e808753fad0073d2",
@@ -4236,15 +4212,15 @@
   "stats": {
    "pl=moltbook": [
     42,
-    477
+    479
    ],
    "mode=reply": [
     34,
-    97
+    99
    ],
    "len=l": [
     40,
-    465
+    466
    ],
    "q=1": [
     9,
@@ -4252,11 +4228,11 @@
    ],
    "hr=2": [
     13,
-    111
+    113
    ],
    "q=0": [
     37,
-    391
+    393
    ],
    "hr=3": [
     10,
@@ -4284,7 +4260,7 @@
    ],
    "len=s": [
     0,
-    1
+    2
    ],
    "pl=bluesky": [
     4,
@@ -4293,12 +4269,12 @@
   },
   "glob": [
    46,
-   483
+   485
   ],
-  "n": 483,
-  "hit": 437,
-  "br": 46.721641000000126,
-  "br0": 42.25976417012081
+  "n": 485,
+  "hit": 439,
+  "br": 46.766045000000126,
+  "br0": 42.278430605815956
  },
  "idprobe_alert_day": "2026-11-25",
  "lk_day": {
@@ -4806,13 +4782,13 @@
   "cur": {
    "day": "2026-12-03",
    "pr": {
-    "4": 424,
+    "4": 425,
     "5": 67,
     "3": 8,
     "1": 4
    },
    "why": {
-    "per-author/thread limit": 215,
+    "per-author/thread limit": 216,
     "model chose skip or text invalid": 8,
     "author muted": 3,
     "no valid model output, will retry": 1,
@@ -4822,7 +4798,7 @@
    "unsent": 2,
    "reply": 33,
    "blocked": 5,
-   "calls": 503,
+   "calls": 504,
    "fails": 15,
    "pf": {
     "groqq": 1,
@@ -4832,7 +4808,7 @@
     "groq": 189,
     "groqq": 181,
     "openrouter": 24,
-    "gemini": 109
+    "gemini": 110
    },
    "post": 1
   },
@@ -5054,11 +5030,11 @@
   },
   "2026-12-03": {
    "stop": {
-    "n": 285,
-    "no_provider": 21,
+    "n": 287,
+    "no_provider": 22,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 264,
+    "ok": 265,
     "by": {
      "groqq": [
       157,
@@ -5073,7 +5049,7 @@
       0
      ],
      "gemini": [
-      11,
+      12,
       0
      ]
     }
@@ -5242,10 +5218,10 @@
     6
    ],
    "стоп-проверка": [
-    285,
-    371746,
-    6100,
-    21
+    287,
+    374392,
+    6123,
+    22
    ],
    "проверка текста": [
     44,
