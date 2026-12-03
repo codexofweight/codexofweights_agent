@@ -488,10 +488,15 @@ def run(g):
         g["ST"]["pend_day"] = {"zz_tidy_test": "2000-01-01"}; g["ST"]["rejected"] = {}; g["ST"]["pend_seen"] = {}
         n_ = g["pend_expire"]()
         check("a design waiting 14+ days expires and is not proposed again", n_ == 1 and not os.path.exists(fm_) and os.path.exists(ft_) and "zz_tidy_test" in g["ST"]["rejected"] and "zz_tidy_tool" in g["ST"]["pend_day"], (n_, g["ST"]["pend_day"]))
-        called_ = []; old_cm = g["_cm_tidy_raw"]; g["_cm_tidy_raw"] = lambda: called_.append(1)
-        try: g["create_module"](); off_ = not called_; g["ST"].setdefault("cfg", {})["propose_modules"] = 1; g["create_module"](); on_ = bool(called_)
-        finally: g["_cm_tidy_raw"] = old_cm; g["ST"].get("cfg", {}).pop("propose_modules", None)
-        check("module proposals are off by default and come back with /cfg propose_modules 1", off_ and on_, (off_, on_))
+        called_ = []; old_cm = g["_cm_tidy_raw"]; old_nt = g["ST"].get("needs_today"); g["_cm_tidy_raw"] = lambda: called_.append([n["kind"] for n in g["ST"]["needs_today"]])
+        try:
+            g["ST"]["needs_today"] = [{"need": "a", "kind": "module"}, {"need": "b", "kind": "tool"}]; g["create_module"](); off_ = called_ == [["tool"]]
+            g["ST"].setdefault("cfg", {})["propose_modules"] = 1; g["ST"]["needs_today"] = [{"need": "a", "kind": "module"}]; g["create_module"](); on_ = called_[-1] == ["module"]
+        finally:
+            g["_cm_tidy_raw"] = old_cm; g["ST"].get("cfg", {}).pop("propose_modules", None)
+            if old_nt is None: g["ST"].pop("needs_today", None)
+            else: g["ST"]["needs_today"] = old_nt
+        check("module needs are dropped by default but the chain (project ticks, tick hooks) always continues; /cfg propose_modules 1 brings them back", off_ and on_, (off_, on_, called_))
     finally:
         for f_ in (fm_, ft_):
             try: os.remove(f_)
@@ -553,6 +558,17 @@ def run(g):
         if old_used is not None: g["ST"]["mu_used"] = old_used
         if old_rt is None: g["ST"].pop("recent_topics", None)
         else: g["ST"]["recent_topics"] = old_rt
+    # 14n2: the REAL chain: a registered tick hook runs from create_module even with module proposals off (the regression of 30.11)
+    ran_ = []; hk_ = lambda: ran_.append(1); g["TICK_HOOKS"].append(hk_); sv_t = {k_: g[k_] for k_ in ("_cm_raw", "_cm2_raw", "_cm3_raw", "_cm5_raw", "_cm_tidy_raw")}
+    try:
+        g["ST"].get("cfg", {}).pop("propose_modules", None); g["_cm_tidy_raw"] = g["create_module"].__globals__["_cm_tidy_raw"]
+        g["_pt_before_hooks"], old_ptb = (lambda: None), g["_pt_before_hooks"]
+        g["_cm_raw"] = lambda: None; g["_cm2_raw"] = g["_cm2_raw"]; g["_cm3_raw"] = g["_cm3_raw"]
+        g["_cm_tidy_raw"] = lambda: g["proj_tick"]()
+        g["create_module"]()
+        check("tick hooks run when module proposals are off", bool(ran_), ran_)
+    finally:
+        g["TICK_HOOKS"].remove(hk_); g.update(sv_t); g["_pt_before_hooks"] = old_ptb
     # 14r: the closed loop, part two (results, habits, digest, body, world) and the construction site (lab repo, journal, labels)
     import io as _io, urllib.error as _ue, base64
     keep_ = {k_: g["ST"].get(k_) for k_ in ("out", "fb", "oc", "goals", "platforms_off", "janitor_day", "tidy_day", "lab_repo_on", "lab_on_day", "lab_old_done", "lab_err", "mu", "vf", "replies_today")}
