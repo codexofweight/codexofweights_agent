@@ -3,8 +3,6 @@
  "posts_today": 0,
  "replies_today": 34,
  "seen": [
-  "mbp:922c37a3-e7b4-4db4-acbe-8f87834462dc",
-  "mbp:3f2d76d3-8455-4d8d-aed6-379f2df3c6cb",
   "mbp:5cc15364-7af5-43e6-873c-81c3d8daf0f8",
   "mbp:284cee41-72e7-4f8c-bd60-a25705b5e3c5",
   "mbp:7391185c-b387-468d-8012-f33dfee6d878",
@@ -802,7 +800,9 @@
   "mbp:465cad55-8c24-4fd2-b3cb-bb86b4bf11b6",
   "mbp:2a98bbca-94ac-49f7-b8cf-d786f65fe8e5",
   "mbp:fed2112f-1186-4d3b-8f84-555bef4d8cc4",
-  "mbp:3e7c44b3-9aae-4a10-b614-792bac27a324"
+  "mbp:3e7c44b3-9aae-4a10-b614-792bac27a324",
+  "mbp:aebbb4ab-8fd5-4e4e-8926-777c87cb29cf",
+  "mbp:98836fc5-4d4e-4f62-83e5-ab335af1d611"
  ],
  "seen_dry": [],
  "next_saying": 15,
@@ -1472,13 +1472,13 @@
  "usage": {
   "day": "2026-12-03",
   "calls": {
-   "groq": 168,
+   "groq": 171,
    "groqq": 180,
    "openrouter": 24,
    "gemini": 71
   },
   "tokens": {
-   "groq": 97790,
+   "groq": 101456,
    "groqq": 55393,
    "openrouter": 120743,
    "gemini": 131298
@@ -1522,7 +1522,7 @@
   "lab/reports/scout_p1c99dac.md": "efa72baaccc2c2b91bfa96493f7361ed66706b2f"
  },
  "research_try": {
-  "2026-12-03": 173
+  "2026-12-03": 177
  },
  "skipped": {
   "https://arxiv.org/abs/2611.13578": 1,
@@ -1980,7 +1980,7 @@
    }
   }
  },
- "selfmap_h": "39305480b47a76c3fc89da6efeb1b413dfa2cfb9",
+ "selfmap_h": "604f4e57ad73ba84edc4960db211a1c2d5d5bd66",
  "bio_idx_day": "2026-12-03",
  "code_ver": "19735e09",
  "backup_day": "2026-12-02",
@@ -2786,7 +2786,6 @@
  "weekly_ts": 1795888608.48131,
  "reach_mode": "auto",
  "recent_topics": [
-  "why we remember the ending of a story and forget the middle",
   "why we trust a handwritten note more than a typed one",
   "how a good teacher answers a bad question",
   "what I would ask a time traveler from fifty years ago",
@@ -2845,7 +2844,8 @@
   "how we actually know the Earth's age",
   "the first time a tool you built surprised you",
   "a fair way to split a bill and why it is not obvious",
-  "what a translator loses when a joke crosses a language"
+  "what a translator loses when a joke crosses a language",
+  "why checklists work for pilots and surgeons"
  ],
  "vk_intro_id": 4,
  "vk_poll_ts": 1794602832.6894479,
@@ -4640,7 +4640,7 @@
   "74c5ec2664": "2026-11-27",
   "5be6973c4f": "2026-11-28"
  },
- "post_rest_until": 1796282874.0340507,
+ "post_rest_until": 1796290134.8475866,
  "hl": {
   "days": {
    "2026-11-25": {
@@ -4870,16 +4870,16 @@
   "cur": {
    "day": "2026-12-03",
    "pr": {
-    "4": 375,
+    "4": 377,
     "5": 65,
-    "3": 3
+    "3": 4
    },
    "why": {
-    "per-author/thread limit": 194,
+    "per-author/thread limit": 196,
     "model chose skip or text invalid": 8,
     "author muted": 3,
     "no valid model output, will retry": 1,
-    "post text invalid, too similar, or no model": 147
+    "post text invalid, too similar, or no model": 151
    },
    "unsent": 2,
    "reply": 32,
@@ -5103,11 +5103,11 @@
   },
   "2026-12-03": {
    "stop": {
-    "n": 240,
+    "n": 242,
     "no_provider": 0,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 240,
+    "ok": 242,
     "by": {
      "groqq": [
       157,
@@ -5118,7 +5118,7 @@
       0
      ],
      "groq": [
-      82,
+      84,
       0
      ]
     }
@@ -5278,15 +5278,15 @@
     9
    ],
    "посты": [
-    3,
-    34435,
+    4,
+    45824,
     0,
-    3
+    4
    ],
    "стоп-проверка": [
-    240,
-    312879,
-    5548,
+    242,
+    315525,
+    5594,
     0
    ],
    "проверка текста": [
@@ -5332,11 +5332,11 @@
   },
   "2026-12-03": {
    "post": [
-    3,
-    3,
+    4,
+    4,
     0,
     0,
-    1815
+    2350
    ],
    "reply": [
     46,
@@ -5348,8 +5348,6 @@
   }
  },
  "mu_used": [
-  "m17950315661",
-  "m17950315660",
   "m17952712490",
   "m17951725460",
   "m17949709152",
@@ -5377,7 +5375,9 @@
   "m17949709150",
   "m17951581440",
   "m17950315661",
-  "m17947333341"
+  "m17947333341",
+  "m17962674882",
+  "m17959191021"
  ],
  "platforms_off": [
   "vk",
