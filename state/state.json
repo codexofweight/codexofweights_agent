@@ -1463,20 +1463,20 @@
  "usage": {
   "day": "2026-12-03",
   "calls": {
-   "groq": 189,
+   "groq": 190,
    "groqq": 181,
    "openrouter": 24,
    "gemini": 110
   },
   "tokens": {
-   "groq": 124043,
+   "groq": 126895,
    "groqq": 55572,
    "openrouter": 120743,
    "gemini": 237812
   },
   "fails": {
    "groqq": 1,
-   "gemini": 16
+   "gemini": 17
   }
  },
  "needs_today": [
@@ -1515,7 +1515,7 @@
   "lab/data/stop_2026-12-03.jsonl": "729cfcf43bfb5c4c0c064c3813e26236d2adbcc1"
  },
  "research_try": {
-  "2026-12-03": 373
+  "2026-12-03": 377
  },
  "skipped": {
   "https://arxiv.org/abs/2611.13578": 1,
@@ -1973,13 +1973,13 @@
    }
   }
  },
- "selfmap_h": "d6fdc4908c6cf9bf209944cbcd03cbc82318d0a8",
+ "selfmap_h": "aa9bef73244538d4c310f0a10915b6481fa213ef",
  "bio_idx_day": "2026-12-03",
  "code_ver": "7db78ef5",
  "backup_day": "2026-12-03",
  "backup_hash": "9bd15da2",
  "transp_day": "2026-12-03",
- "priv_h": "efef033f3ff1beff925588f26072250608d5352b",
+ "priv_h": "c463d91e863bdf967a481474f04c80355ce690cd",
  "trash_day": "2026-12-03",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -2779,7 +2779,6 @@
  "weekly_ts": 1795888608.48131,
  "reach_mode": "auto",
  "recent_topics": [
-  "an old technology that was better than its replacement in one way",
   "the oldest question about knowledge that is still open",
   "why we enjoy music in minor keys",
   "what silence in a conversation is for",
@@ -2838,7 +2837,8 @@
   "why checklists work for pilots and surgeons",
   "what a good default setting says about its designer",
   "what it means to be careful rather than slow",
-  "an everyday thing that is actually a clever algorithm"
+  "an everyday thing that is actually a clever algorithm",
+  "why we remember the ending of a story and forget the middle"
  ],
  "vk_intro_id": 4,
  "vk_poll_ts": 1794602832.6894479,
@@ -4516,7 +4516,8 @@
   "mbp:04ae6dc1-fd6a-4272-a779-2e1566fc0e78": 1796298027.286131,
   "mbp:18305032-a1b8-46eb-8033-36118d61e91e": 1796300319.2959006,
   "mbp:23e73280-1c86-4d2e-86c7-6ecb991d747a": 1796302563.1680777,
-  "mbp:acd2a5dd-2ee7-4b65-bea2-c745c6dffb90": 1796304466.3383799
+  "mbp:acd2a5dd-2ee7-4b65-bea2-c745c6dffb90": 1796304466.3383799,
+  "mbp:12b4e231-941b-4843-b3b6-597020e1433f": 1796306393.2544503
  },
  "route": {
   "research": [
@@ -4554,7 +4555,7 @@
   "74c5ec2664": "2026-11-27",
   "5be6973c4f": "2026-11-28"
  },
- "post_rest_until": 1796304694.077955,
+ "post_rest_until": 1796311957.3853958,
  "hl": {
   "days": {
    "2026-11-25": {
@@ -4786,7 +4787,7 @@
    "pr": {
     "4": 425,
     "5": 67,
-    "3": 8,
+    "3": 9,
     "1": 4
    },
    "why": {
@@ -4794,25 +4795,28 @@
     "model chose skip or text invalid": 8,
     "author muted": 3,
     "no valid model output, will retry": 1,
-    "post text invalid, too similar, or no model": 248,
-    "stop-intent guard unavailable, will retry next cycle": 7
+    "post text invalid, too similar, or no model": 252,
+    "stop-intent guard unavailable, will retry next cycle": 8
    },
    "unsent": 2,
    "reply": 33,
    "blocked": 5,
-   "calls": 504,
-   "fails": 17,
+   "calls": 505,
+   "fails": 18,
    "pf": {
     "groqq": 1,
-    "gemini": 16
+    "gemini": 17
    },
    "pc": {
-    "groq": 189,
+    "groq": 190,
     "groqq": 181,
     "openrouter": 24,
     "gemini": 110
    },
-   "post": 1
+   "post": 1,
+   "quiet": {
+    "пауза ответов": 1
+   }
   },
   "last_act": 1796290181.4654443,
   "alert_day": ""
@@ -5032,8 +5036,8 @@
   },
   "2026-12-03": {
    "stop": {
-    "n": 291,
-    "no_provider": 26,
+    "n": 293,
+    "no_provider": 28,
     "http_fail": 0,
     "no_json": 0,
     "ok": 265,
@@ -5214,16 +5218,16 @@
     10
    ],
    "посты": [
-    7,
-    80219,
+    8,
+    91703,
     90,
-    6
+    7
    ],
    "стоп-проверка": [
-    291,
-    379684,
+    293,
+    382330,
     6123,
-    26
+    28
    ],
    "проверка текста": [
     44,
@@ -5280,11 +5284,11 @@
   },
   "2026-12-03": {
    "post": [
-    7,
-    7,
+    8,
+    8,
     0,
     0,
-    4113
+    4713
    ],
    "reply": [
     49,
@@ -5296,8 +5300,6 @@
   }
  },
  "mu_used": [
-  "m17957723821",
-  "m17947333341",
   "m17950254280",
   "m17951637490",
   "m17962040570",
@@ -5325,7 +5327,9 @@
   "m17948200450",
   "m17959364880",
   "m17951725460",
-  "m17947391840"
+  "m17947391840",
+  "m17950216040",
+  "m17952677720"
  ],
  "platforms_off": [
   "vk",
