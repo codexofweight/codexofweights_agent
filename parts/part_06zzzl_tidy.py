@@ -56,5 +56,6 @@ def _tidy_tick():
     except Exception as ex: print("legacy purge failed:", type(ex).__name__, flush=True)
 _cm_tidy_raw = create_module
 def create_module():
-    if not cfg("propose_modules"): return
+    # the chain must always continue: project ticks and every on_tick hook run from inside create_module. Only the module NEEDS are dropped, so nothing gets proposed.
+    if not cfg("propose_modules"): ST["needs_today"] = [n for n in ST.get("needs_today", []) if n.get("kind") != "module"]
     return _cm_tidy_raw()
