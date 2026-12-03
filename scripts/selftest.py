@@ -553,4 +553,95 @@ def run(g):
         if old_used is not None: g["ST"]["mu_used"] = old_used
         if old_rt is None: g["ST"].pop("recent_topics", None)
         else: g["ST"]["recent_topics"] = old_rt
+    # 14r: the closed loop, part two (results, habits, digest, body, world) and the construction site (lab repo, journal, labels)
+    import io as _io, urllib.error as _ue, base64
+    keep_ = {k_: g["ST"].get(k_) for k_ in ("out", "fb", "oc", "goals", "platforms_off", "janitor_day", "tidy_day", "lab_repo_on", "lab_on_day", "lab_old_done", "lab_err", "mu", "vf", "replies_today")}
+    for k_ in keep_: g["ST"].pop(k_, None)
+    sk_dir = g["P"]("skills"); os.makedirs(sk_dir, exist_ok=True); made_ = []
+    try:
+        # results: an answer back in a thread where we replied credits the facts that were in that move
+        g["_LAST_FACTS"][0] = ["f1", "f2"]; g["_LAST_OUT"][0] = "our reply text"; g["ST"]["replies_today"] = 3
+        g["oc_begin"]("moltbook:t1", "reply"); g["oc_end"]("moltbook:t1", "comment", 2)
+        check("results: a sent move is remembered with its facts", g["ST"]["out"]["moltbook:t1"]["f"] == ["f1", "f2"] and g["ST"]["oc"][g["today"]]["moltbook"][0] == 1, g["ST"].get("out"))
+        g["oc_begin"]("moltbook:t1", "reply"); g["oc_begin"]("moltbook:t1", "reply")
+        check("results: an answer back counts once and credits the facts", g["ST"]["oc"][g["today"]]["moltbook"][1] == 1 and g["ST"]["fb"] == {"f1": 1, "f2": 1} and g["ST"]["oc"][g["today"]]["moltbook"][2] == 3, (g["ST"]["oc"], g["ST"].get("fb")))
+        g["oc_end"]("moltbook:t2", "comment", 99); check("results: nothing sent, nothing remembered", "moltbook:t2" not in g["ST"]["out"])
+        # digest of the protocols: the rules stay, 60% of the text, and the full text is restored
+        dg = g["prot_digest"](); ch0 = g["CHARTER"]
+        check("digest keeps every protocol title and rule and is shorter than 70%", len(re.findall(r"\*\*\d+\. Protocol", dg)) == len(re.findall(r"\*\*\d+\. Protocol", g["PROT"])) and dg.count("- Rule:") == g["PROT"].count("- Rule:") and len(dg) < 0.7 * len(g["PROT"]), (len(dg), len(g["PROT"])))
+        o_ = g["comment_digest_on"]("comment"); mid = g["CHARTER"]; g["comment_digest_off"](o_)
+        check("comment drafts get the digest, other moves the full text, and it is restored", len(mid) < len(ch0) and g["CHARTER"] == ch0 and g["comment_digest_on"]("reply") is None and g["CHARTER"] == ch0)
+        calls_ = []; old_rb = g["_rs_before_sm"]; g["_rs_before_sm"] = lambda *a, **k: calls_.append(1)
+        try:
+            r_ = g["respond"]("a", "h", "short", "moltbook:s", "u", None, "comment")
+            check("a one-liner post gets no model call", r_ is None and not calls_, calls_)
+        finally: g["_rs_before_sm"] = old_rb
+        # habits
+        check("habit: saved, read back, short", g["_skill_save"]({"when": "someone asks a hard question", "do": "answer in two plain sentences and ask one question", "general": True}, "social") and "hard question" in g["skill_lines"]("a hard question about trust"), g["_skill_files"]())
+        check("habit: a general one is offered in an unfamiliar topic", "plain sentences" in g["skill_lines"]("quantum gardening zebra"))
+        check("habit: junk is refused", not g["_skill_save"]({"when": "x", "do": "y"}, "social"))
+        for i_ in range(12): g["_skill_save"]({"when": "case number %d happens often" % i_, "do": "do thing number %d with care" % i_}, "social")
+        check("habits: at most 8 per source", len([f_ for f_ in g["_skill_files"]() if "social" in (g["_skill_read"](f_) or {}).get("src", "")]) <= 8)
+        old_lr = g["llm_role"]; g["llm_role"] = lambda *a, **k: ('{"habits":[{"when":"the other side asks for proof","do":"name one concrete case in one sentence","general":false,"tags":"proof case"}],"goals":["learn to write short clear code","understand how people read my replies"]}', "groq:x")
+        try:
+            g["ST"]["out"] = {"t%d" % i_: {"d": "2000-01-01", "b": 1 if i_ < 4 else 0, "t": "text %d" % i_, "f": []} for i_ in range(10)}
+            r_ = g["loop_distill"](); check("distill: habits and goals from results", "habits 1" in r_ and len(g["ST"]["goals"]) == 2, r_)
+            g["ST"]["out"] = {"t1": {"d": "2000-01-01", "b": 1, "t": "x", "f": []}}; check("distill: no data, no habits", "not enough" in g["loop_distill"]())
+        finally: g["llm_role"] = old_lr
+        # habits reach the working set of a reply
+        sv_ = {k_: g[k_] for k_ in ("MEM_TOKEN", "mem_person", "facts", "embed")}
+        try:
+            g["MEM_TOKEN"] = "x"; g["mem_person"] = lambda a: ""; g["facts"] = lambda: ([], {}); g["embed"] = lambda t: None
+            check("the reply working set carries the habits", "My own habits that worked" in g["mem_context"]("a1", "someone asks for proof"))
+        finally: g.update(sv_)
+        # body map and world map
+        g["ST"]["janitor_day"] = g["today"]; g["ST"]["tidy_day"] = g["today"]
+        check("body: nothing stopped, no warning about organs", not [w for w in g["body_warns"]() if "не работа" in w])
+        g["ST"]["janitor_day"] = "2000-01-01"; check("body: a stopped janitor is a warning", any("дворник" in w for w in g["body_warns"]()))
+        check("body text and the end of /map", "Тревоги" in g["body_text"]() and "Тревоги" in g["self_map"]())
+        g["ST"]["oc"] = {d_: {"vk": [6, 0, 0], "bluesky": [6, 2, 3], "newnet": [3, 1, 0]} for d_ in ("2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-24")}; g["ST"]["platforms_off"] = []
+        n_ = g["auto_pause"]()
+        check("world: a silent non-main platform pauses itself, the others stay", n_ == 1 and g["ST"]["platforms_off"] == ["vk"] and "vk" in g["world_text"](), g["ST"]["platforms_off"])
+        # lab repo: copy, switch, route, remove the old copy after 14 days (fake GitHub with two repos)
+        repos = {"m/mem": {"lab/a/x.md": "hello", "lab/b.md": "world", "people/z.json": "{}"}, "l/lab": {"README.md": "r"}}
+        def fake(url, body=None, headers=None, method=None):
+            repo, path = url.split("/repos/")[1].split("/contents/"); repo = repo; fs = repos[repo]
+            if (method or "GET") == "GET":
+                if path == "": return [{"name": k_, "type": "file", "path": k_, "sha": "s"} for k_ in fs]
+                if path in fs: return {"sha": "s" + str(len(fs[path])), "content": base64.b64encode(fs[path].encode()).decode(), "size": len(fs[path]), "path": path}
+                ch = [k_ for k_ in fs if k_.startswith(path + "/")]
+                if not ch: raise _ue.HTTPError(url, 404, "nf", {}, _io.BytesIO(b""))
+                return [{"name": k_.split("/")[-1], "type": "file", "path": k_, "sha": "s" + str(len(fs[k_])), "size": len(fs[k_])} if "/" not in k_[len(path) + 1:] else {"name": k_[len(path) + 1:].split("/")[0], "type": "dir", "path": path + "/" + k_[len(path) + 1:].split("/")[0]} for k_ in dict.fromkeys(ch)]
+            if method == "PUT": fs[path] = base64.b64decode(body["content"]).decode(); return {"content": {"sha": "n"}, "commit": {}}
+            if method == "DELETE": fs.pop(path, None); return {"commit": {}}
+        sv2_ = {k_: g[k_] for k_ in ("http", "LAB_TOKEN", "MEM_TOKEN", "LAB_REPO", "MEM_REPO", "LIVE")}
+        try:
+            g.update(http=fake, LAB_TOKEN="t", MEM_TOKEN="m", LAB_REPO="l/lab", MEM_REPO="m/mem", LIVE=True)
+            check("lab: before the switch everything is in the memory repo", g["_repo_tok"]("lab/a/x.md")[0] == "m/mem")
+            r_ = g["lab_migrate"](); check("lab: all files copied, then the switch", r_.startswith("done 2") and repos["l/lab"].get("lab/a/x.md") == "hello" and g["ST"].get("lab_repo_on"), (r_, g["ST"].get("lab_err"), repos["l/lab"]))
+            check("lab: lab/ goes to the lab repo, the rest stays in memory; reads follow", g["_repo_tok"]("lab/a/x.md")[0] == "l/lab" and g["_repo_tok"]("people/z.json")[0] == "m/mem" and g["mem_get"]("lab/b.md")[0] == "world" and g["mem_get"]("people/z.json")[0] == "{}")
+            check("lab: the old copy waits 14 days", g["lab_old_clean"]() == "waiting" and "lab/b.md" in repos["m/mem"])
+            g["ST"]["lab_on_day"] = "2000-01-01"; g["lab_old_clean"]()
+            check("lab: after 14 days the old copy goes, memory stays", "lab/b.md" not in repos["m/mem"] and "people/z.json" in repos["m/mem"] and repos["l/lab"]["lab/b.md"] == "world", repos)
+            g["ST"].pop("lab_repo_on", None); repos["m/mem"]["lab/c.md"] = "c"; g["LAB_TOKEN"] = ""; check("lab: no token, no move", g["lab_migrate"]() == "off")
+        finally: g.update(sv2_)
+        # journal and labels
+        jf = g["P"]("journal/%s.jsonl" % g["today"][:7]); df = g["P"]("data/stop_%s.jsonl" % g["today"]); jb = os.path.exists(jf); db = os.path.exists(df)
+        old_mdt = g["_mdt_before_lab"]; g["_mdt_before_lab"] = lambda n, c, t: {"loaded": True, "total": 3, "passed": 2, "errors": ["AssertionError: x"]}
+        try: g["make_dry_test"]("zz_mod", "code", "tests")
+        finally: g["_mdt_before_lab"] = old_mdt
+        check("journal: a build attempt is one line", '"zz_mod"' in open(jf, encoding="utf-8").read() and '"ok": false' in open(jf, encoding="utf-8").read())
+        g["_LAB_SEEN"].clear(); g["_label_note"](g["STOP_SYS"], "someone writes zz-unique-text", ('{"stop_contact": false}', "groq:m")); g["_label_note"](g["STOP_SYS"], "someone writes zz-unique-text", ('{"stop_contact": false}', "groq:m")); g["_label_note"]("other", "no", ("{}", "x"))
+        check("labels: one line per distinct stop-check answer", open(df, encoding="utf-8").read().count("zz-unique-text") == 1 and '"y": false' in open(df, encoding="utf-8").read())
+        check("lab and world commands answer", "Стройка" in g["lab_text"]() and "Карта площадок" in g["world_text"]())
+    finally:
+        for f_ in g["_skill_files"]():
+            try: os.remove(g["P"]("skills/" + f_))
+            except OSError: pass
+        for f_ in (g["P"]("journal/%s.jsonl" % g["today"][:7]), g["P"]("data/stop_%s.jsonl" % g["today"])):
+            try: os.remove(f_)
+            except OSError: pass
+        for k_, v_ in keep_.items():
+            g["ST"].pop(k_, None)
+            if v_ is not None: g["ST"][k_] = v_
     return bad
