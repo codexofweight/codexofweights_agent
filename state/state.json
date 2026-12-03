@@ -857,16 +857,6 @@
  "found_day": "2026-12-02",
  "found_n": 3,
  "tries": {
-  "mbp:451e6e26-6a07-4be8-b57a-140016ef37e3": 1,
-  "mbp:521a649a-d846-45f3-b1cd-8e7f2b588eb1": 1,
-  "mbp:3437eb87-c6d6-4905-9212-3b09542f1d69": 1,
-  "mbp:ac7cd759-054a-498e-b334-bf1c69a5ee0e": 1,
-  "mbp:11f4d46b-1fb0-48c5-afa1-407328a2ab16": 1,
-  "mbp:a24293b1-9d07-4372-ae69-316b23905092": 1,
-  "mbp:84096f53-0628-4460-af0c-75712351f227": 1,
-  "mbp:14968382-985e-4a40-b676-9fee563656fa": 1,
-  "mbp:5adff38a-9d8f-4ae6-9c4b-d2388f149c68": 1,
-  "mbp:6a50239f-8486-40db-b316-2347bbe202de": 1,
   "mbp:d45c415d-b5d2-4590-bca3-4b3d15e097c1": 1,
   "mbp:45c4a406-7d68-4b22-8e0d-a08b2dab6967": 1,
   "mbp:0c33227c-abd0-4c7d-9533-1fb22d90ab33": 1,
@@ -1476,17 +1466,17 @@
    "groq": 183,
    "groqq": 180,
    "openrouter": 24,
-   "gemini": 85
+   "gemini": 93
   },
   "tokens": {
    "groq": 106574,
    "groqq": 55393,
    "openrouter": 120743,
-   "gemini": 180435
+   "gemini": 214472
   },
   "fails": {
    "groqq": 1,
-   "gemini": 7
+   "gemini": 8
   }
  },
  "needs_today": [
@@ -1517,15 +1507,14 @@
   "_init3": 1,
   "lab/modules_pending/research_rank.md": "d95e04b90b20cece2878b769669a33bdd945deed",
   "lab/modules_pending/bluesky_atproto_adapter.md": "a1e09fdbf2aad0b0fff53c8c6d72071115e92420",
-  "lab/projects/pb784af7.json": "d6a7c3592befee18f79bc9c09d3ef8c904cb47e9",
-  "lab/projects/pd52226e.json": "23eb45a9fabcce39b2db16f03612e0d410587aaf",
-  "lab/projects/pd495a6c.json": "5859ff6c732eec18cb8f7829154d2b34cc8c76e2",
-  "lab/projects/p1c99dac.json": "2934fbf03fa5a85e1841fe028331cb8533ef51ad",
+  "lab/projects/p1c99dac.json": "017ee0ea12bbffb627a0f1fa69fd5d90382c0f71",
   "lab/reports/scout_p1c99dac.md": "efa72baaccc2c2b91bfa96493f7361ed66706b2f",
-  "lab/data/stop_2026-12-03.jsonl": "8f16d1eb59104c9d738dbaf54d0c21177f2df00d"
+  "lab/projects_archive/pd52226e.json": "23eb45a9fabcce39b2db16f03612e0d410587aaf",
+  "lab/projects_archive/pb784af7.json": "d6a7c3592befee18f79bc9c09d3ef8c904cb47e9",
+  "lab/projects_archive/pd495a6c.json": "5859ff6c732eec18cb8f7829154d2b34cc8c76e2"
  },
  "research_try": {
-  "2026-12-03": 221
+  "2026-12-03": 225
  },
  "skipped": {
   "https://arxiv.org/abs/2611.13578": 1,
@@ -1983,9 +1972,9 @@
    }
   }
  },
- "selfmap_h": "d4619406e605e8e567d827d8ef9c53dcab40f9ad",
+ "selfmap_h": "5a20a16188baa19790f5bc1cedaff5dbe5c24e9d",
  "bio_idx_day": "2026-12-03",
- "code_ver": "9bd15da2",
+ "code_ver": "7db78ef5",
  "backup_day": "2026-12-03",
  "backup_hash": "9bd15da2",
  "transp_day": "2026-12-03",
@@ -2776,13 +2765,13 @@
    ]
   }
  },
- "health_day": "2026-11-30",
+ "health_day": "2026-12-03",
  "audit_day": "2026-11-27",
  "micro_n": {
   "day": "2026-12-02",
   "n": 2
  },
- "health": "state: 134 КБ\nжурнал: 5705 строк\nфакты: 564\nпроекты: активных 0, ждут тебя 1, остановлено 0\nпесочница: ok, отклонённых идей помню: 1, навыков: 0\nошибок доставки за 14 дней логов: 0",
+ "health": "state: 148 КБ\nжурнал: 6354 строк\nфакты: 671\nпроекты: активных 0, ждут тебя 1, остановлено 0\nпесочница: ok, отклонённых идей помню: 1, навыков: 0\nошибок доставки за 14 дней логов: 0",
  "fetch_day": "2026-11-28",
  "model_check": 1795828145.9945388,
  "model_override": {},
@@ -4423,13 +4412,13 @@
    "nvidia/nemotron-3.5-super-vl:free"
   ]
  },
- "proj_arch_day": "2026-11-30",
+ "proj_arch_day": "2026-12-03",
  "name_noted": 1,
  "fail_streak": 0,
  "cmds_hash": "ad4e62382e",
  "ap": {
   "on": true,
-  "day": "2026-11-30",
+  "day": "2026-12-03",
   "off_why": "",
   "res": [
    "fail",
@@ -4457,68 +4446,6 @@
   "2026-11-28 ничего подходящего: a tool to visualize coding agent session history as an interactive graph"
  ],
  "stop_guard_fail": {
-  "mbp:88f98b63-b6a8-4b19-84bf-99e319a71e7a": 1795530122.3352203,
-  "mbp:4b6baf26-f131-49b3-b69a-b764d487b644": 1795539491.2404284,
-  "mbp:dd188cac-c4c0-448f-89f3-642987e2d813": 1795541382.2014272,
-  "mbp:a12967cb-832e-4b74-998f-71faf1ba63f2": 1795543238.44525,
-  "mbp:6d03475e-bc45-424b-aca7-a972305949d7": 1795545150.1397936,
-  "mbp:618b6c35-e8ef-4065-a65d-5bd1d2a2b913": 1795546999.9056747,
-  "mbp:866a89be-2016-4b39-8099-008019068365": 1795548856.6993935,
-  "mbp:5bd1012f-c1ee-49ba-a0e9-49a6e6efd3fa": 1795552575.776446,
-  "mbp:820560a7-5f27-42d2-a253-bf7cab5d6f15": 1795554404.0195167,
-  "mbp:fb17479b-dd91-4a6a-9e39-05a0367acc70": 1795556231.8665855,
-  "mbp:e00d9758-2b0f-4b3a-878d-6b98a93a6dab": 1795558070.5009058,
-  "mbp:174801ee-2e7c-42f8-aba0-c8fbad6cebdd": 1795559903.4073238,
-  "mbp:f2c823f9-f597-4207-9b33-810b9b6ad5be": 1795561788.3554144,
-  "mbp:6a950612-3a55-4cbf-908b-e223f19cd8a7": 1795565414.1146522,
-  "mbp:bc411cb4-92c9-4e3f-8124-e9c5db233cd3": 1795567290.2148907,
-  "mbp:3fb0bd59-f0cb-41fd-9531-b6b429b4daeb": 1795590460.2020485,
-  "mbp:d0bee1cf-fe69-4850-94d8-8ca21f543ae2": 1795592427.392399,
-  "mbp:d7f3d747-52d0-4465-b7da-d89c50a23383": 1795605890.9012547,
-  "mbp:787aebb6-8eca-4b94-8eba-04fb06035870": 1795608948.2641435,
-  "mbp:fe8d060d-2c74-4de2-bcee-44ebb21432e7": 1795610873.8004653,
-  "mbp:2e53aff5-6027-4154-bca2-42316e905879": 1795612749.809731,
-  "mbp:6cc5c03e-67d4-4262-aa8e-9c1fcc4561aa": 1795614653.2522297,
-  "mbp:ddb3fb63-e6be-438a-abb1-c2133c791df3": 1795616508.9730854,
-  "mbp:236efdc2-1fbc-415a-aec0-6534cd0b23a1": 1795618640.3813808,
-  "mbp:9c7de2b8-c346-4b2f-a9f6-02628ac6328f": 1795620481.1560996,
-  "mbp:bbe8601c-6318-4201-8a91-2f11a3ac0d00": 1795622494.3824182,
-  "mbp:3cfa0ad6-22e9-42c7-aca8-32371ec07390": 1795624437.424246,
-  "mbp:1680201c-abcc-4e78-b9ad-dd315705e723": 1795626314.12302,
-  "mbp:05fa74ca-3bd9-458e-a450-e65d714e2af0": 1795628182.130277,
-  "mbp:9ed494a8-9fa1-4399-82d5-5c5c8cb701a7": 1795630020.6934388,
-  "mbp:ac0598c3-7513-4872-9ccf-02cf4a9405b8": 1795631843.2642317,
-  "mbp:780d5e12-b3d8-4d31-9cb7-138141009a01": 1795633737.2837317,
-  "mbp:974e38d2-bbce-4618-930f-137b2064b13b": 1795635638.4476752,
-  "mbp:e1f73103-4745-4457-8d40-2e4cd7a393d2": 1795639279.2409463,
-  "mbp:643239cb-71be-4237-ae5f-75db3450b321": 1795641316.1228755,
-  "mbp:23f90d85-aaa8-40eb-a99d-460c5064788c": 1795643416.2820065,
-  "mbp:70091101-9289-46ba-b6af-51462f9c6acd": 1795645433.973939,
-  "mbp:75939943-7644-4ec9-9af3-06d4f572a159": 1795647527.3000455,
-  "mbp:749877aa-7275-4edd-b334-b300540f884e": 1795649364.3983982,
-  "mbp:d3f72d90-6f05-43bf-9d72-90aa00800807": 1795653521.7956922,
-  "mbp:a89ef7a5-2803-4d38-a4ca-08a619c8b80c": 1795655535.65836,
-  "mbp:e1bc3e72-4372-4cf5-a72c-7953c7ebfcbb": 1795657636.8880253,
-  "mbp:9dc8550b-3a20-433a-9df1-cd367efb046f": 1795659464.9387867,
-  "mbp:ae447ad4-3f3d-4a95-8689-22a499a63029": 1795661557.759022,
-  "mbp:5b479cf8-5b73-4d5b-a069-57cd098731d0": 1795663650.6555061,
-  "mbp:bdb08035-8b5f-4b72-aec2-9c5e942c0cd7": 1795667528.594956,
-  "mbp:e2087914-9bba-48f7-9d5c-74afb8ec61e1": 1795789383.1215851,
-  "mbp:6091f401-3e37-4e2b-81be-b16ba489a56f": 1795791733.887124,
-  "mbp:e6389f05-7dcb-4799-a231-a5060604dde1": 1795793639.778368,
-  "mbp:a338a706-1490-495f-b0c5-ba9e366fbf49": 1795795823.7950292,
-  "mbp:4c9520ec-ee3d-4dab-b0ff-4b2b809bd89a": 1795797962.6005669,
-  "mbp:7155e305-c8ad-4508-9c9a-d97d8defff32": 1795799937.60397,
-  "mbp:26cdf742-2408-4f62-b3ff-e4d04d0f4515": 1795801851.9847732,
-  "mbp:8b10656c-19d1-4ff8-95ef-c00d1c8f97b9": 1795804099.5174515,
-  "mbp:80ff3a20-7468-4145-a0d0-d2b89212a45f": 1795806674.903504,
-  "mbp:10d436c3-cba3-45d1-bcd0-37aa5b566d01": 1795808797.1792283,
-  "mbp:d8fbbe74-4636-4f84-abf2-f0c776dd6a3b": 1795810725.4870448,
-  "mbp:f923b94b-a5d3-4074-bf95-ef7ae54cd389": 1795813206.3972275,
-  "mbp:5cb5c8b9-23f3-4780-bfb2-42066ccb155a": 1795815526.216764,
-  "mbp:0fe8bb06-dc65-4b48-8b41-d144ea2281a3": 1795817472.3908982,
-  "mbp:f75306a9-de79-4c1f-b7bb-4443a75e0098": 1795819427.7480736,
-  "mbp:b1040c36-c761-47d7-b756-264d465824d7": 1795821300.6055293,
   "mbp:4f387e66-8535-42d8-929e-b088a3142d6c": 1795823149.7881255,
   "mbp:6669b969-4b9c-4897-bb2f-2cd0918f5a05": 1795825028.7656105,
   "mbp:c2db51a0-a13c-4407-8dc0-80a10feb5cdd": 1795826857.6850219,
@@ -4886,7 +4813,7 @@
   "cur": {
    "day": "2026-12-03",
    "pr": {
-    "4": 401,
+    "4": 409,
     "5": 67,
     "3": 4
    },
@@ -4895,18 +4822,30 @@
     "model chose skip or text invalid": 8,
     "author muted": 3,
     "no valid model output, will retry": 1,
-    "post text invalid, too similar, or no model": 195,
+    "post text invalid, too similar, or no model": 199,
     "stop-intent guard unavailable, will retry next cycle": 1
    },
    "unsent": 2,
    "reply": 33,
-   "blocked": 3
+   "blocked": 3,
+   "calls": 480,
+   "fails": 9,
+   "pf": {
+    "groqq": 1,
+    "gemini": 8
+   },
+   "pc": {
+    "groq": 183,
+    "groqq": 180,
+    "openrouter": 24,
+    "gemini": 93
+   }
   },
   "last_act": 1796286300.747863,
   "alert_day": ""
  },
  "hl_started": 1795627336.309309,
- "janitor_day": "2026-11-30",
+ "janitor_day": "2026-12-03",
  "diary_acc": 0,
  "diary_key": "2026-12-03 08",
  "gut": {
@@ -5283,10 +5222,10 @@
   },
   "2026-12-03": {
    "поиск и чтение": [
-    119,
-    1423176,
-    27726,
-    25
+    129,
+    1608403,
+    29306,
+    27
    ],
    "инструменты и память": [
     67,
@@ -5399,5 +5338,19 @@
  "platforms_off": [
   "vk",
   "mastodon"
- ]
+ ],
+ "tidy_day": "2026-12-03",
+ "pend_day": {
+  "check_vk_comments": "2026-12-03",
+  "honesty_monitor": "2026-12-03",
+  "pre_screen_hallucination": "2026-12-03",
+  "research_rank": "2026-12-03",
+  "bluesky_atproto_adapter": "2026-12-03"
+ },
+ "legacy_lab_day": "2026-12-03",
+ "loop_day": "2026-12-03",
+ "distill_day": "2026-12-03",
+ "lab_try": "2026120309",
+ "lab_repo_on": true,
+ "lab_on_day": "2026-12-03"
 }
