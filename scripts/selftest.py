@@ -637,8 +637,8 @@ def run(g):
             r_ = g["lab_migrate"](); check("lab: all files copied, then the switch", r_.startswith("done 2") and repos["l/lab"].get("lab/a/x.md") == "hello" and g["ST"].get("lab_repo_on"), (r_, g["ST"].get("lab_err"), repos["l/lab"]))
             check("lab: lab/ goes to the lab repo, the rest stays in memory; reads follow", g["_repo_tok"]("lab/a/x.md")[0] == "l/lab" and g["_repo_tok"]("people/z.json")[0] == "m/mem" and g["mem_get"]("lab/b.md")[0] == "world" and g["mem_get"]("people/z.json")[0] == "{}")
             check("lab: the old copy waits 14 days", g["lab_old_clean"]() == "waiting" and "lab/b.md" in repos["m/mem"])
-            g["ST"]["lab_on_day"] = "2000-01-01"; g["lab_old_clean"]()
-            check("lab: after 14 days the old copy goes, memory stays", "lab/b.md" not in repos["m/mem"] and "people/z.json" in repos["m/mem"] and repos["l/lab"]["lab/b.md"] == "world", repos)
+            g["ST"]["lab_on_day"] = "2000-01-01"; repos["m/mem"]["lab/only_old.md"] = "never copied"; g["lab_old_clean"]()
+            check("lab: after 14 days the old copy goes where the new repo has the file; memory stays; an unconfirmed file is kept", "lab/b.md" not in repos["m/mem"] and "people/z.json" in repos["m/mem"] and repos["l/lab"]["lab/b.md"] == "world" and "lab/only_old.md" in repos["m/mem"] and not g["ST"].get("lab_old_done"), repos)
             g["ST"].pop("lab_repo_on", None); repos["m/mem"]["lab/c.md"] = "c"; g["LAB_TOKEN"] = ""; check("lab: no token, no move", g["lab_migrate"]() == "off")
         finally: g.update(sv2_)
         # journal and labels
@@ -660,4 +660,17 @@ def run(g):
         for k_, v_ in keep_.items():
             g["ST"].pop(k_, None)
             if v_ is not None: g["ST"][k_] = v_
+    # 14s: audit fixes: a floor for short creative drafts, empties by cause, inbound that matches nothing
+    sv3_ = g["_llm_before_fail"]; seen3_ = []; old_c3 = g["ST"].pop("cost_e", None)
+    g["_llm_before_fail"] = lambda system, user, *a, **k: (seen3_.append(k.get("maxtok")), ("", "gemini:x"))[1]
+    try:
+        g["llm"]("sys", "u", temp=0.9, maxtok=200); g["llm"]("sys", "u", temp=0.9, maxtok=900)
+        check("short creative drafts get at least 400 tokens, longer ones are left alone", seen3_ == [400, 900], seen3_)
+        g["_cost_note"]("s", "u", (None, None)); g["_cost_note"]("s", "u", ("", "gemini:x"))
+        ce_ = g["ST"]["cost_e"][g["today"]]; check("empty calls are split by cause", any("никто" in w for v in ce_.values() for w in v) and any("пустой текст от gemini" in w for v in ce_.values() for w in v), ce_)
+        om_ = g["ST"].get("oc_miss", 0); g["oc_begin"]("zz:none", "reply")
+        check("an inbound message in a thread we never answered is counted as unmatched", g["ST"]["oc_miss"] == om_ + 1 and "не совпало" in g["world_text"]())
+    finally:
+        g["_llm_before_fail"] = sv3_; g["ST"].pop("cost_e", None); g["ST"].pop("oc_miss", None)
+        if old_c3 is not None: g["ST"]["cost_e"] = old_c3
     return bad
