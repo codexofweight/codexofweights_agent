@@ -17,6 +17,7 @@ def _oc(plat):
 def oc_begin(thread, mode):
     if not cfg("loop_on") or mode != "reply": return
     r = _oc(_plat(thread)); r[2] += 1; o = ST.setdefault("out", {}).get(thread)
+    if not o: ST["oc_miss"] = ST.get("oc_miss", 0) + 1; ST["oc_miss_day"] = today
     if o and not o.get("b"):
         o["b"] = 1; r[1] += 1; fb = ST.setdefault("fb", {})
         for f in o.get("f", []): fb[f] = fb.get(f, 0) + 1
@@ -154,6 +155,8 @@ def world_text():
     if not agg: return "Карта площадок: данных пока нет."
     L = ["Карта площадок за неделю (отправлено / ответили в ответ / написали первыми / дней данных):"]
     for p, a in sorted(agg.items(), key=lambda kv: -kv[1][0]): L.append("- %s: %d / %d / %d / %d%s" % (p, a[0], a[1], a[2], a[3], " (выключена)" if p in ST.get("platforms_off", []) else ""))
+    mt = sum(r[1] for r in agg.values()); ms = ST.get("oc_miss", 0)
+    L.append("Входящие в треде, где мы отвечали: совпало %d, не совпало %d (если совпадений нет, сбор результатов слеп)." % (mt, ms))
     if ST.get("goals"): L.append("Мои цели: " + "; ".join(ST["goals"]))
     return "\n".join(L)
 def auto_pause():

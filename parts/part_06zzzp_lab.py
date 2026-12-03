@@ -55,11 +55,13 @@ def lab_old_clean():
     try: old = _lgh_tree(MEM_REPO, MEM_TOKEN, "lab"); new = _lgh_tree(LAB_REPO, LAB_TOKEN, "lab")
     except Exception: return "unreachable"
     if old and not new: return "lab repo empty: nothing removed"
-    for it in old[:60]:
+    have = {it["path"]: it.get("size") for it in new}; keep = [it for it in old if have.get(it["path"]) != it.get("size")]; gone = [it for it in old if it not in keep]
+    for it in gone[:60]:
         try: _lgh(MEM_REPO, MEM_TOKEN, it["path"], {"message": "lab moved to its own repo", "sha": it["sha"]}, "DELETE")
         except Exception: pass
-    if len(old) <= 60: ST["lab_old_done"] = today; log("lab_old_removed", files=len(old))
-    return "removed %d" % min(len(old), 60)
+    if keep: ST["lab_old_kept"] = [it["path"] for it in keep][:10]; log("lab_old_kept", files=len(keep))      # not confirmed in the new repo: never deleted
+    if len(gone) <= 60 and not keep: ST["lab_old_done"] = today; log("lab_old_removed", files=len(gone))
+    return "removed %d, kept %d" % (min(len(gone), 60), len(keep))
 # ---- journal and labels ----
 def journal(kind, **kw):
     f = P("journal/%s.jsonl" % today[:7])
