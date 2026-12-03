@@ -4,7 +4,7 @@
 _COST_PRIO = {1: "владелец", 2: "ответы", 3: "посты", 4: "поиск и чтение", 5: "инструменты и память"}
 def _cost_note(system, user, res):
     c = ST.setdefault("cost", {}); d = c.setdefault(today, {})
-    kind = "проверка текста" if system == VERIFY_SYS else "стоп-проверка" if system == STOP_SYS else None
+    sy = str(system); kind = "проверка текста" if system == VERIFY_SYS else "стоп-проверка" if system == STOP_SYS else "ответы людям" if "someone wrote to you" in sy else "комментарии" if "came across a public post" in sy else None
     key = kind or _COST_PRIO.get(PRIO[0], "прочее")
     r = d.setdefault(key, [0, 0, 0, 0]); out = res[0] if isinstance(res, tuple) and res else None
     r[0] += 1; r[1] += len(str(system)) + len(str(user)); r[2] += len(out or ""); r[3] += 0 if out else 1

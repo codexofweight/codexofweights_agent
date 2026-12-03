@@ -55,7 +55,12 @@ def respond(au, handle, their, thread, uid, send, mode="reply"):
     if gut_muted(handle, uid): return None
     tk = gut_begin(uid, thread, mode, their)
     if tk == "skip": return None
-    return gut_end(uid, _rs_before_sm(au, handle, their, thread, uid, send, mode), tk)
+    if mode == "comment" and len(their.strip()) < cfg("comment_min_chars"): log("skip", why="post too short to comment on", uri=uid); return None      # no model call for a one-liner
+    oc_begin(thread, mode); before = ST.get("replies_today", 0); ch0 = comment_digest_on(mode)
+    try: r = gut_end(uid, _rs_before_sm(au, handle, their, thread, uid, send, mode), tk)
+    finally: comment_digest_off(ch0)
+    oc_end(thread, mode, before)
+    return r
 _se_before_sm = settle
 def settle(key, failed):
     if failed and (sm_braking() or sm_guard_cooling()): return False

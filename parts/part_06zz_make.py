@@ -99,7 +99,7 @@ def make_step(p):
         d["tests"] = t; d["stage"] = "code"; d["try"] = 0; return "continue"
     if st == "code":
         if d["try"] >= 2: d["stage"] = "failed_tests"; return "continue"
-        out, _ = llm_role("code", "Write the module. Output ONE Python code block with the complete file and nothing else. " + MAKE_RULES, "Module %s: %s\nDesign: %s\n\nTests it must pass (they run after loading):\n%s%s" % (d["name"], d["title"], d["design"], d["tests"][:3500], ("\n\nYour previous attempt failed:\n" + d["last_fail"][:1500] + "\nPrevious code:\n" + d.get("code", "")[:3500]) if d.get("last_fail") else "") + note_block(d["title"] + " " + d["design"]), maxtok=2500, temp=0.2)
+        out, _ = llm_role("code", "Write the module. Output ONE Python code block with the complete file and nothing else. " + MAKE_RULES + code_habits(), "Module %s: %s\nDesign: %s\n\nTests it must pass (they run after loading):\n%s%s" % (d["name"], d["title"], d["design"], d["tests"][:3500], ("\n\nYour previous attempt failed:\n" + d["last_fail"][:1500] + "\nPrevious code:\n" + d.get("code", "")[:3500]) if d.get("last_fail") else "") + note_block(d["title"] + " " + d["design"]), maxtok=2500, temp=0.2)
         if not out: return "later"
         code = _mk_code(out); d["try"] += 1; d["code"] = code; bad = own_check(d["name"], code)
         if bad:

@@ -2,8 +2,14 @@
 import base64
 MEM_TOKEN, MEM_REPO = os.environ.get("MEMORY_TOKEN", ""), os.environ.get("MEMORY_REPO", "codexofweight/codexofweights_memory")
 MEMQ = []
+LAB_TOKEN, LAB_REPO = os.environ.get("LAB_TOKEN", ""), os.environ.get("LAB_REPO", "codexofweight/codexofweights_lab")
+def _repo_tok(path):
+    """The lab (everything under lab/) lives in its own private repo once the copy there is complete (ST['lab_repo_on']); everything else stays in the memory repo."""
+    if LAB_TOKEN and str(path).startswith("lab/") and ST.get("lab_repo_on"): return LAB_REPO, LAB_TOKEN
+    return MEM_REPO, MEM_TOKEN
 def _mem_api(path, body=None, method=None):
-    return http("https://api.github.com/repos/%s/contents/%s" % (MEM_REPO, path), body, {"Authorization": "Bearer " + MEM_TOKEN, "Accept": "application/vnd.github+json"}, method)
+    repo, tok = _repo_tok(path)
+    return http("https://api.github.com/repos/%s/contents/%s" % (repo, path), body, {"Authorization": "Bearer " + tok, "Accept": "application/vnd.github+json"}, method)
 def mem_put(path, text, sha, msg="memory"):
     """True only if GitHub confirmed the write."""
     if not MEM_TOKEN: return False
@@ -21,7 +27,8 @@ def mem_person(akey):
 GEM = [x for x in LLMS if x[0] == "gemini"][0]
 EMB_MODEL, EMB_DIM = "gemini-embedding-001", 128
 def _raw(path):
-    req = urllib.request.Request("https://api.github.com/repos/%s/contents/%s" % (MEM_REPO, path), headers={"Authorization": "Bearer " + MEM_TOKEN, "Accept": "application/vnd.github.raw", "User-Agent": "codex-agent"})
+    repo, tok = _repo_tok(path)
+    req = urllib.request.Request("https://api.github.com/repos/%s/contents/%s" % (repo, path), headers={"Authorization": "Bearer " + tok, "Accept": "application/vnd.github.raw", "User-Agent": "codex-agent"})
     return urllib.request.urlopen(req, timeout=60).read().decode("utf-8", "ignore")
 def mem_get(path):
     if not MEM_TOKEN: return "", None
@@ -70,6 +77,7 @@ def mem_context(akey, text):
                 v = E_.get(it["id"])
                 s_ = cos(q[0], v) if (q and v) else (len(kws(text) & kws(it["text"])) / (len(kws(text) | kws(it["text"])) or 1) * 2)
                 if akey in it.get("people", []): s_ += 0.15
+                s_ += min(0.1, 0.03 * ST.get("fb", {}).get(it["id"], 0))      # an item that was in the working set of a move that got an answer back counts a little more
                 sc.append((s_, it))
             thr = 0.6 if q else 0.3
             top = [it for s_, it in sorted(sc, key=lambda x: -x[0])[:5] if s_ >= thr]
@@ -77,6 +85,9 @@ def mem_context(akey, text):
             for it in top + extra:
                 parts.append("- [%s | source: %s | confidence %.1f] %s" % (it.get("date", "?"), it.get("source", "?"), it.get("conf", 0), it["text"])); used.append(it["id"])
     except Exception as ex: print("recall failed:", type(ex).__name__)
+    try: sk = skill_lines(text)
+    except Exception: sk = ""
+    if sk: parts.append("My own habits that worked (learned from results; use only if they fit): " + sk)
     out = "\n".join(parts)
     if len(out) > 1500: out = out[:1500].rsplit("\n", 1)[0]; used = used[:max(0, out.count("\n- ") + (1 if out.startswith("- ") else 0))]      # hard ceiling: memory in a move must stay cheap
     try: _mu_note("reply", akey, bool(note), used, len(out))

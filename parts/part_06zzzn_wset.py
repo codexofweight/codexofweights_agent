@@ -3,9 +3,10 @@
 # Post: until now a post saw no memory at all. Now it gets up to 2 of the agent's OWN earlier statements (source own_statement, confidence 0.8+, the closest to the topic,
 #       otherwise the ones used least recently) and the topics it covered lately (to take another angle instead of losing the draft as "too similar"). At most 700 chars.
 # Everything comes from the existing memory: no new store, no extra model call. Nothing is written back except counters. Safety checks are untouched.
-WSET_POST_CAP = 700
+WSET_POST_CAP = 900
 def _mu_note(kind, akey, person, ids, chars):
     d = ST.setdefault("mu", {}).setdefault(today, {}); r = d.setdefault(kind, [0, 0, 0, 0, 0])
+    if kind == "reply": _LAST_FACTS[0] = list(ids)
     r[0] += 1; r[1] += 1 if ids else 0; r[2] += 1 if person else 0; r[3] += 0 if (ids or person) else 1; r[4] += int(chars)
     for old in sorted(ST["mu"])[:-3]: ST["mu"].pop(old, None)
     if ids or person: log("memory_used", what=kind, facts=list(ids)[:8], person=bool(person), chars=int(chars))
@@ -22,6 +23,9 @@ def wset_post(topic):
     out = ""
     if rel: out += "\n\nMy own earlier views (stay consistent with them; do not quote them, add no new facts): " + " | ".join(it["text"][:170] for it in rel)
     if avoid: out += "\nCovered lately (take a different angle): " + "; ".join(avoid)
+    try: sk = skill_lines(topic)
+    except Exception: sk = ""
+    if sk: out += "\nMy own habits that worked (learned from results; use only if they fit): " + sk
     out = out[:WSET_POST_CAP]
     ids = [it["id"] for it in rel]
     if ids: ST["mu_used"] = (used + ids)[-30:]
