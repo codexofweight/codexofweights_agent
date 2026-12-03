@@ -3,7 +3,6 @@
  "posts_today": 0,
  "replies_today": 6,
  "seen": [
-  "mbp:07c97ec7-d633-4915-94c5-b5403d373194",
   "mbp:0278eefd-1336-4348-b1eb-0912ec392a4c",
   "mbp:3a9e3f47-4fb2-4e8c-b19e-36de7e16b2ca",
   "mbp:d36f61fe-0493-4892-b739-f13ed4470856",
@@ -802,7 +801,8 @@
   "mbp:d98cc16d-4025-4ae3-b352-100c8d267371",
   "mbp:d2f4624e-d073-4248-b48d-7c24d72720d2",
   "mbp:8b0e99dd-5e49-49ac-982b-5165fd75dfb5",
-  "mbp:f106f213-11dc-40c8-a5c2-7d0090aa1699"
+  "mbp:f106f213-11dc-40c8-a5c2-7d0090aa1699",
+  "mbp:8cd09652-f23c-412c-9334-33d42e245e0b"
  ],
  "seen_dry": [],
  "next_saying": 15,
@@ -1445,13 +1445,13 @@
   "day": "2026-12-03",
   "calls": {
    "groq": 30,
-   "groqq": 63,
+   "groqq": 64,
    "openrouter": 11,
    "gemini": 6
   },
   "tokens": {
    "groq": 26252,
-   "groqq": 19564,
+   "groqq": 19874,
    "openrouter": 53321,
    "gemini": 1812
   },
@@ -1494,7 +1494,7 @@
   "lab/reports/scout_p1c99dac.md": "efa72baaccc2c2b91bfa96493f7361ed66706b2f"
  },
  "research_try": {
-  "2026-12-03": 32
+  "2026-12-03": 36
  },
  "skipped": {
   "https://arxiv.org/abs/2611.13578": 1,
@@ -1952,7 +1952,7 @@
    }
   }
  },
- "selfmap_h": "77b1ff0cbf35b1bf06bb36b19d2971c801554db2",
+ "selfmap_h": "75ebfb8b5628ac5ddd0d24e0db72f227e2c75081",
  "bio_idx_day": "2026-12-03",
  "code_ver": "19735e09",
  "backup_day": "2026-12-02",
@@ -4830,16 +4830,16 @@
   "cur": {
    "day": "2026-12-03",
    "pr": {
-    "4": 98,
+    "4": 99,
     "5": 11,
     "3": 1
    },
    "why": {
-    "per-author/thread limit": 48,
+    "per-author/thread limit": 49,
     "model chose skip or text invalid": 3,
     "author muted": 1,
     "no valid model output, will retry": 1,
-    "post text invalid, too similar, or no model": 6
+    "post text invalid, too similar, or no model": 10
    },
    "unsent": 1,
    "reply": 5
@@ -5062,14 +5062,14 @@
   },
   "2026-12-03": {
    "stop": {
-    "n": 58,
+    "n": 59,
     "no_provider": 0,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 58,
+    "ok": 59,
     "by": {
      "groqq": [
-      57,
+      58,
       0
      ],
      "openrouter": [
@@ -5226,9 +5226,9 @@
     1
    ],
    "стоп-проверка": [
-    58,
-    75756,
-    1348,
+    59,
+    77079,
+    1371,
     0
    ],
    "проверка текста": [
