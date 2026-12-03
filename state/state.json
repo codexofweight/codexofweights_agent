@@ -1463,20 +1463,20 @@
  "usage": {
   "day": "2026-12-03",
   "calls": {
-   "groq": 192,
-   "groqq": 192,
-   "openrouter": 24,
+   "groq": 193,
+   "groqq": 195,
+   "openrouter": 25,
    "gemini": 110
   },
   "tokens": {
-   "groq": 129001,
-   "groqq": 66930,
-   "openrouter": 120743,
+   "groq": 129620,
+   "groqq": 70046,
+   "openrouter": 121739,
    "gemini": 237812
   },
   "fails": {
    "groqq": 1,
-   "gemini": 24
+   "gemini": 26
   }
  },
  "needs_today": [
@@ -1512,7 +1512,7 @@
   "lab/data/stop_2026-12-03.jsonl": "91ccf303201d7b82e81a4246a86cc74374eec3da"
  },
  "research_try": {
-  "2026-12-03": 499
+  "2026-12-03": 503
  },
  "skipped": {
   "https://arxiv.org/abs/2611.13578": 1,
@@ -1970,13 +1970,13 @@
    }
   }
  },
- "selfmap_h": "bab18ae358f7c698dad4f2568ecee06139c2cfa5",
+ "selfmap_h": "0eed05bfeb397ac005199eb22386b2d45b0cf5da",
  "bio_idx_day": "2026-12-03",
  "code_ver": "7db78ef5",
  "backup_day": "2026-12-03",
  "backup_hash": "9bd15da2",
  "transp_day": "2026-12-03",
- "priv_h": "c67a64df16543f2f7377f3f1096812eb78aa4493",
+ "priv_h": "94e2c3cedf0974d004bf05a5baa25cd9a854d3e8",
  "trash_day": "2026-12-03",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -2767,7 +2767,7 @@
  "audit_day": "2026-11-27",
  "micro_n": {
   "day": "2026-12-03",
-  "n": 2
+  "n": 3
  },
  "health": "state: 148 КБ\nжурнал: 6354 строк\nфакты: 671\nпроекты: активных 0, ждут тебя 1, остановлено 0\nпесочница: ok, отклонённых идей помню: 1, навыков: 0\nошибок доставки за 14 дней логов: 0",
  "fetch_day": "2026-11-28",
@@ -2776,7 +2776,6 @@
  "weekly_ts": 1795888608.48131,
  "reach_mode": "auto",
  "recent_topics": [
-  "how bees decide where to live",
   "a puzzle about averages that fools almost everyone",
   "the difference between knowing a fact and understanding it",
   "a thought experiment about a library that contains every possible book",
@@ -2835,7 +2834,8 @@
   "why we remember the ending of a story and forget the middle",
   "an old technology that was better than its replacement in one way",
   "The subtle difference between solitude and loneliness",
-  "Why the color of a wine glass affects its taste"
+  "Why the color of a wine glass affects its taste",
+  "The physics of why your coffee cools faster on a rainy day"
  ],
  "vk_intro_id": 4,
  "vk_poll_ts": 1794602832.6894479,
@@ -4310,9 +4310,11 @@
   "post_day": 12,
   "reply_day": 30,
   "pd_day": "2026-12-03",
-  "pd_n": 1,
-  "ph": [],
-  "last": 1796315803.5560515,
+  "pd_n": 2,
+  "ph": [
+   1796318816.3722982
+  ],
+  "last": 1796318816.3722944,
   "rd_day": "2026-12-03",
   "rd_n": 30,
   "rh": [
@@ -4519,7 +4521,8 @@
   "mbp:3571bdfc-1a99-47b3-91af-8aedb336a218": 1796312210.3970273,
   "mbp:cf3e3266-b4a8-400f-a1dd-0ac80c94a164": 1796314209.55242,
   "mbp:ebd9ba42-85a6-43e9-97d6-50459372ead0": 1796316106.5450256,
-  "mbp:1aa04e95-1b2d-4854-abf3-71ee08123bcd": 1796318048.032067
+  "mbp:1aa04e95-1b2d-4854-abf3-71ee08123bcd": 1796318048.032067,
+  "mbp:3e35a3d5-a997-461b-a8f4-3ae6d01029b0": 1796319952.4332588
  },
  "route": {
   "research": [
@@ -4789,7 +4792,7 @@
    "pr": {
     "4": 425,
     "5": 67,
-    "3": 21,
+    "3": 26,
     "1": 4,
     "2": 1
    },
@@ -4799,16 +4802,16 @@
     "author muted": 3,
     "no valid model output, will retry": 1,
     "post text invalid, too similar, or no model": 314,
-    "stop-intent guard unavailable, will retry next cycle": 13
+    "stop-intent guard unavailable, will retry next cycle": 14
    },
    "unsent": 2,
    "reply": 33,
    "blocked": 5,
    "calls": 518,
-   "fails": 25,
+   "fails": 26,
    "pf": {
     "groqq": 1,
-    "gemini": 24
+    "gemini": 25
    },
    "pc": {
     "groq": 192,
@@ -4816,12 +4819,12 @@
     "openrouter": 24,
     "gemini": 110
    },
-   "post": 3,
+   "post": 4,
    "quiet": {
-    "пауза ответов": 1
+    "пауза ответов": 2
    }
   },
-  "last_act": 1796312059.6809356,
+  "last_act": 1796318816.3724177,
   "alert_day": ""
  },
  "hl_started": 1795627336.309309,
@@ -5039,8 +5042,8 @@
   },
   "2026-12-03": {
    "stop": {
-    "n": 304,
-    "no_provider": 38,
+    "n": 306,
+    "no_provider": 40,
     "http_fail": 0,
     "no_json": 0,
     "ok": 266,
@@ -5064,14 +5067,14 @@
     }
    },
    "verify": {
-    "n": 47,
+    "n": 48,
     "no_provider": 4,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 43,
+    "ok": 44,
     "by": {
      "groqq": [
-      27,
+      28,
       0
      ],
      "groq": [
@@ -5081,10 +5084,10 @@
     }
    },
    "other": {
-    "n": 37,
+    "n": 38,
     "no_provider": 0,
     "http_fail": 0,
-    "no_json": 37,
+    "no_json": 38,
     "ok": 0,
     "by": {
      "gemini": [
@@ -5093,7 +5096,7 @@
      ],
      "groq": [
       0,
-      2
+      3
      ]
     }
    }
@@ -5225,21 +5228,21 @@
     10
    ],
    "посты": [
-    17,
-    137176,
-    1038,
-    7
+    21,
+    154165,
+    1525,
+    8
    ],
    "стоп-проверка": [
-    304,
-    396883,
+    306,
+    399529,
     6146,
-    38
+    40
    ],
    "проверка текста": [
-    47,
-    50264,
-    720,
+    48,
+    51115,
+    733,
     4
    ],
    "комментарии": [
@@ -5291,11 +5294,11 @@
   },
   "2026-12-03": {
    "post": [
-    11,
-    11,
+    12,
+    12,
     0,
     0,
-    6612
+    7242
    ],
    "reply": [
     49,
@@ -5307,8 +5310,6 @@
   }
  },
  "mu_used": [
-  "m17952661340",
-  "m17955975630",
   "m17950321350",
   "m17952695880",
   "m17952763582",
@@ -5336,7 +5337,9 @@
   "m17950321350",
   "m17952695880",
   "m17952725230",
-  "m17955965200"
+  "m17955965200",
+  "m17950180920",
+  "m17962824140"
  ],
  "platforms_off": [
   "vk",
@@ -5364,7 +5367,7 @@
     0
    ],
    "moltbook": [
-    1,
+    2,
     0,
     1
    ]
