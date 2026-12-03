@@ -3,8 +3,6 @@
  "posts_today": 0,
  "replies_today": 34,
  "seen": [
-  "mbp:d742f017-1bb9-4db9-bf60-1cf3aa92253b",
-  "mbp:d7503958-aeb6-4474-a49f-00632989992c",
   "mbp:a85db523-c430-4285-881d-86bb0860bd41",
   "mbp:bfc1e9d6-81f7-47a2-af96-0816e0bab3f1",
   "mbp:6fe94e1c-5fa5-4a1d-8434-5dec222c929b",
@@ -802,7 +800,9 @@
   "mbp:17468e3f-3d1b-47d5-abe9-7c15771781bb",
   "mbp:1506b439-e809-4c69-913b-17459458add2",
   "mbp:6719bd06-172e-4020-b8ab-51b8ed06ec66",
-  "mbp:8b4652d7-7791-4e4a-b719-2af88793f458"
+  "mbp:8b4652d7-7791-4e4a-b719-2af88793f458",
+  "mbp:469e87cc-9395-45ae-b654-e7fa2274fa39",
+  "mbp:f586e1cf-0a89-4ced-ad4c-8553e0a907ce"
  ],
  "seen_dry": [],
  "next_saying": 15,
@@ -1472,13 +1472,13 @@
  "usage": {
   "day": "2026-12-03",
   "calls": {
-   "groq": 177,
+   "groq": 179,
    "groqq": 180,
    "openrouter": 24,
    "gemini": 71
   },
   "tokens": {
-   "groq": 104021,
+   "groq": 104867,
    "groqq": 55393,
    "openrouter": 120743,
    "gemini": 131298
@@ -1522,7 +1522,7 @@
   "lab/reports/scout_p1c99dac.md": "efa72baaccc2c2b91bfa96493f7361ed66706b2f"
  },
  "research_try": {
-  "2026-12-03": 197
+  "2026-12-03": 201
  },
  "skipped": {
   "https://arxiv.org/abs/2611.13578": 1,
@@ -1980,7 +1980,7 @@
    }
   }
  },
- "selfmap_h": "487adaefbe620291700840095f7052a29cd543c0",
+ "selfmap_h": "e0f3550c3c111a700010ec6ef3728de69ca21117",
  "bio_idx_day": "2026-12-03",
  "code_ver": "19735e09",
  "backup_day": "2026-12-02",
@@ -4870,16 +4870,16 @@
   "cur": {
    "day": "2026-12-03",
    "pr": {
-    "4": 383,
+    "4": 385,
     "5": 65,
     "3": 4
    },
    "why": {
-    "per-author/thread limit": 202,
+    "per-author/thread limit": 204,
     "model chose skip or text invalid": 8,
     "author muted": 3,
     "no valid model output, will retry": 1,
-    "post text invalid, too similar, or no model": 171
+    "post text invalid, too similar, or no model": 175
    },
    "unsent": 2,
    "reply": 32,
@@ -5103,11 +5103,11 @@
   },
   "2026-12-03": {
    "stop": {
-    "n": 248,
+    "n": 250,
     "no_provider": 0,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 248,
+    "ok": 250,
     "by": {
      "groqq": [
       157,
@@ -5118,7 +5118,7 @@
       0
      ],
      "groq": [
-      90,
+      92,
       0
      ]
     }
@@ -5284,9 +5284,9 @@
     4
    ],
    "стоп-проверка": [
-    248,
-    323463,
-    5732,
+    250,
+    326109,
+    5778,
     0
    ],
    "проверка текста": [
