@@ -3,7 +3,6 @@
  "posts_today": 1,
  "replies_today": 40,
  "seen": [
-  "mbp:0f5dbec7-2c90-4bff-865e-c95d282d1985",
   "mbp:2aeaf7c7-2489-4bcc-8581-eaa78e3c8b22",
   "mbp:be54f992-972f-4ec8-af3e-8efa3f0a14dd",
   "mbp:fdb954aa-8971-4e03-9f28-542cc098e895",
@@ -802,7 +801,8 @@
   "mbp:c5d59c22-3452-40cf-97dc-c193b075a077",
   "mbp:b4f30dd6-8b6c-4cde-befd-6923968902fb",
   "mb:8280d42e-1b8a-463b-ab21-abd01fa3a813",
-  "mbp:b42f9889-d86d-4213-bdc8-e3955d3646a6"
+  "mbp:b42f9889-d86d-4213-bdc8-e3955d3646a6",
+  "mbp:ac34d2d8-0240-49dd-8937-9ba777be6ebb"
  ],
  "seen_dry": [],
  "next_saying": 15,
@@ -1480,13 +1480,13 @@
    "groq": 196,
    "groqq": 192,
    "openrouter": 27,
-   "gemini": 177
+   "gemini": 178
   },
   "tokens": {
    "groq": 126177,
    "groqq": 67500,
    "openrouter": 117020,
-   "gemini": 248741
+   "gemini": 249047
   },
   "fails": {
    "openrouter": 12,
@@ -1534,7 +1534,7 @@
   "lab/reports/scout_p1c99dac.md": "efa72baaccc2c2b91bfa96493f7361ed66706b2f"
  },
  "research_try": {
-  "2026-12-02": 685
+  "2026-12-02": 689
  },
  "skipped": {
   "https://arxiv.org/abs/2611.13578": 1,
@@ -1992,7 +1992,7 @@
    }
   }
  },
- "selfmap_h": "5b503d5c006960260ab017cbfa77873c36a81334",
+ "selfmap_h": "714b5d02ac2a65d87ed30694664a7d05c7fc5b11",
  "bio_idx_day": "2026-12-02",
  "code_ver": "19735e09",
  "backup_day": "2026-12-02",
@@ -4869,14 +4869,14 @@
   "cur": {
    "day": "2026-12-02",
    "pr": {
-    "4": 484,
+    "4": 485,
     "5": 71,
     "3": 30,
     "2": 7
    },
    "why": {
     "no valid model output, will retry": 4,
-    "per-author/thread limit": 274,
+    "per-author/thread limit": 275,
     "post text invalid, too similar, or no model": 616,
     "model chose skip or text invalid": 10,
     "author muted": 6,
@@ -5112,11 +5112,11 @@
   },
   "2026-12-02": {
    "stop": {
-    "n": 434,
-    "no_provider": 98,
+    "n": 436,
+    "no_provider": 99,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 336,
+    "ok": 337,
     "by": {
      "groqq": [
       161,
@@ -5131,7 +5131,7 @@
       0
      ],
      "gemini": [
-      76,
+      77,
       0
      ]
     }
@@ -5258,10 +5258,10 @@
     20
    ],
    "стоп-проверка": [
-    434,
-    562836,
-    7741,
-    98
+    436,
+    565482,
+    7764,
+    99
    ],
    "проверка текста": [
     66,
