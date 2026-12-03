@@ -104,6 +104,8 @@ Root: `agent.py` (loader), `CHARTER.md`, `FACTS.md`, `CITATION.cff`, `LICENSE`, 
 | `part_06zzzl_tidy.py` | silent tidiness: a tool or module idea waiting 14 days, and a project waiting 3 days, expire by themselves; old lab folders are archived; module proposals are off (`/cfg propose_modules 1`) |
 | `part_06zzzm_cost.py` | cost of each circuit (replies, text check, stop check, posts, reading, tools and memory): calls, characters in and out, empty calls; `/cost`; it only counts |
 | `part_06zzzn_wset.py` | memory in the move: the working set of a reply (person note, up to 5+3 remembered items, ceiling 1500 characters) and of a post (up to 2 of the agent's own earlier statements and the topics covered lately, ceiling 700), with a `memory_used` trace in the log; `/memuse` |
+| `part_06zzzo_loop.py` | the closed loop, part two: results of every move (did the other side answer back), habits learned weekly from results and from the build journal, a digest of the Protocols for comment drafts, the body map (`/anatomy`, end of `/map`), the world map of platforms (`/world`) with silent pausing of a platform nobody answers on |
+| `part_06zzzp_lab.py` | the construction site: the lab lives in its own private repo (secret `LAB_TOKEN`), copied once and confirmed, the old copy removed after 14 days; build journal; labelled data of the stop check for a small model of its own; `/lab` |
 | `part_07_main_loop.py` | the cycle |
 
 ## Contact rules
@@ -146,7 +148,7 @@ The agent counts calls and tokens for each free model, respects the published li
 
 ## Owner commands (Telegram; plain language also works)
 
-`/status`, `/map`, `/limits`, `/bio`, `/promise`, `/done`, `/correct`, `/reach approve|auto|off`, `/tool <idea>`, `/tools`, `/approve`, `/reject`, `/revoke`, `/modules`, `/accept`, `/stop`, `/start`; `/research <question> [links]`, `/build <tool idea>`, `/content bluesky|mastodon <theme>`, `/projects`, `/stopproj <id>`, `/skills`, `/find <words>`, `/health`, `/cfg`, `/route`, `/quiet <hours>|off`, `/gut`, `/cost`, `/memuse`, `/projects`, `/more`; "yes"/"no" answers the agent's last question.
+`/status`, `/map`, `/limits`, `/bio`, `/promise`, `/done`, `/correct`, `/reach approve|auto|off`, `/tool <idea>`, `/tools`, `/approve`, `/reject`, `/revoke`, `/modules`, `/accept`, `/stop`, `/start`; `/research <question> [links]`, `/build <tool idea>`, `/content bluesky|mastodon <theme>`, `/projects`, `/stopproj <id>`, `/skills`, `/find <words>`, `/health`, `/cfg`, `/route`, `/quiet <hours>|off`, `/gut`, `/cost`, `/memuse`, `/anatomy`, `/world`, `/lab`, `/projects`, `/more`; "yes"/"no" answers the agent's last question.
 
 ## Required secrets
 
@@ -210,3 +212,6 @@ Connect: add the secrets in GitHub. Disconnect: delete the secrets, or `/platfor
 
 ## Closed move: gut, memory, cost (2026-11 to 2026-12)
 Every reply and post follows one path: **gut check** (hold, skip or rest, no model calls) -> **stop-intent check** -> **working set of memory** (what the agent already knows about this person and topic, with a hard size ceiling) -> **generation** -> **independent text check** -> **sending** -> **log**. The memory step leaves a `memory_used` line in the public log (fact ids only, never text or identities), the cost step counts what each circuit spends, and the daily lesson sums both up. Nothing in this path weakens the safety checks: a check that cannot answer means nothing is sent. The owner is not asked to clean anything: the janitor, the cleaner and the tidy part remove or archive what is stale by themselves.
+
+## The construction site and the loop (2026-12)
+Results of moves become habits, habits go back into the next move (replies, posts, builds), and the agent keeps a journal of what it builds. The lab (tools, module designs, projects, skills, journal, data) lives in a separate private repository, so that building never mixes with memory; the agent may only prepare changes to its own core as a proposal, the owner decides. `scripts/repo_tidy.py` keeps this repository tidy and runs in every preflight. The template of the lab repository and a training script for a small model of the stop check are in `lab_repo_seed/`.
