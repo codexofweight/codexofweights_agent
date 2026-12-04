@@ -105,6 +105,23 @@ def llm(system, user, *a, **k):
                     if r >= 30: COOL[n] = max(COOL.get(n, 0), next_reset(n))
                     elif p: COOL[n] = max(COOL.get(n, 0), t + p)
         except Exception as ex: print("fail tracker error:", type(ex).__name__, flush=True)
+# Plan stage 1 ("chat + verify > posts"): a guard call (temperature 0: the check of a text, the stop-intent check) runs at priority 2 even when the circuit that asked is a comment (priority 4, only 60% of a provider day).
+# Measured 04.12: 76 of 327 stop-checks and 12 of 33 text checks got NO provider at all (the share was used up by the comments themselves). A provider that answers with an EMPTY text (a thinking model out of tokens) is asked once more, another provider.
+_llm_before_guard = llm
+def llm(system, user, *a, **k):
+    pr = PRIO[0]
+    if k.get("temp", 0.7) == 0: PRIO[0] = min(pr, 2)
+    try:
+        res = _llm_before_guard(system, user, *a, **k)
+        try:
+            out, who = res if isinstance(res, tuple) and len(res) == 2 else (None, None)
+            if not out and who and len(a) < 5:
+                k2 = dict(k); k2["exclude"] = tuple(k.get("exclude", ())) + (str(who).split(":")[0],)
+                r2 = _llm_before_guard(system, user, *a, **k2)
+                if isinstance(r2, tuple) and len(r2) == 2 and r2[0]: return r2
+        except Exception as ex: print("empty retry failed:", type(ex).__name__, flush=True)
+        return res
+    finally: PRIO[0] = pr
 # Verification and the stop-intent check must not lean on Gemini or on providers switched off by the owner: Qwen on the Groq key and OpenRouter first.
 VERIFY_ORDER = ("groqq", "openrouter", "groq")
 # A stop phrase without a model is trusted only in a short message; in a long text "go away" or "opt out" is usually about something else.
