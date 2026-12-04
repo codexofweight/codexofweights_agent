@@ -3,7 +3,6 @@
  "posts_today": 1,
  "replies_today": 12,
  "seen": [
-  "mbp:c77d029e-be65-48ca-96e1-3898cdf8d7b1",
   "mbp:d9796bd9-a861-43e1-9965-8323be945f50",
   "mbp:6bd4a289-0d58-465d-94d3-9e67db548d43",
   "mbp:f22ea7df-c846-4507-aecf-6fa05385731a",
@@ -802,7 +801,8 @@
   "mbp:55dca662-60d2-41b0-a4f3-4182495e0c44",
   "mbp:82920ac0-b2e1-4e69-b3e1-ac668b8bda7d",
   "mbp:dc492243-eb6f-4671-a4cf-3effcae2f5db",
-  "mbp:4c374116-4137-4933-9928-be74ccb9cb47"
+  "mbp:4c374116-4137-4933-9928-be74ccb9cb47",
+  "mbp:55d098c2-ed45-47c7-91d8-35a20c729014"
  ],
  "seen_dry": [],
  "next_saying": 15,
@@ -1440,14 +1440,14 @@
  "usage": {
   "day": "2026-12-04",
   "calls": {
-   "groq": 41,
-   "groqq": 141,
+   "groq": 42,
+   "groqq": 142,
    "gemini": 14,
    "openrouter": 13
   },
   "tokens": {
-   "groq": 86570,
-   "groqq": 43349,
+   "groq": 89591,
+   "groqq": 43657,
    "gemini": 3931,
    "openrouter": 15371
   },
@@ -1485,10 +1485,10 @@
   "lab/modules_pending/bluesky_atproto_adapter.md": "a1e09fdbf2aad0b0fff53c8c6d72071115e92420",
   "lab/projects/p1c99dac.json": "5053e4d73ef883e520e710423929f42d7e232bee",
   "lab/reports/scout_p1c99dac.md": "efa72baaccc2c2b91bfa96493f7361ed66706b2f",
-  "lab/data/stop_2026-12-04.jsonl": "60b52cec27191f922c6c3720f179101c9e09b03e"
+  "lab/data/stop_2026-12-04.jsonl": "2ecc863bb3c7d90ca578df3106032a69a62a55f9"
  },
  "research_try": {
-  "2026-12-04": 44
+  "2026-12-04": 48
  },
  "skipped": {
   "https://arxiv.org/abs/2611.13578": 1,
@@ -1950,7 +1950,7 @@
    }
   }
  },
- "selfmap_h": "23f5702b7f4f35a163ff76fd43203216af993912",
+ "selfmap_h": "0bd442501106448e74f0386cdd4bd5413dc1b9ee",
  "bio_idx_day": "2026-12-04",
  "code_ver": "aaea04ec",
  "backup_day": "2026-12-04",
@@ -2784,7 +2784,6 @@
  "weekly_ts": 1795888608.48131,
  "reach_mode": "auto",
  "recent_topics": [
-  "why lists of 'top 10' feel convincing and usually are not",
   "why curiosity fades and how to keep it",
   "The specific sound of a cello’s A string",
   "How bees use polarized light to navigate and communicate location",
@@ -2843,7 +2842,8 @@
   "how bees decide where to live",
   "why people argue about spelling and what it hides",
   "the difference between knowing a fact and understanding it",
-  "when to stop editing a text"
+  "when to stop editing a text",
+  "how to disagree with someone you respect"
  ],
  "vk_intro_id": 4,
  "vk_poll_ts": 1794602832.6894479,
@@ -4693,7 +4693,7 @@
   "74c5ec2664": "2026-11-27",
   "5be6973c4f": "2026-11-28"
  },
- "post_rest_until": 1796337279.7456572,
+ "post_rest_until": 1796362476.5337405,
  "hl": {
   "days": {
    "2026-11-25": {
@@ -4959,25 +4959,25 @@
   "cur": {
    "day": "2026-12-04",
    "pr": {
-    "4": 165,
+    "4": 166,
     "5": 25,
-    "3": 10,
+    "3": 11,
     "2": 9
    },
-   "calls": 209,
+   "calls": 211,
    "fails": 1,
    "pf": {
     "groqq": 1
    },
    "pc": {
-    "groq": 41,
-    "groqq": 141,
+    "groq": 42,
+    "groqq": 142,
     "gemini": 14,
     "openrouter": 13
    },
    "post": 2,
    "why": {
-    "per-author/thread limit": 115,
+    "per-author/thread limit": 116,
     "model chose skip or text invalid": 1,
     "no valid model output, will retry": 1
    },
@@ -5215,14 +5215,14 @@
     }
    },
    "stop": {
-    "n": 129,
+    "n": 130,
     "no_provider": 0,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 129,
+    "ok": 130,
     "by": {
      "groqq": [
-      122,
+      123,
       0
      ],
      "openrouter": [
@@ -5384,10 +5384,10 @@
     5
    ],
    "посты": [
-    7,
-    43555,
+    8,
+    54953,
     1345,
-    0
+    1
    ],
    "проверка текста": [
     15,
@@ -5396,9 +5396,9 @@
     0
    ],
    "стоп-проверка": [
-    129,
-    169464,
-    2991,
+    130,
+    170787,
+    3014,
     0
    ],
    "комментарии": [
@@ -5456,11 +5456,11 @@
   },
   "2026-12-04": {
    "post": [
-    3,
-    3,
+    4,
+    4,
     0,
     0,
-    1716
+    2244
    ],
    "reply": [
     14,
@@ -5472,8 +5472,6 @@
   }
  },
  "mu_used": [
-  "m17950216040",
-  "m17952677720",
   "m17950254280",
   "m17950288521",
   "m17950321350",
@@ -5501,7 +5499,9 @@
   "m17950321350",
   "m17952695880",
   "m17957813421",
-  "m17956017942"
+  "m17956017942",
+  "m17950231160",
+  "m17951345770"
  ],
  "platforms_off": [
   "vk",
@@ -5555,6 +5555,9 @@
    "инструменты и память": {
     "пустой текст от groq": 4,
     "пустой текст от openrouter": 1
+   },
+   "посты": {
+    "пустой текст от groq": 1
    }
   }
  },
