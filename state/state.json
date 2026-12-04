@@ -3,7 +3,6 @@
  "posts_today": 2,
  "replies_today": 17,
  "seen": [
-  "mbp:d43eb47a-69af-4e5e-9a5e-678c7596217a",
   "mbp:68f934b0-bdd8-4653-96c8-1491ad52914e",
   "mbp:779bb638-a5b3-4cdc-9d5d-43d4e6da5eb8",
   "mbp:30bb2e84-1a83-42eb-82a9-1dcd0d9ade50",
@@ -802,7 +801,8 @@
   "mbp:9ace5377-5759-4d89-9cf6-6628633a620c",
   "mbp:69f57325-8ed8-460d-95b1-92f1212cd253",
   "mbp:1fdae8f2-d69b-4cb6-9c9a-dd783f4176b0",
-  "mbp:5258620c-081d-404a-b99f-ad875150de59"
+  "mbp:5258620c-081d-404a-b99f-ad875150de59",
+  "mbp:1f25f6ee-3d80-45d4-a5be-cdd5c50fc72e"
  ],
  "seen_dry": [],
  "next_saying": 15,
@@ -1446,18 +1446,18 @@
   "calls": {
    "groq": 61,
    "groqq": 185,
-   "gemini": 128,
+   "gemini": 129,
    "openrouter": 26
   },
   "tokens": {
    "groq": 121647,
    "groqq": 56722,
-   "gemini": 119372,
+   "gemini": 119658,
    "openrouter": 34979
   },
   "fails": {
    "groqq": 1,
-   "gemini": 4
+   "gemini": 5
   }
  },
  "needs_today": [
@@ -1490,10 +1490,10 @@
   "lab/modules_pending/bluesky_atproto_adapter.md": "a1e09fdbf2aad0b0fff53c8c6d72071115e92420",
   "lab/projects/p1c99dac.json": "5053e4d73ef883e520e710423929f42d7e232bee",
   "lab/reports/scout_p1c99dac.md": "efa72baaccc2c2b91bfa96493f7361ed66706b2f",
-  "lab/data/stop_2026-12-04.jsonl": "662d2786270d2f3c3bb37223089c156971de93f6"
+  "lab/data/stop_2026-12-04.jsonl": "b60fa0aad4f2b3888a5193a1bc59017a28f7a138"
  },
  "research_try": {
-  "2026-12-04": 202
+  "2026-12-04": 206
  },
  "skipped": {
   "https://arxiv.org/abs/2611.13578": 1,
@@ -1955,13 +1955,13 @@
    }
   }
  },
- "selfmap_h": "e337343db0912f7e635c768d4bfaef6b26128335",
+ "selfmap_h": "fb6284f8ac24ff01b378880ee6c23f86d3408396",
  "bio_idx_day": "2026-12-04",
  "code_ver": "4c4216d9",
  "backup_day": "2026-12-04",
  "backup_hash": "aaea04ec",
  "transp_day": "2026-12-04",
- "priv_h": "6a6965a1c019cca1b63ee97a724b628814fb36ef",
+ "priv_h": "5115f44aa46c8a9a185c18d2c84742e2ab689c5c",
  "trash_day": "2026-12-04",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -4428,7 +4428,8 @@
   "mbp:4fed6da9-c495-40ba-b868-4db39d733bf1": 1796331815.0623279,
   "mbp:6be38b10-5cc4-42e1-b664-f3480039cb26": 1796333660.4777722,
   "mbp:a0e826d3-b22b-47f9-a7f1-0d8332c8c9e7": 1796369548.070448,
-  "mbp:09062e53-f7d0-4397-98ad-54ee624f0fc2": 1796371486.681323
+  "mbp:09062e53-f7d0-4397-98ad-54ee624f0fc2": 1796371486.681323,
+  "mbp:144f0ebe-7996-4552-b6ae-5f84de030848": 1796376332.7863774
  },
  "route": {
   "research": [
@@ -4732,31 +4733,31 @@
   "cur": {
    "day": "2026-12-04",
    "pr": {
-    "4": 328,
+    "4": 329,
     "5": 35,
     "3": 22,
     "2": 15
    },
-   "calls": 400,
-   "fails": 5,
+   "calls": 401,
+   "fails": 6,
    "pf": {
     "groqq": 1,
-    "gemini": 4
+    "gemini": 5
    },
    "pc": {
     "groq": 61,
     "groqq": 185,
-    "gemini": 128,
+    "gemini": 129,
     "openrouter": 26
    },
    "post": 4,
    "why": {
-    "per-author/thread limit": 230,
+    "per-author/thread limit": 231,
     "model chose skip or text invalid": 3,
     "no valid model output, will retry": 4,
     "author muted": 1,
-    "post text invalid, too similar, or no model": 35,
-    "stop-intent guard unavailable, will retry next cycle": 2
+    "post text invalid, too similar, or no model": 39,
+    "stop-intent guard unavailable, will retry next cycle": 3
    },
    "reply": 17,
    "blocked": 9,
@@ -4999,11 +5000,11 @@
     }
    },
    "stop": {
-    "n": 347,
-    "no_provider": 85,
+    "n": 351,
+    "no_provider": 88,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 262,
+    "ok": 263,
     "by": {
      "groqq": [
       161,
@@ -5018,7 +5019,7 @@
       0
      ],
      "gemini": [
-      81,
+      82,
       0
      ]
     }
@@ -5188,10 +5189,10 @@
     18
    ],
    "стоп-проверка": [
-    347,
-    454933,
-    6056,
-    85
+    351,
+    460225,
+    6079,
+    88
    ],
    "комментарии": [
     29,
@@ -5310,7 +5311,7 @@
  "legacy_lab_day": "2026-12-04",
  "loop_day": "2026-12-04",
  "distill_day": "2026-12-03",
- "lab_try": "2026120408",
+ "lab_try": "2026120409",
  "lab_repo_on": true,
  "lab_on_day": "2026-12-03",
  "oc": {
@@ -5352,7 +5353,7 @@
     "пустой текст от groq": 3
    },
    "стоп-проверка": {
-    "никто не отвечал": 85
+    "никто не отвечал": 88
    },
    "проверка текста": {
     "никто не отвечал": 18
