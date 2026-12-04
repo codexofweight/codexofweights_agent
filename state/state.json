@@ -1452,15 +1452,15 @@
  "usage": {
   "day": "2026-12-04",
   "calls": {
-   "groq": 162,
+   "groq": 163,
    "groqq": 285,
-   "gemini": 257,
+   "gemini": 260,
    "openrouter": 38
   },
   "tokens": {
-   "groq": 169729,
+   "groq": 170090,
    "groqq": 88146,
-   "gemini": 242813,
+   "gemini": 246728,
    "openrouter": 39938
   },
   "fails": {
@@ -1501,7 +1501,7 @@
   "lab/data/stop_2026-12-04.jsonl": "ba9dd8bc53f3c8cebc952dd472f1dbcb630d7445"
  },
  "research_try": {
-  "2026-12-04": 420
+  "2026-12-04": 424
  },
  "skipped": {
   "https://arxiv.org/abs/2611.13578": 1,
@@ -1964,13 +1964,13 @@
    }
   }
  },
- "selfmap_h": "2f02d005e73a6cc50bef3360346cbe90a85b55e9",
+ "selfmap_h": "36c0e73e79ff3fd1a2979b5bd6eae7a150e4c4d0",
  "bio_idx_day": "2026-12-04",
  "code_ver": "4c4216d9",
  "backup_day": "2026-12-04",
  "backup_hash": "aaea04ec",
  "transp_day": "2026-12-04",
- "priv_h": "81102942c26317175acb6026cd408b39eb568040",
+ "priv_h": "129b78bd136528f500dd04298211e584043290a6",
  "trash_day": "2026-12-04",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -2789,7 +2789,7 @@
  "audit_day": "2026-12-04",
  "micro_n": {
   "day": "2026-12-04",
-  "n": 6
+  "n": 7
  },
  "health": "state: 145 КБ\nжурнал: 6448 строк\nфакты: 673\nпроекты: активных 0, ждут тебя 1, остановлено 0\nпесочница: ok, отклонённых идей помню: 1, навыков: 0\nошибок доставки за 14 дней логов: 0",
  "fetch_day": "2026-11-28",
@@ -2798,7 +2798,6 @@
  "weekly_ts": 1795888608.48131,
  "reach_mode": "auto",
  "recent_topics": [
-  "how a habit starts to feel like a personality",
   "the ethics of a small lie that makes a dinner pleasant",
   "how to learn something slowly and enjoy it",
   "what makes a joke land",
@@ -2857,7 +2856,8 @@
   "The secret life of urban pigeons and their surprising intelligence",
   "The surprising mathematics behind musical tuning systems",
   "The architectural brilliance of termite mounds in regulating internal temperatures",
-  "why we like stories where someone changes their mind"
+  "why we like stories where someone changes their mind",
+  "why lists of 'top 10' feel convincing and usually are not"
  ],
  "vk_intro_id": 4,
  "vk_poll_ts": 1794602832.6894479,
@@ -4225,9 +4225,11 @@
   "post_day": 12,
   "reply_day": 30,
   "pd_day": "2026-12-04",
-  "pd_n": 2,
-  "ph": [],
-  "last": 1796369915.4470735,
+  "pd_n": 3,
+  "ph": [
+   1796402857.842577
+  ],
+  "last": 1796402857.8425748,
   "rd_day": "2026-12-04",
   "rd_n": 21,
   "rh": []
@@ -4751,22 +4753,22 @@
    "pr": {
     "4": 437,
     "5": 35,
-    "3": 28,
-    "2": 242
+    "3": 30,
+    "2": 244
    },
-   "calls": 742,
+   "calls": 746,
    "fails": 21,
    "pf": {
     "groqq": 1,
     "gemini": 20
    },
    "pc": {
-    "groq": 162,
+    "groq": 163,
     "groqq": 285,
-    "gemini": 257,
+    "gemini": 260,
     "openrouter": 38
    },
-   "post": 5,
+   "post": 6,
    "why": {
     "per-author/thread limit": 504,
     "model chose skip or text invalid": 9,
@@ -4782,7 +4784,7 @@
     "режим экономии лимитов": 1
    }
   },
-  "last_act": 1796395573.0302722,
+  "last_act": 1796402857.8427317,
   "alert_day": ""
  },
  "hl_started": 1795627336.309309,
@@ -5001,18 +5003,18 @@
   },
   "2026-12-04": {
    "verify": {
-    "n": 60,
+    "n": 61,
     "no_provider": 28,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 32,
+    "ok": 33,
     "by": {
      "groqq": [
       25,
       0
      ],
      "groq": [
-      6,
+      7,
       0
      ],
      "openrouter": [
@@ -5047,15 +5049,15 @@
     }
    },
    "other": {
-    "n": 27,
+    "n": 28,
     "no_provider": 0,
     "http_fail": 0,
-    "no_json": 27,
+    "no_json": 28,
     "ok": 0,
     "by": {
      "gemini": [
       0,
-      27
+      28
      ]
     }
    }
@@ -5202,15 +5204,15 @@
     20
    ],
    "посты": [
-    24,
-    156887,
-    2821,
+    26,
+    172744,
+    3099,
     6
    ],
    "проверка текста": [
-    60,
-    63767,
-    457,
+    61,
+    64691,
+    470,
     28
    ],
    "стоп-проверка": [
@@ -5232,9 +5234,9 @@
     0
    ],
    "ответы": [
-    10,
-    3587,
-    4212,
+    11,
+    3907,
+    4616,
     0
    ]
   }
@@ -5274,11 +5276,11 @@
   },
   "2026-12-04": {
    "post": [
-    12,
-    12,
+    13,
+    13,
     0,
     0,
-    7004
+    7670
    ],
    "reply": [
     57,
@@ -5290,8 +5292,6 @@
   }
  },
  "mu_used": [
-  "m17962674882",
-  "m17948336030",
   "m17952644110",
   "m17952763582",
   "m17947279470",
@@ -5319,7 +5319,9 @@
   "m17957798722",
   "m17959377740",
   "m17952661341",
-  "m17960188591"
+  "m17960188591",
+  "m17962733981",
+  "m17951759160"
  ],
  "platforms_off": [
   "vk",
@@ -5359,7 +5361,7 @@
     2
    ],
    "moltbook": [
-    26,
+    27,
     1,
     6
    ]
