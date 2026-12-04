@@ -141,6 +141,8 @@ def body_text():
          "- чутьё: %s" % (gut_line() if "gut_line" in globals() else "нет данных"),
          "- память: ходов %d, без памяти %d; привычек %d, целей %d" % (sum(r[0] for r in mu.values()), sum(r[3] for r in mu.values()), len(_skill_files()), len(ST.get("goals", []))),
          "- дворник: %s, тихая уборка: %s, стройка: %s" % (ST.get("janitor_day", "?"), ST.get("tidy_day", "?"), "в своём репозитории" if ST.get("lab_repo_on") else "пока в памяти")]
+    try: L += cx_lines()
+    except Exception: pass
     W = body_warns(); L.append("Тревоги: " + ("; ".join(W) if W else "нет"))
     return "\n".join(L)
 # ---- world map ----
@@ -186,7 +188,7 @@ def _loop_tick():
     except Exception as ex: print("body warn failed:", type(ex).__name__, flush=True)
     try:
         last = ST.get("distill_day")
-        if (not last or (datetime.date.fromisoformat(today) - datetime.date.fromisoformat(last)).days >= 7) and not econ_mode():
+        if (not last or (datetime.date.fromisoformat(today) - datetime.date.fromisoformat(last)).days >= 7) and not econ_mode() and not cx_friday_night():      # commandment V: no self-change on a Friday evening
             ST["distill_day"] = today; r1 = loop_distill(); r2 = loop_distill_code(); log("habits_learned", social=r1, code=r2)
     except Exception as ex: print("distill failed:", type(ex).__name__, flush=True)
 _sm_map_raw = self_map

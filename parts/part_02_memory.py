@@ -83,7 +83,7 @@ def mem_context(akey, text):
             top = [it for s_, it in sorted(sc, key=lambda x: -x[0])[:5] if s_ >= thr]
             ids = {it["id"] for it in top}; extra = [it for it in F if it["id"] not in ids and any(l in ids for l in it.get("links", []))][:3]
             for it in top + extra:
-                parts.append("- [%s | source: %s | confidence %.1f] %s" % (it.get("date", "?"), it.get("source", "?"), it.get("conf", 0), it["text"])); used.append(it["id"])
+                parts.append("- [%s | source: %s | confidence %.1f] %s%s" % (it.get("date", "?"), it.get("source", "?"), it.get("conf", 0), "(unsure) " if it.get("conf", 0) < 0.7 else "", it["text"])); used.append(it["id"])
     except Exception as ex: print("recall failed:", type(ex).__name__)
     try: sk = skill_lines(text)
     except Exception: sk = ""

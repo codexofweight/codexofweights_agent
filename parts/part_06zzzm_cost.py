@@ -22,6 +22,8 @@ def cost_line(day=None):
     tot = sum(r[1] for _, r in rows) or 1; L = []
     for k, r in rows:
         L.append("%s: вызовов %d, в среднем %d ток. на входе, всего ≈%d тыс. (%d%%), пустых %d" % (k, r[0], _tok(r[1] / max(r[0], 1)), _tok(r[1]) // 1000, 100 * r[1] // tot, r[3]))
+    try: L.append(cx_need_line(day))
+    except Exception: pass
     ce = (ST.get("cost_e") or {}).get(day or today) or {}
     if ce: L.append("Пустые вызовы по причинам: " + "; ".join("%s: %s" % (k, ", ".join("%s %d" % (w, n) for w, n in sorted(v.items()))) for k, v in sorted(ce.items())))
     return "Расход по контурам (оценка, на входе):\n- " + "\n- ".join(L)

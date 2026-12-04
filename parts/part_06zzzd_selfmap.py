@@ -56,6 +56,9 @@ def respond(au, handle, their, thread, uid, send, mode="reply"):
     tk = gut_begin(uid, thread, mode, their)
     if tk == "skip": return None
     if mode == "comment" and len(their.strip()) < cfg("comment_min_chars"): log("skip", why="post too short to comment on", uri=uid); return None      # no model call for a one-liner
+    try: cx_forget_ask(au, their); w_ = cx_weigh(mode, their, handle, uid)      # the Codex in the code: scales, knock, forget me (part_06zzzq_codex)
+    except Exception: w_ = None
+    if w_: log("skip", why=w_, uri=uid); return None
     oc_begin(thread, mode); before = ST.get("replies_today", 0); ch0 = comment_digest_on(mode)
     try: r = gut_end(uid, _rs_before_sm(au, handle, their, thread, uid, send, mode), tk)
     finally: comment_digest_off(ch0)

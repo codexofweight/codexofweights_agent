@@ -98,6 +98,7 @@ def _lab_tick():
     h = now().strftime("%Y%m%d%H")
     if ST.get("lab_try") == h: return
     ST["lab_try"] = h
+    if cx_friday_night(): return      # commandment V
     try:
         r = lab_migrate()
         if r not in ("off",): print("lab migrate:", r, flush=True)
