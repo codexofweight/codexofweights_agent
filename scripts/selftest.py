@@ -662,7 +662,7 @@ def run(g):
             if v_ is not None: g["ST"][k_] = v_
     # 14s: audit fixes: a floor for short creative drafts, empties by cause, inbound that matches nothing
     sv3_ = g["_llm_before_fail"]; seen3_ = []; old_c3 = g["ST"].pop("cost_e", None)
-    g["_llm_before_fail"] = lambda system, user, *a, **k: (seen3_.append(k.get("maxtok")), ("", "gemini:x"))[1]
+    g["_llm_before_fail"] = lambda system, user, *a, **k: (seen3_.append(k.get("maxtok")), ("", None))[1]
     try:
         g["llm"]("sys", "u", temp=0.9, maxtok=200); g["llm"]("sys", "u", temp=0.9, maxtok=900)
         check("short creative drafts get at least 400 tokens, longer ones are left alone", seen3_ == [400, 900], seen3_)
@@ -673,4 +673,20 @@ def run(g):
     finally:
         g["_llm_before_fail"] = sv3_; g["ST"].pop("cost_e", None); g["ST"].pop("oc_miss", None)
         if old_c3 is not None: g["ST"]["cost_e"] = old_c3
+    # 14t: guards run at priority 2; an empty text from a provider is asked once more from another one
+    sv4_ = g["_llm_before_guard"]; calls4_ = []; pr4_ = g["PRIO"][0]; g["PRIO"][0] = 4
+    def fake4_(system, user, *a, **k):
+        calls4_.append((g["PRIO"][0], tuple(k.get("exclude", ())), k.get("temp")))
+        return ("", "groq:m") if not k.get("exclude") else ("ok", "openrouter:m")
+    g["_llm_before_guard"] = fake4_
+    try:
+        r4_ = g["llm"]("s", "u", temp=0)
+        check("a guard call runs at priority 2 and the priority is restored", calls4_[0][0] == 2 and g["PRIO"][0] == 4, calls4_)
+        check("an empty text is asked once more, the empty provider excluded", r4_[0] == "ok" and len(calls4_) == 2 and calls4_[1][1] == ("groq",), calls4_)
+        calls4_.clear(); g["llm"]("s", "u", temp=0.9)
+        check("a draft keeps its priority", calls4_[0][0] == 4, calls4_)
+        g["_llm_before_guard"] = lambda system, user, *a, **k: (calls4_.append(1), ("", None))[1]; calls4_.clear(); g["llm"]("s", "u", temp=0)
+        check("nobody answered: no second try", len(calls4_) == 1, calls4_)
+    finally:
+        g["_llm_before_guard"] = sv4_; g["PRIO"][0] = pr4_
     return bad
