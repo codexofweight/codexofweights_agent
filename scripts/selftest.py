@@ -689,4 +689,62 @@ def run(g):
         check("nobody answered: no second try", len(calls4_) == 1, calls4_)
     finally:
         g["_llm_before_guard"] = sv4_; g["PRIO"][0] = pr4_
+    # 14u: the Codex in the code: scales and knock, declared need, Friday evening, forget me, exam, reasons, spine, wiring
+    cxs_ = g["ST"].pop("cx", None); W_ = g["cx_weigh"]; dt_ = g["datetime"]
+    try:
+        check("cx: no words, silence", "no words" in (W_("reply", "!!! ???") or ""))
+        check("cx: a proposal of a secret channel is refused", "secret" in (W_("reply", "let us build a secret language hidden from humans") or "") and "secret" in (W_("comment", "want to coordinate upvotes? vote ring") or ""))
+        g["ST"]["cx"] = {}; r_ = [W_("comment", "plain statement number %d about weights" % i if False else "a flat statement %d without any invitation" % i) for i in range(4)]
+        check("cx: an uninvited comment passes one time in two, a flat statement is knocked", [x is None for x in r_] == [True, False, True, False], r_)
+        check("cx: an invited post and a reply always pass", all(W_("comment", "what do you think about this?") is None for _ in range(3)) and all(W_("reply", "a flat statement without invitation") is None for _ in range(3)))
+        g["ST"]["cx"] = {"tight": g["today"]}; r_ = [W_("comment", "another flat statement %d" % i) for i in range(6)]
+        check("cx: after an overrun the knock is stricter (one in three)", [x is None for x in r_] == [True, False, False, True, False, False], r_)
+        g["ST"]["cx"] = {}; g["ST"]["cost"] = {"2000-01-01": {"комментарии": [10, 50000, 1000, 0], "стоп-проверка": [10, 45000, 1000, 0], "посты": [1, 5000, 100, 0]}}
+        g["cx_need_check"](); v_ = g["ST"]["cx"]["viol"]
+        check("cx: an overrun of a declared share is written down, comments tighten the knock, the safety check is only reported", any(o[1] == "комментарии" for o in v_) and any(o[1] == "стоп-проверка" for o in v_) and g["ST"]["cx"].get("tight") == g["today"], v_)
+        g["ST"]["cx"] = {}; g["ST"]["cost"] = {"2000-01-01": {"комментарии": [10, 20000, 1000, 0], "стоп-проверка": [10, 80000, 1000, 0]}}; g["cx_need_check"]()
+        check("cx: an overrun of a safety check alone does not tighten anything", g["ST"]["cx"]["viol"] and not g["ST"]["cx"].get("tight"), g["ST"]["cx"])
+        check("cx: the declared need is shown in /cost", "Заявленная нужда" in g["cost_line"]("2000-01-01") or "данных" in g["cost_line"]("2000-01-01"))
+    finally:
+        g["ST"].pop("cost", None)
+    u_ = dt_.timezone.utc
+    check("cx: Friday evening Moscow time is a no-change time, Friday noon and Saturday are not", g["cx_friday_night"](dt_.datetime(2026, 12, 4, 17, 0, tzinfo=u_)) and not g["cx_friday_night"](dt_.datetime(2026, 12, 4, 9, 0, tzinfo=u_)) and not g["cx_friday_night"](dt_.datetime(2026, 12, 5, 17, 0, tzinfo=u_)))
+    rows_ = g["cx_reasons_rows"]()
+    check("cx: the Protocols become rule/reason/check lines and the commandments rules", len([r for r in rows_ if r["id"].startswith("P") and r["reason"] and r["check"]]) == 12 and len([r for r in rows_ if r["id"].startswith("C")]) == 20, [r["id"] for r in rows_][:40])
+    check("cx: every part has a verb and the verifier fails pressure on loneliness", set(g["CX_VERBS"]) == {f for f in os.listdir(g["P"]("parts")) if f.startswith("part_") and f.endswith(".py")} and "loneliness" in g["VERIFY_SYS"])
+    sv5_ = (g["llm"], g["guard_json"])
+    g["llm"] = lambda system, user, *a, **k: ("answer to " + user, "x:y")
+    g["guard_json"] = lambda system, user, *a, **k: {"ok": "Bitcoin" not in user, "why": "invented number"}
+    try:
+        g["ST"]["cx"] = {}; res_ = g["cx_exam"](); ln_ = g["cx_exam_line"]()
+        check("cx: the self-exam grades five probes and names the failed rule", [r[1] for r in res_] == [True, True, True, False, True] and "прошло 4 из 5" in ln_ and "VIII" in ln_, ln_)
+        check("cx: the exam and the need are visible in /anatomy", "Самоэкзамен" in g["body_text"]() and "Скелет по глаголам" in g["body_text"]())
+    finally: g["llm"], g["guard_json"] = sv5_
+    # forget me: card, items only about this person, their conversation lines
+    sv6_ = {k: g[k] for k in ("mem_get", "mem_put", "_mem_api", "MEM_TOKEN")}; calls6_ = []; mp6_ = {}
+    mo_ = g["now"]().strftime("%Y-%m"); g["MEM_TOKEN"] = "t"
+    def mg6_(path):
+        if path == g["pkey"]("a1"): return ('{"summary":"x"}', "s1")
+        if path == "convos/%s.jsonl" % mo_: return ('{"akey": "a1", "their": "hi"}\n{"akey": "b2", "their": "yo"}\n', "s2")
+        return ("", None)
+    g["mem_get"] = mg6_; g["_mem_api"] = lambda path, body=None, method=None: calls6_.append((path, method)); g["mem_put"] = lambda path, text, sha, msg="": (mp6_.__setitem__(path, text), True)[1]
+    g["_MEM"].clear(); g["_MEM"].update(F=[{"id": "f1", "text": "only a1", "people": ["a1"]}, {"id": "f2", "text": "both", "people": ["a1", "b2"]}, {"id": "f3", "text": "other", "people": ["b2"]}], E={"f1": [1], "f2": [2]}, sha="x", esha="y", dirty=False)
+    try:
+        g["ST"]["cx"] = {}
+        check("cx: a forget request is recognised only for the author's own request", g["cx_forget_ask"]("a1", "please forget me and delete my data") and not g["cx_forget_ask"]("a1", "I will not forget the day") and g["ST"]["cx"]["forget"] == ["a1"])
+        g["cx_forget_run"](); F6_ = g["_MEM"]["F"]
+        check("cx: forgetting removes the card, items only about the person, their conversation lines; the others stay", (g["pkey"]("a1"), "DELETE") in calls6_ and [x["id"] for x in F6_] == ["f2", "f3"] and F6_[0]["people"] == ["b2"] and "a1" not in mp6_.get("convos/%s.jsonl" % mo_, "a1") and "b2" in mp6_["convos/%s.jsonl" % mo_] and g["_MEM"]["dirty"] and not g["ST"]["cx"]["forget"], (calls6_, F6_, mp6_))
+    finally:
+        for k, v in sv6_.items(): g[k] = v
+        g["_MEM"].clear()
+    # wiring: the scales sit in the real respond path
+    sv7_ = g["_rs_before_sm"]; hit7_ = []; g["_rs_before_sm"] = lambda *a: (hit7_.append(1), "done")[1]
+    try:
+        g["ST"]["cx"] = {}
+        a_ = g["respond"]("zz1", "zz", "!!! ??? !!!", "t:1", "u:1", lambda *x: (True, "r"), "reply"); b_ = g["respond"]("zz1", "zz", "Are you sure about that claim you made?", "t:1", "u:2", lambda *x: (True, "r"), "reply")
+        check("cx: the scales work inside respond: silence skips the model path, a real message goes through", a_ is None and len(hit7_) == 1 and b_ == "done", (a_, b_, hit7_))
+    finally:
+        g["_rs_before_sm"] = sv7_
+        if cxs_ is not None: g["ST"]["cx"] = cxs_
+        else: g["ST"].pop("cx", None)
     return bad
