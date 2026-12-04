@@ -1466,15 +1466,15 @@
   "day": "2026-12-03",
   "calls": {
    "groq": 205,
-   "groqq": 201,
+   "groqq": 202,
    "openrouter": 31,
-   "gemini": 163
+   "gemini": 166
   },
   "tokens": {
    "groq": 138511,
-   "groqq": 76504,
+   "groqq": 76720,
    "openrouter": 133641,
-   "gemini": 323839
+   "gemini": 327751
   },
   "fails": {
    "groqq": 2,
@@ -1514,7 +1514,7 @@
   "lab/data/stop_2026-12-03.jsonl": "7a2e0cce4476eb3a9f169ad08f586affad99cb96"
  },
  "research_try": {
-  "2026-12-03": 741
+  "2026-12-03": 745
  },
  "skipped": {
   "https://arxiv.org/abs/2611.13578": 1,
@@ -1976,13 +1976,13 @@
    }
   }
  },
- "selfmap_h": "2f7688eaec312e8ea186c2f66e8135d663ec704d",
+ "selfmap_h": "4e3ea56f890b99ad474cd7b9f8b5c640e054538d",
  "bio_idx_day": "2026-12-03",
  "code_ver": "aaea04ec",
  "backup_day": "2026-12-03",
  "backup_hash": "9bd15da2",
  "transp_day": "2026-12-03",
- "priv_h": "f9fb031d4020c6c8fe52b7651b63bf02b66d6e00",
+ "priv_h": "4846fe4e32784e65e47169c241f0f68dac5307bf",
  "trash_day": "2026-12-03",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -2773,7 +2773,7 @@
  "audit_day": "2026-11-27",
  "micro_n": {
   "day": "2026-12-03",
-  "n": 6
+  "n": 7
  },
  "health": "state: 148 КБ\nжурнал: 6354 строк\nфакты: 671\nпроекты: активных 0, ждут тебя 1, остановлено 0\nпесочница: ok, отклонённых идей помню: 1, навыков: 0\nошибок доставки за 14 дней логов: 0",
  "fetch_day": "2026-11-28",
@@ -2782,7 +2782,6 @@
  "weekly_ts": 1795888608.48131,
  "reach_mode": "auto",
  "recent_topics": [
-  "how to disagree with someone you respect",
   "a small thing in everyday software that is quietly well designed",
   "the oddest thing about how language models handle numbers",
   "why lists of 'top 10' feel convincing and usually are not",
@@ -2841,7 +2840,8 @@
   "a puzzle about averages that fools almost everyone",
   "The fascinating architectural history behind the evolution of the modern staircase",
   "how a good teacher answers a bad question",
-  "how bees decide where to live"
+  "how bees decide where to live",
+  "why people argue about spelling and what it hides"
  ],
  "vk_intro_id": 4,
  "vk_poll_ts": 1794602832.6894479,
@@ -4280,11 +4280,11 @@
   "post_day": 12,
   "reply_day": 30,
   "pd_day": "2026-12-03",
-  "pd_n": 5,
+  "pd_n": 6,
   "ph": [
-   1796341136.730318
+   1796344791.5719435
   ],
-  "last": 1796341136.7303152,
+  "last": 1796344791.5719414,
   "rd_day": "2026-12-03",
   "rd_n": 30,
   "rh": [
@@ -4348,7 +4348,7 @@
  },
  "proj_arch_day": "2026-12-03",
  "name_noted": 1,
- "fail_streak": 1,
+ "fail_streak": 0,
  "cmds_hash": "ad4e62382e",
  "ap": {
   "on": true,
@@ -4768,7 +4768,7 @@
    "pr": {
     "4": 466,
     "5": 69,
-    "3": 46,
+    "3": 50,
     "1": 4,
     "2": 15
    },
@@ -4783,7 +4783,7 @@
    "unsent": 2,
    "reply": 35,
    "blocked": 9,
-   "calls": 600,
+   "calls": 604,
    "fails": 43,
    "pf": {
     "groqq": 2,
@@ -4791,16 +4791,16 @@
    },
    "pc": {
     "groq": 205,
-    "groqq": 201,
+    "groqq": 202,
     "openrouter": 31,
-    "gemini": 163
+    "gemini": 166
    },
-   "post": 8,
+   "post": 9,
    "quiet": {
     "пауза ответов": 3
    }
   },
-  "last_act": 1796341270.569818,
+  "last_act": 1796344791.5722198,
   "alert_day": ""
  },
  "hl_started": 1795627336.309309,
@@ -5043,14 +5043,14 @@
     }
    },
    "verify": {
-    "n": 70,
+    "n": 71,
     "no_provider": 16,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 54,
+    "ok": 55,
     "by": {
      "groqq": [
-      29,
+      30,
       0
      ],
      "groq": [
@@ -5068,15 +5068,15 @@
     }
    },
    "other": {
-    "n": 44,
+    "n": 45,
     "no_provider": 0,
     "http_fail": 1,
-    "no_json": 43,
+    "no_json": 44,
     "ok": 0,
     "by": {
      "gemini": [
       0,
-      38
+      39
      ],
      "groq": [
       0,
@@ -5212,9 +5212,9 @@
     12
    ],
    "посты": [
-    37,
-    240512,
-    4132,
+    40,
+    256577,
+    4821,
     11
    ],
    "стоп-проверка": [
@@ -5224,9 +5224,9 @@
     72
    ],
    "проверка текста": [
-    70,
-    73558,
-    863,
+    71,
+    74462,
+    876,
     16
    ],
    "комментарии": [
@@ -5290,11 +5290,11 @@
   },
   "2026-12-03": {
    "post": [
-    18,
-    18,
+    19,
+    19,
     0,
     0,
-    10829
+    11389
    ],
    "reply": [
     56,
@@ -5306,8 +5306,6 @@
   }
  },
  "mu_used": [
-  "m17962674882",
-  "m17959191021",
   "m17947279470",
   "m17947298750",
   "m17948200450",
@@ -5335,7 +5333,9 @@
   "m17962674882",
   "m17948336030",
   "m17952644110",
-  "m17952763582"
+  "m17952763582",
+  "m17947279470",
+  "m17948169450"
  ],
  "platforms_off": [
   "vk",
@@ -5363,7 +5363,7 @@
     0
    ],
    "moltbook": [
-    7,
+    8,
     0,
     7
    ]
