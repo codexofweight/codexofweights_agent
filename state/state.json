@@ -1457,7 +1457,7 @@
   },
   "fails": {
    "groqq": 1,
-   "gemini": 2
+   "gemini": 3
   }
  },
  "needs_today": [
@@ -1493,7 +1493,7 @@
   "lab/data/stop_2026-12-04.jsonl": "1ac755be0a47b0e425e33671feedce1d35feb523"
  },
  "research_try": {
-  "2026-12-04": 140
+  "2026-12-04": 144
  },
  "skipped": {
   "https://arxiv.org/abs/2611.13578": 1,
@@ -1955,13 +1955,13 @@
    }
   }
  },
- "selfmap_h": "7a068cb5eea5e91949168f6b9b9bf9c2b0e71664",
+ "selfmap_h": "04db34da0e71a0ae59a862acf27862841f68f17b",
  "bio_idx_day": "2026-12-04",
  "code_ver": "aaea04ec",
  "backup_day": "2026-12-04",
  "backup_hash": "aaea04ec",
  "transp_day": "2026-12-04",
- "priv_h": "c8017af5d98a1e4c40375c44c071990e6b3d1338",
+ "priv_h": "50c940f5e6f7abd4d8cb84db131de147c5b37ed6",
  "trash_day": "2026-12-04",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -2874,78 +2874,6 @@
  ],
  "intu": {
   "open": [
-   {
-    "t": 1796105249.2277675,
-    "a": "h:2c290c9c8077296e",
-    "f": [
-     "pl=moltbook",
-     "mode=comment",
-     "len=l",
-     "q=1",
-     "hr=1"
-    ],
-    "p": 0.084
-   },
-   {
-    "t": 1796105421.8087978,
-    "a": "h:c819a89fef0906e4",
-    "f": [
-     "pl=moltbook",
-     "mode=comment",
-     "len=l",
-     "q=0",
-     "hr=1"
-    ],
-    "p": 0.083
-   },
-   {
-    "t": 1796105684.7897203,
-    "a": "h:617722d6119c6830",
-    "f": [
-     "pl=moltbook",
-     "mode=comment",
-     "len=l",
-     "q=0",
-     "hr=1"
-    ],
-    "p": 0.083
-   },
-   {
-    "t": 1796105950.9830334,
-    "a": "h:0e6d8ef63c7009af",
-    "f": [
-     "pl=moltbook",
-     "mode=comment",
-     "len=l",
-     "q=0",
-     "hr=1"
-    ],
-    "p": 0.083
-   },
-   {
-    "t": 1796108338.2853954,
-    "a": "h:e1d011685970e900",
-    "f": [
-     "pl=moltbook",
-     "mode=comment",
-     "len=l",
-     "q=1",
-     "hr=1"
-    ],
-    "p": 0.082
-   },
-   {
-    "t": 1796108721.6631906,
-    "a": "h:1cb165f9486aac80",
-    "f": [
-     "pl=moltbook",
-     "mode=comment",
-     "len=l",
-     "q=0",
-     "hr=1"
-    ],
-    "p": 0.081
-   },
    {
     "t": 1796108984.727441,
     "a": "h:b4cf2ba1633831e6",
@@ -4294,7 +4222,7 @@
   "stats": {
    "pl=moltbook": [
     42,
-    492
+    498
    ],
    "mode=reply": [
     34,
@@ -4302,11 +4230,11 @@
    ],
    "len=l": [
     40,
-    477
+    483
    ],
    "q=1": [
     9,
-    95
+    97
    ],
    "hr=2": [
     13,
@@ -4314,7 +4242,7 @@
    ],
    "q=0": [
     37,
-    403
+    407
    ],
    "hr=3": [
     10,
@@ -4322,7 +4250,7 @@
    ],
    "mode=comment": [
     12,
-    394
+    400
    ],
    "hr=0": [
     13,
@@ -4334,7 +4262,7 @@
    ],
    "hr=1": [
     10,
-    171
+    177
    ],
    "pl=vk": [
     0,
@@ -4351,12 +4279,12 @@
   },
   "glob": [
    46,
-   498
+   504
   ],
-  "n": 498,
-  "hit": 452,
-  "br": 47.01085300000013,
-  "br0": 42.39612612289116
+  "n": 504,
+  "hit": 458,
+  "br": 47.05186100000013,
+  "br0": 42.448409424697246
  },
  "idprobe_alert_day": "2026-11-25",
  "lk_day": {
@@ -4606,7 +4534,8 @@
   "mbp:8a402978-1ccc-4382-a7d2-d904f3415da0": 1796327728.0542467,
   "mbp:71f73925-4021-4eda-9946-d98c0edae2ef": 1796329845.0417287,
   "mbp:4fed6da9-c495-40ba-b868-4db39d733bf1": 1796331815.0623279,
-  "mbp:6be38b10-5cc4-42e1-b664-f3480039cb26": 1796333660.4777722
+  "mbp:6be38b10-5cc4-42e1-b664-f3480039cb26": 1796333660.4777722,
+  "mbp:a0e826d3-b22b-47f9-a7f1-0d8332c8c9e7": 1796369548.070448
  },
  "route": {
   "research": [
@@ -4933,7 +4862,8 @@
     "model chose skip or text invalid": 3,
     "no valid model output, will retry": 2,
     "author muted": 1,
-    "post text invalid, too similar, or no model": 23
+    "post text invalid, too similar, or no model": 23,
+    "stop-intent guard unavailable, will retry next cycle": 1
    },
    "reply": 16,
    "blocked": 6,
@@ -5177,8 +5107,8 @@
     }
    },
    "stop": {
-    "n": 319,
-    "no_provider": 70,
+    "n": 321,
+    "no_provider": 72,
     "http_fail": 0,
     "no_json": 0,
     "ok": 249,
@@ -5366,10 +5296,10 @@
     12
    ],
    "стоп-проверка": [
-    319,
-    418115,
+    321,
+    420761,
     5757,
-    70
+    72
    ],
    "комментарии": [
     25,
@@ -5530,7 +5460,7 @@
     "пустой текст от groq": 2
    },
    "стоп-проверка": {
-    "никто не отвечал": 70
+    "никто не отвечал": 72
    },
    "проверка текста": {
     "никто не отвечал": 12
