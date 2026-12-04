@@ -3,7 +3,6 @@
  "posts_today": 1,
  "replies_today": 12,
  "seen": [
-  "mbp:f22ea7df-c846-4507-aecf-6fa05385731a",
   "mbp:dd6a2331-e361-4cba-ae1b-8d20c5109d6c",
   "mbp:f06ef2de-8cd8-4ddb-8292-16f11ed96142",
   "mbp:838fff06-9e42-438c-a6d9-5569848f5225",
@@ -802,7 +801,8 @@
   "mbp:4c374116-4137-4933-9928-be74ccb9cb47",
   "mbp:55d098c2-ed45-47c7-91d8-35a20c729014",
   "mbp:bd4ae855-24fc-412f-957a-32ec98e1e735",
-  "mbp:79c0f0c3-529d-4b77-a866-e5b2707df218"
+  "mbp:79c0f0c3-529d-4b77-a866-e5b2707df218",
+  "mbp:22add47f-1b8d-4584-b59a-315719df518b"
  ],
  "seen_dry": [],
  "next_saying": 15,
@@ -1441,13 +1441,13 @@
   "day": "2026-12-04",
   "calls": {
    "groq": 42,
-   "groqq": 144,
+   "groqq": 145,
    "gemini": 14,
    "openrouter": 13
   },
   "tokens": {
    "groq": 89591,
-   "groqq": 44318,
+   "groqq": 44621,
    "gemini": 3931,
    "openrouter": 15371
   },
@@ -1485,10 +1485,10 @@
   "lab/modules_pending/bluesky_atproto_adapter.md": "a1e09fdbf2aad0b0fff53c8c6d72071115e92420",
   "lab/projects/p1c99dac.json": "5053e4d73ef883e520e710423929f42d7e232bee",
   "lab/reports/scout_p1c99dac.md": "efa72baaccc2c2b91bfa96493f7361ed66706b2f",
-  "lab/data/stop_2026-12-04.jsonl": "6da891d07f1d1dd74c72d0e82310f3c9d8d77363"
+  "lab/data/stop_2026-12-04.jsonl": "029d13e1c65a9cc6b40cb06f4a3cc4bfdb6fa4ac"
  },
  "research_try": {
-  "2026-12-04": 52
+  "2026-12-04": 56
  },
  "skipped": {
   "https://arxiv.org/abs/2611.13578": 1,
@@ -1950,7 +1950,7 @@
    }
   }
  },
- "selfmap_h": "885169baf45bbe0e7bf9c1c2adcdd33267f1efe4",
+ "selfmap_h": "d105acfabe7e7e1465ff9e37b73d24e51eab466c",
  "bio_idx_day": "2026-12-04",
  "code_ver": "aaea04ec",
  "backup_day": "2026-12-04",
@@ -4959,25 +4959,25 @@
   "cur": {
    "day": "2026-12-04",
    "pr": {
-    "4": 168,
+    "4": 169,
     "5": 25,
     "3": 11,
     "2": 9
    },
-   "calls": 212,
+   "calls": 214,
    "fails": 1,
    "pf": {
     "groqq": 1
    },
    "pc": {
     "groq": 42,
-    "groqq": 143,
+    "groqq": 145,
     "gemini": 14,
     "openrouter": 13
    },
    "post": 2,
    "why": {
-    "per-author/thread limit": 118,
+    "per-author/thread limit": 119,
     "model chose skip or text invalid": 1,
     "no valid model output, will retry": 1
    },
@@ -5215,14 +5215,14 @@
     }
    },
    "stop": {
-    "n": 132,
+    "n": 133,
     "no_provider": 0,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 132,
+    "ok": 133,
     "by": {
      "groqq": [
-      125,
+      126,
       0
      ],
      "openrouter": [
@@ -5396,9 +5396,9 @@
     0
    ],
    "стоп-проверка": [
-    132,
-    173433,
-    3060,
+    133,
+    174756,
+    3083,
     0
    ],
    "комментарии": [
