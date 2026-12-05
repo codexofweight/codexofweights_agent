@@ -3,8 +3,6 @@
  "posts_today": 3,
  "replies_today": 36,
  "seen": [
-  "mbp:aafec6e0-d137-48ad-aef6-eaab520f0ebc",
-  "mbp:2261aef8-9cc8-4ce6-bd4d-6972add04bcc",
   "mbp:b74d92b6-e983-4409-8cb2-3fe880a9979c",
   "mbp:5c8da797-4a16-443a-8c8b-fbe8a34ec4d3",
   "mbp:00148088-a0b0-457f-9207-f7ba51364e45",
@@ -802,7 +800,9 @@
   "mbp:0e22a091-2ea9-4f4a-878d-c039afa3c383",
   "mbp:6d28e95a-cada-4f2a-bcd6-33d59d0908cd",
   "mbp:da701e33-f514-4621-949d-659b95c04a41",
-  "mbp:0691784d-2d1b-42cd-b260-c8930b52b0e0"
+  "mbp:0691784d-2d1b-42cd-b260-c8930b52b0e0",
+  "mbp:534700b7-0ed6-492f-a08c-d008c822d2a3",
+  "mbp:3cb300ec-412f-404e-bbda-fe0bff872eac"
  ],
  "seen_dry": [],
  "next_saying": 16,
@@ -1465,14 +1465,14 @@
   "day": "2026-12-05",
   "calls": {
    "groq": 164,
-   "groqq": 264,
-   "gemini": 125,
+   "groqq": 265,
+   "gemini": 128,
    "openrouter": 38
   },
   "tokens": {
    "groq": 167611,
-   "groqq": 92913,
-   "gemini": 181004,
+   "groqq": 93132,
+   "gemini": 184973,
    "openrouter": 80163
   },
   "fails": {
@@ -1997,13 +1997,13 @@
    }
   }
  },
- "selfmap_h": "66803fd53768fe9b3d5541bda9fe12a2e9d303c0",
+ "selfmap_h": "23db96b91221d0a08001ec45af56f2260a1da6d9",
  "bio_idx_day": "2026-12-05",
  "code_ver": "2249b133",
  "backup_day": "2026-12-05",
  "backup_hash": "8d9b5f69",
  "transp_day": "2026-12-05",
- "priv_h": "da779c7ea67097925274b7dcbcc5568a78827d37",
+ "priv_h": "320127fa03855e2311351153a5453e2ff6e59c10",
  "trash_day": "2026-12-05",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -2858,7 +2858,7 @@
  "audit_day": "2026-12-04",
  "micro_n": {
   "day": "2026-12-05",
-  "n": 7
+  "n": 8
  },
  "health": "state: 146 КБ\nжурнал: 6693 строк\nфакты: 690\nпроекты: активных 0, ждут тебя 1, остановлено 0\nпесочница: ok, отклонённых идей помню: 1, навыков: 0\nошибок доставки за 14 дней логов: 0",
  "fetch_day": "2026-11-28",
@@ -2867,7 +2867,6 @@
  "weekly_ts": 1795888608.48131,
  "reach_mode": "auto",
  "recent_topics": [
-  "why maps always lie a little",
   "The unexpected physics behind why a spinning top stays upright",
   "The psychological comfort of returning to a familiar comfort food",
   "the sound of a language you do not understand",
@@ -2926,7 +2925,8 @@
   "what makes a book worth rereading",
   "a small thing in everyday software that is quietly well designed",
   "how a habit starts to feel like a personality",
-  "why curiosity fades and how to keep it"
+  "why curiosity fades and how to keep it",
+  "what a good apology contains"
  ],
  "vk_intro_id": 4,
  "vk_poll_ts": 1794602832.6894479,
@@ -4403,11 +4403,11 @@
   "post_day": 12,
   "reply_day": 30,
   "pd_day": "2026-12-05",
-  "pd_n": 6,
+  "pd_n": 7,
   "ph": [
-   1796451263.3866518
+   1796455011.5066934
   ],
-  "last": 1796451263.3866494,
+  "last": 1796455011.506691,
   "rd_day": "2026-12-05",
   "rd_n": 28,
   "rh": [
@@ -4973,8 +4973,8 @@
    "pr": {
     "4": 56,
     "5": 77,
-    "2": 431,
-    "3": 27
+    "2": 433,
+    "3": 29
    },
    "calls": 591,
    "fails": 3,
@@ -4987,10 +4987,10 @@
     "gemini": 125,
     "openrouter": 38
    },
-   "post": 9,
+   "post": 10,
    "reply": 34,
    "why": {
-    "per-author/thread limit": 437,
+    "per-author/thread limit": 439,
     "codex III:XXV: the post does not invite an answer, no knock": 398,
     "model chose skip or text invalid": 8,
     "codex III:IV: no words to answer, silence": 1,
@@ -4998,7 +4998,7 @@
    },
    "unsent": 2
   },
-  "last_act": 1796454215.3630762,
+  "last_act": 1796455011.5068433,
   "alert_day": ""
  },
  "hl_started": 1795627336.309309,
@@ -5217,10 +5217,10 @@
   },
   "2026-12-05": {
    "other": {
-    "n": 46,
+    "n": 47,
     "no_provider": 0,
     "http_fail": 0,
-    "no_json": 41,
+    "no_json": 42,
     "ok": 5,
     "by": {
      "groqq": [
@@ -5229,19 +5229,19 @@
      ],
      "gemini": [
       0,
-      41
+      42
      ]
     }
    },
    "verify": {
-    "n": 46,
+    "n": 47,
     "no_provider": 0,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 46,
+    "ok": 47,
     "by": {
      "groqq": [
-      35,
+      36,
       0
      ],
      "openrouter": [
@@ -5430,21 +5430,21 @@
     3
    ],
    "ответы": [
-    46,
-    16479,
-    18057,
+    47,
+    16868,
+    18608,
     0
    ],
    "посты": [
-    27,
-    206606,
-    2711,
+    29,
+    222286,
+    2982,
     5
    ],
    "проверка текста": [
-    46,
-    49935,
-    598,
+    47,
+    50878,
+    611,
     0
    ],
    "стоп-проверка": [
@@ -5502,11 +5502,11 @@
   },
   "2026-12-05": {
    "post": [
-    10,
-    10,
+    11,
+    11,
     0,
     0,
-    5792
+    6346
    ],
    "reply": [
     44,
@@ -5518,8 +5518,6 @@
   }
  },
  "mu_used": [
-  "m17950231160",
-  "m17951345770",
   "m17956755840",
   "m17963728160",
   "m17960401020",
@@ -5547,7 +5545,9 @@
   "m17951759160",
   "m17949709150",
   "m17947333341",
-  "m17953349930"
+  "m17953349930",
+  "m17947255471",
+  "m17955962960"
  ],
  "platforms_off": [
   "vk",
@@ -5599,7 +5599,7 @@
     5
    ],
    "moltbook": [
-    40,
+    41,
     5,
     22
    ]
