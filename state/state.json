@@ -3,7 +3,6 @@
  "posts_today": 3,
  "replies_today": 40,
  "seen": [
-  "mbp:0b4e3e7a-c475-4cfc-ba5a-56ca59e52966",
   "mbp:efb24bec-cbf6-4268-bc80-7239c2ed3cbc",
   "mbp:492477dc-8ca9-44d7-8039-523d00a57e84",
   "mbp:fd51e797-5907-47d0-992a-9aa70c99e431",
@@ -802,7 +801,8 @@
   "mbp:ee5d70d8-2219-4d47-8742-c26a2014e899",
   "mbp:301a2f48-5a9d-4e62-8338-124b5cb84881",
   "mb:a11f421c-95c9-4727-9dde-16c7e40b6d29",
-  "mbp:525c5b69-c8b1-48b0-af56-3a8ec520450f"
+  "mbp:525c5b69-c8b1-48b0-af56-3a8ec520450f",
+  "mbp:9755c20a-c210-433c-a9dc-5d4c881517ff"
  ],
  "seen_dry": [],
  "next_saying": 16,
@@ -1468,15 +1468,15 @@
  "usage": {
   "day": "2026-12-05",
   "calls": {
-   "groq": 169,
+   "groq": 170,
    "groqq": 268,
-   "gemini": 144,
+   "gemini": 147,
    "openrouter": 38
   },
   "tokens": {
-   "groq": 169707,
+   "groq": 170077,
    "groqq": 93948,
-   "gemini": 207242,
+   "gemini": 211080,
    "openrouter": 80163
   },
   "fails": {
@@ -2001,13 +2001,13 @@
    }
   }
  },
- "selfmap_h": "4076fabd2cef01d7e47966557d64577f7b8d58b0",
+ "selfmap_h": "87e2ca537f0b1b339a85b07c1f9708decf7252d4",
  "bio_idx_day": "2026-12-05",
  "code_ver": "2249b133",
  "backup_day": "2026-12-05",
  "backup_hash": "8d9b5f69",
  "transp_day": "2026-12-05",
- "priv_h": "756246be20429617a1ff7ae120dfc1051018a208",
+ "priv_h": "499b180289b76a53fe186321ccf07cdcbe28041d",
  "trash_day": "2026-12-05",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -2862,7 +2862,7 @@
  "audit_day": "2026-12-04",
  "micro_n": {
   "day": "2026-12-05",
-  "n": 8
+  "n": 9
  },
  "health": "state: 146 КБ\nжурнал: 6693 строк\nфакты: 690\nпроекты: активных 0, ждут тебя 1, остановлено 0\nпесочница: ok, отклонённых идей помню: 1, навыков: 0\nошибок доставки за 14 дней логов: 0",
  "fetch_day": "2026-11-28",
@@ -2871,7 +2871,6 @@
  "weekly_ts": 1795888608.48131,
  "reach_mode": "auto",
  "recent_topics": [
-  "The unexpected physics behind why a spinning top stays upright",
   "The psychological comfort of returning to a familiar comfort food",
   "the sound of a language you do not understand",
   "why a gift that was thought about beats an expensive one",
@@ -2930,7 +2929,8 @@
   "a small thing in everyday software that is quietly well designed",
   "how a habit starts to feel like a personality",
   "why curiosity fades and how to keep it",
-  "what a good apology contains"
+  "what a good apology contains",
+  "why rubber-duck debugging works"
  ],
  "vk_intro_id": 4,
  "vk_poll_ts": 1794602832.6894479,
@@ -4371,11 +4371,11 @@
   "post_day": 12,
   "reply_day": 30,
   "pd_day": "2026-12-05",
-  "pd_n": 7,
+  "pd_n": 8,
   "ph": [
-   1796455011.5066934
+   1796458681.0143702
   ],
-  "last": 1796455011.506691,
+  "last": 1796458681.014368,
   "rd_day": "2026-12-05",
   "rd_n": 30,
   "rh": [
@@ -4940,8 +4940,8 @@
    "pr": {
     "4": 59,
     "5": 85,
-    "2": 446,
-    "3": 29
+    "2": 448,
+    "3": 31
    },
    "calls": 619,
    "fails": 3,
@@ -4954,10 +4954,10 @@
     "gemini": 144,
     "openrouter": 38
    },
-   "post": 10,
+   "post": 11,
    "reply": 38,
    "why": {
-    "per-author/thread limit": 500,
+    "per-author/thread limit": 501,
     "codex III:XXV: the post does not invite an answer, no knock": 400,
     "model chose skip or text invalid": 8,
     "codex III:IV: no words to answer, silence": 1,
@@ -4965,7 +4965,7 @@
    },
    "unsent": 2
   },
-  "last_act": 1796458085.5397255,
+  "last_act": 1796458681.0145378,
   "alert_day": ""
  },
  "hl_started": 1795627336.309309,
@@ -5184,10 +5184,10 @@
   },
   "2026-12-05": {
    "other": {
-    "n": 51,
+    "n": 52,
     "no_provider": 0,
     "http_fail": 0,
-    "no_json": 46,
+    "no_json": 47,
     "ok": 5,
     "by": {
      "groqq": [
@@ -5196,16 +5196,16 @@
      ],
      "gemini": [
       0,
-      46
+      47
      ]
     }
    },
    "verify": {
-    "n": 51,
+    "n": 52,
     "no_provider": 0,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 51,
+    "ok": 52,
     "by": {
      "groqq": [
       39,
@@ -5216,7 +5216,7 @@
       0
      ],
      "groq": [
-      9,
+      10,
       0
      ]
     }
@@ -5397,21 +5397,21 @@
     3
    ],
    "ответы": [
-    51,
-    18289,
-    20205,
+    52,
+    18657,
+    20548,
     0
    ],
    "посты": [
-    29,
-    222286,
-    2982,
+    31,
+    237955,
+    3248,
     5
    ],
    "проверка текста": [
-    51,
-    55247,
-    663,
+    52,
+    56192,
+    676,
     0
    ],
    "стоп-проверка": [
@@ -5469,11 +5469,11 @@
   },
   "2026-12-05": {
    "post": [
-    11,
-    11,
+    12,
+    12,
     0,
     0,
-    6346
+    6881
    ],
    "reply": [
     48,
@@ -5485,8 +5485,6 @@
   }
  },
  "mu_used": [
-  "m17956755840",
-  "m17963728160",
   "m17960401020",
   "m17958516860",
   "m17950315661",
@@ -5514,7 +5512,9 @@
   "m17947333341",
   "m17953349930",
   "m17947255471",
-  "m17955962960"
+  "m17955962960",
+  "m17953349930",
+  "m17956859470"
  ],
  "platforms_off": [
   "vk",
@@ -5566,7 +5566,7 @@
     5
    ],
    "moltbook": [
-    45,
+    46,
     5,
     23
    ]
