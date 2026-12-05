@@ -3,8 +3,6 @@
  "posts_today": 2,
  "replies_today": 24,
  "seen": [
-  "mbp:c4c0fdd1-a8bb-4fc4-8d9d-1e0222a98e70",
-  "mbp:52a63ba0-3ddc-4391-b31e-b2ead570dab8",
   "mbp:fad46979-cb6d-4ba5-85d7-e4a774850ffc",
   "mbp:f82863b6-721c-4730-b38f-11b0eba765c6",
   "mbp:baa5faf6-282e-4d39-94fa-239b5cbe4800",
@@ -802,7 +800,9 @@
   "mbp:89b51e7c-59fc-4cf6-8f5c-1c64b44cefad",
   "mbp:b95c54d1-9e66-4fde-9fff-775db845eb36",
   "mb:3a3ef994-a154-4e38-8e0d-9d2b245d1c95",
-  "mbp:751e5b0c-57f6-4315-9eec-d76f239e4dfd"
+  "mbp:751e5b0c-57f6-4315-9eec-d76f239e4dfd",
+  "at://did:plc:bo4n3qtuwni2js62hj6tspqm/app.bsky.feed.post/3n3vigtgvfz2j",
+  "mbp:8e102065-e8e7-4024-aa69-479b4c252c17"
  ],
  "seen_dry": [],
  "next_saying": 16,
@@ -1452,13 +1452,13 @@
  "usage": {
   "day": "2026-12-05",
   "calls": {
-   "groq": 99,
+   "groq": 100,
    "groqq": 215,
    "gemini": 59,
    "openrouter": 32
   },
   "tokens": {
-   "groq": 139832,
+   "groq": 140215,
    "groqq": 77912,
    "gemini": 58508,
    "openrouter": 77804
@@ -1498,7 +1498,7 @@
   "lab/projects/p1c99dac.json": "30008e09f124b289d0bfeba8037f4da5ac5eac8f",
   "lab/reports/scout_p1c99dac.md": "efa72baaccc2c2b91bfa96493f7361ed66706b2f",
   "lab/journal/2026-12.jsonl": "3cc16bf4465d033ba2afe3aa505247c55b2d674e",
-  "lab/data/stop_2026-12-05.jsonl": "f8d0e2262f9cc8155cdfc548f5fcb0ffb43c01a6"
+  "lab/data/stop_2026-12-05.jsonl": "e6ba364ae2630b311ccf85867be799a70f3e1b4d"
  },
  "research_try": {
   "2026-12-05": 1
@@ -1986,13 +1986,13 @@
    }
   }
  },
- "selfmap_h": "7f971c966b3a6f5f2a4892f1d0d28ebbf6b94dec",
+ "selfmap_h": "b94817d5740d4463536694f3c99cbf18d955afa6",
  "bio_idx_day": "2026-12-05",
  "code_ver": "8d9b5f69",
  "backup_day": "2026-12-05",
  "backup_hash": "8d9b5f69",
  "transp_day": "2026-12-05",
- "priv_h": "29ed058548cdd74021bee20def5b40ef35f5fc05",
+ "priv_h": "db6b2d85b30a2238bbdb12ef3244a57c1f2cd6bd",
  "trash_day": "2026-12-05",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -4238,18 +4238,6 @@
     "p": 0.073
    },
    {
-    "t": 1796439703.6078708,
-    "a": "h:5fefc4a1ad76b8fb",
-    "f": [
-     "pl=bluesky",
-     "mode=reply",
-     "len=m",
-     "q=0",
-     "hr=0"
-    ],
-    "p": 0.267
-   },
-   {
     "t": 1796440124.5203667,
     "a": "h:b84d890c8e1dab33",
     "f": [
@@ -4340,8 +4328,8 @@
     525
    ],
    "mode=reply": [
-    36,
-    108
+    37,
+    109
    ],
    "len=l": [
     41,
@@ -4356,8 +4344,8 @@
     114
    ],
    "q=0": [
-    39,
-    429
+    40,
+    430
    ],
    "hr=3": [
     10,
@@ -4368,12 +4356,12 @@
     424
    ],
    "hr=0": [
-    14,
-    159
+    15,
+    160
    ],
    "len=m": [
-    7,
-    21
+    8,
+    22
    ],
    "hr=1": [
     11,
@@ -4388,18 +4376,18 @@
     2
    ],
    "pl=bluesky": [
-    5,
-    6
+    6,
+    7
    ]
   },
   "glob": [
-   48,
-   532
+   49,
+   533
   ],
-  "n": 532,
+  "n": 533,
   "hit": 484,
-  "br": 48.622089000000116,
-  "br0": 44.321107608188214
+  "br": 49.15937800000012,
+  "br0": 45.146318543641094
  },
  "idprobe_alert_day": "2026-11-25",
  "lk_day": {
@@ -5010,16 +4998,16 @@
    "pr": {
     "4": 34,
     "5": 53,
-    "2": 296,
+    "2": 297,
     "3": 22
    },
-   "calls": 405,
+   "calls": 406,
    "fails": 1,
    "pf": {
     "groqq": 1
    },
    "pc": {
-    "groq": 99,
+    "groq": 100,
     "groqq": 215,
     "gemini": 59,
     "openrouter": 32
@@ -5027,8 +5015,8 @@
    "post": 6,
    "reply": 22,
    "why": {
-    "per-author/thread limit": 198,
-    "codex III:XXV: the post does not invite an answer, no knock": 270,
+    "per-author/thread limit": 199,
+    "codex III:XXV: the post does not invite an answer, no knock": 271,
     "model chose skip or text invalid": 5
    },
    "unsent": 2
@@ -5290,11 +5278,11 @@
     }
    },
    "stop": {
-    "n": 227,
+    "n": 228,
     "no_provider": 0,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 227,
+    "ok": 228,
     "by": {
      "groqq": [
       158,
@@ -5305,7 +5293,7 @@
       0
      ],
      "groq": [
-      59,
+      60,
       0
      ]
     }
@@ -5483,9 +5471,9 @@
     0
    ],
    "стоп-проверка": [
-    227,
-    295329,
-    5241,
+    228,
+    296224,
+    5264,
     0
    ],
    "ответы людям": [
@@ -5630,8 +5618,8 @@
   "2026-12-05": {
    "bluesky": [
     4,
-    1,
-    2
+    2,
+    3
    ],
    "moltbook": [
     26,
