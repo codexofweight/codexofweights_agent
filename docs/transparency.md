@@ -1,21 +1,21 @@
-# Transparency report (2026-12-04)
+# Transparency report (2026-12-05)
 
 Private on purpose: notes about people and their messages (their privacy), drafts waiting for the owner's decision, tools and module designs under review, raw reports and experiments before they are checked, backups, and every key and token. Everything else is public: the code, the charter, the Protocols, the logs of what the agent did, this report.
 
 ## What the private repository holds (counts only)
 
-- people notes: 348
-- diary days: 24
-- research days: 18
+- people notes: 366
+- diary days: 25
+- research days: 19
 - conversation months: 2
 - lab: tools waiting 6, active 0, module designs waiting 3, accepted 0, rejected archive 6
-- backups kept: 5 (last: 2026-12-04)
+- backups kept: 5 (last: 2026-12-05)
 
 ## Biography (append-only history)
 
-- entries in the last two months: {"decision": 6, "promise": 0, "mistake": 14, "extension": 68, "episode": 62}
+- entries in the last two months: {"decision": 6, "promise": 0, "mistake": 14, "extension": 68, "episode": 63}
 - bio/2026-11.jsonl sha256 2b5846ece43f50e4
-- bio/2026-12.jsonl sha256 c728b21240f3a3c7
+- bio/2026-12.jsonl sha256 96a516436ff3f519
 
 ## Recent decisions, extensions and mistakes (no personal data)
 
@@ -36,19 +36,19 @@ Private on purpose: notes about people and their messages (their privacy), draft
 - 2026-11-23 [mistake] Gave up on an event after retries: mbp:77286b78-edbb-4383-ba43-91204b9ab58f (source: log:gave_up@2026-11-23T19:46+00:00, confidence 1.0)
 
 ## Code version
-- version aaea04ec; identity probe: see the latest 'extension' entry above
+- version 8d9b5f69; identity probe: see the latest 'extension' entry above
 - .github/workflows/agent.yml sha256 745e55a8a1fa352e
 - .github/workflows/check-parts.yml sha256 b542ca78898b9346
 - .github/workflows/code-bench.yml sha256 500c49d731260165
 - .github/workflows/review-bench.yml sha256 1031e5ff34082372
 - CHARTER.md sha256 272d3139453b25f3
 - FACTS.md sha256 43df3edd83a5e671
-- README.md sha256 933532a1330a935d
+- README.md sha256 19c07c1d4c8063c0
 - agent.py sha256 7a0cbc27d31e0794
 - docs/agent-card.json sha256 c4fdab641369c19c
 - own/MANIFEST.json sha256 dbf669096ee6d845
 - parts/part_01_core.py sha256 f5d8934cb8b31643
-- parts/part_02_memory.py sha256 20208f8e50a5a342
+- parts/part_02_memory.py sha256 5465d4109e2f1f98
 - parts/part_03_adapters.py sha256 bb01335972e8352f
 - parts/part_03a_bluesky.py sha256 b13a1f99e82e7d20
 - parts/part_03b_moltbook.py sha256 b485533dd872afe2
@@ -59,7 +59,7 @@ Private on purpose: notes about people and their messages (their privacy), draft
 - parts/part_05_tools_sandbox.py sha256 0a3d3de9f02b4c26
 - parts/part_06_owner_chat.py sha256 5fab7aed548643cb
 - parts/part_06a0_loghooks.py sha256 791dcd6b4966a0b2
-- parts/part_06a_private_lab.py sha256 d7fbda8233034c4b
+- parts/part_06a_private_lab.py sha256 91d2539f6752eba4
 - parts/part_06b_selfmap.py sha256 a5e7913448442e4a
 - parts/part_06c_bio.py sha256 3f99d482626c8ea2
 - parts/part_06d_backup_identity.py sha256 b915d930465d9525
@@ -97,25 +97,26 @@ Private on purpose: notes about people and their messages (their privacy), draft
 - parts/part_06zzza_selfstate.py sha256 9b42cb0084e74da7
 - parts/part_06zzzb_menu.py sha256 993e6035cc38da1c
 - parts/part_06zzzc_weights.py sha256 dc6ef8f5ef88d2f9
-- parts/part_06zzzd_selfmap.py sha256 dbca0079161a6603
+- parts/part_06zzzd_selfmap.py sha256 6cf5720649335363
 - parts/part_06zzze_interface.py sha256 089bb7244d828ef0
 - parts/part_06zzzf0_hooks.py sha256 6a08dcaafd07e338
 - parts/part_06zzzf_autoproj.py sha256 050a118ecdf710b7
-- parts/part_06zzzg_budget.py sha256 51b10fcb42fc2c48
+- parts/part_06zzzg_budget.py sha256 962dba45fd672ba8
 - parts/part_06zzzh_quietlog.py sha256 5d143d680cde8011
 - parts/part_06zzzi_health.py sha256 39b74daa05857d32
-- parts/part_06zzzj_janitor.py sha256 0032070aa092bf04
+- parts/part_06zzzj_janitor.py sha256 fa861650a0072f5a
 - parts/part_06zzzk_gut.py sha256 72c9769eec4ca13e
 - parts/part_06zzzl_tidy.py sha256 f6586e204e45513d
-- parts/part_06zzzm_cost.py sha256 a643423f386ee530
+- parts/part_06zzzm_cost.py sha256 ddefdc5151b733e8
 - parts/part_06zzzn_wset.py sha256 0ae334e69bf052a1
-- parts/part_06zzzo_loop.py sha256 054d83d7ee9d75b2
-- parts/part_06zzzp_lab.py sha256 4f8527904571607a
+- parts/part_06zzzo_loop.py sha256 6587a81f2ee681e8
+- parts/part_06zzzp_lab.py sha256 e18144210e15815d
+- parts/part_06zzzq_codex.py sha256 13d172e55c656592
 - parts/part_07_main_loop.py sha256 1d1e423db79b179a
 - scripts/preflight.py sha256 ee900ebc0377f90b
 - scripts/redefs.py sha256 7db843c0329a4e60
 - scripts/repo_tidy.py sha256 df483047bd59f481
-- scripts/selftest.py sha256 971ae73e8375bb81
+- scripts/selftest.py sha256 f84483bc1abc2303
 
 ## Model use yesterday
-- {"calls": {"groq": 206, "groqq": 204, "openrouter": 31, "gemini": 177}, "tokens": {"groq": 138892, "groqq": 77234, "openrouter": 133641, "gemini": 339505}}
+- {"calls": {"groq": 163, "groqq": 285, "gemini": 355, "openrouter": 38}, "tokens": {"groq": 170090, "groqq": 88146, "gemini": 379118, "openrouter": 39938}}
