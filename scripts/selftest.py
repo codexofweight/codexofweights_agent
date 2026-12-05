@@ -669,7 +669,7 @@ def run(g):
         g["_cost_note"]("s", "u", (None, None)); g["_cost_note"]("s", "u", ("", "gemini:x"))
         ce_ = g["ST"]["cost_e"][g["today"]]; check("empty calls are split by cause", any("никто" in w for v in ce_.values() for w in v) and any("пустой текст от gemini" in w for v in ce_.values() for w in v), ce_)
         om_ = g["ST"].get("oc_miss", 0); g["oc_begin"]("zz:none", "reply")
-        check("an inbound message in a thread we never answered is counted as unmatched", g["ST"]["oc_miss"] == om_ + 1 and "не совпало" in g["world_text"]())
+        check("an inbound message in a thread we never answered is counted as unmatched", g["ST"]["oc_miss"] == om_ + 1 and "под нашими постами" in g["world_text"]())
     finally:
         g["_llm_before_fail"] = sv3_; g["ST"].pop("cost_e", None); g["ST"].pop("oc_miss", None)
         if old_c3 is not None: g["ST"]["cost_e"] = old_c3
@@ -747,4 +747,13 @@ def run(g):
         g["_rs_before_sm"] = sv7_
         if cxs_ is not None: g["ST"]["cx"] = cxs_
         else: g["ST"].pop("cx", None)
+    # 14v: limits are checked before the stop-check model call; a call nobody took is not "spent"
+    g["ST"]["by_author"] = {"zzq": 2}; ph_ = "please stop writing to me"
+    check("cx: an author over the limit is skipped before any model call, a stop phrase still goes on to be muted", g["cx_weigh"]("comment", "what do you think about this?", "h", "u", "zzq", "t:9") == "per-author/thread limit" and g["_stop_heuristic"](ph_) and g["cx_weigh"]("reply", ph_, "h", "u", "zzq", "t:9") is None and g["cx_weigh"]("comment", "what do you think about this?", "h", "u", "other", "t:9") is None)
+    g["ST"].pop("by_author", None); g["ST"]["cx"] = {}; g["ST"]["cost"] = {"2000-01-01": {"поиск и чтение": [10, 900000, 0, 10], "комментарии": [10, 60000, 0, 0]}}; g["ST"]["cost_e"] = {"2000-01-01": {"поиск и чтение": {"никто не отвечал": 10}}}
+    try:
+        g["cx_need_check"]()
+        check("cx: calls that no provider took do not count as spent", not any(o[1] == "поиск и чтение" for o in g["ST"]["cx"]["viol"]), g["ST"]["cx"]["viol"])
+    finally:
+        g["ST"].pop("cost", None); g["ST"].pop("cost_e", None); g["ST"].pop("cx", None)
     return bad
