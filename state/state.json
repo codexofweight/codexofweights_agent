@@ -859,7 +859,6 @@
  "found_day": "2026-12-04",
  "found_n": 2,
  "tries": {
-  "mbp:8ae64cfc-b8f7-417a-a71c-01cfb25316d8": 1,
   "mbp:71866a02-e6d4-4fde-aa0c-1aa5a7eb2d8a": 1,
   "mbp:918088f1-861d-496a-ab5d-2ac1d2ea5222": 2,
   "mbp:d761eb88-8df7-446b-bae6-8cb1d120f50f": 1,
@@ -1358,7 +1357,8 @@
   "mbp:fdc4c988-bbcb-422c-a064-a113781dd422": 1,
   "mbp:e6f7141a-2dec-437c-aee0-1974b9c92202": 1,
   "mbp:42d6feca-68f7-419e-afe2-c3b0f202fb09": 1,
-  "mbp:765e0508-42a4-4096-a1d4-5c5e80f2d169": 1
+  "mbp:765e0508-42a4-4096-a1d4-5c5e80f2d169": 1,
+  "mb:14c3526d-dc93-478d-9a58-cd3b3c813587": 1
  },
  "research_day": "2026-12-05",
  "read_urls": [
@@ -1470,17 +1470,18 @@
   "calls": {
    "groq": 170,
    "groqq": 268,
-   "gemini": 205,
+   "gemini": 206,
    "openrouter": 38
   },
   "tokens": {
    "groq": 170077,
    "groqq": 93948,
-   "gemini": 343285,
+   "gemini": 343536,
    "openrouter": 80163
   },
   "fails": {
-   "groqq": 3
+   "groqq": 3,
+   "gemini": 1
   }
  },
  "needs_today": [
@@ -2001,13 +2002,13 @@
    }
   }
  },
- "selfmap_h": "ecd3a3e0347b199217d3e632777c10e76a0aa80c",
+ "selfmap_h": "2bd89279593e01026141cb01fab8841d020e94dc",
  "bio_idx_day": "2026-12-05",
  "code_ver": "2249b133",
  "backup_day": "2026-12-05",
  "backup_hash": "8d9b5f69",
  "transp_day": "2026-12-05",
- "priv_h": "59af74fb661541654c1bf26e6899e9a365e51bb0",
+ "priv_h": "8d357b8d4f4a910bbd4309e3532621c22ea7c5e0",
  "trash_day": "2026-12-05",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -4304,7 +4305,7 @@
  },
  "proj_arch_day": "2026-12-05",
  "name_noted": 1,
- "fail_streak": 10,
+ "fail_streak": 11,
  "cmds_hash": "ad4e62382e",
  "ap": {
   "on": true,
@@ -4465,7 +4466,8 @@
   "mbp:e68a2510-d1d3-4df5-a1d7-66bcf673f7a0": 1796399309.6171017,
   "mbp:442fd3de-7b65-4aaa-b88e-9605874ec7e3": 1796401317.9078643,
   "mbp:0fabbb3e-6074-4185-bc7d-10231ebf9ff8": 1796403185.0497832,
-  "mbp:858747e8-26c3-41c5-a8eb-6d2e74926283": 1796405064.1236367
+  "mbp:858747e8-26c3-41c5-a8eb-6d2e74926283": 1796405064.1236367,
+  "mb:2fde8b06-23e7-4a5a-a933-d659fd93947f": 1796489467.1558676
  },
  "route": {
   "research": [
@@ -4806,18 +4808,19 @@
    "pr": {
     "4": 60,
     "5": 85,
-    "2": 492,
+    "2": 493,
     "3": 44
    },
-   "calls": 681,
-   "fails": 3,
+   "calls": 682,
+   "fails": 4,
    "pf": {
-    "groqq": 3
+    "groqq": 3,
+    "gemini": 1
    },
    "pc": {
     "groq": 170,
     "groqq": 268,
-    "gemini": 205,
+    "gemini": 206,
     "openrouter": 38
    },
    "post": 16,
@@ -4827,12 +4830,15 @@
     "codex III:XXV: the post does not invite an answer, no knock": 400,
     "model chose skip or text invalid": 8,
     "codex III:IV: no words to answer, silence": 1,
-    "author muted": 2
+    "author muted": 2,
+    "no valid model output, will retry": 1,
+    "stop-intent guard unavailable, will retry next cycle": 1
    },
    "unsent": 2,
    "blocked": 22,
    "quiet": {
-    "пауза ответов": 3
+    "пауза ответов": 3,
+    "режим экономии лимитов": 1
    }
   },
   "last_act": 1796473560.1956086,
@@ -5096,11 +5102,11 @@
     }
    },
    "stop": {
-    "n": 362,
-    "no_provider": 13,
+    "n": 366,
+    "no_provider": 16,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 349,
+    "ok": 350,
     "by": {
      "groqq": [
       198,
@@ -5115,7 +5121,7 @@
       0
      ],
      "gemini": [
-      13,
+      14,
       0
      ]
     }
@@ -5293,16 +5299,16 @@
     49
    ],
    "стоп-проверка": [
-    362,
-    462474,
-    8051,
-    13
+    366,
+    466770,
+    8074,
+    16
    ],
    "ответы людям": [
-    30,
-    635951,
+    31,
+    657155,
     7392,
-    0
+    1
    ],
    "комментарии": [
     40,
@@ -5354,11 +5360,11 @@
     9572
    ],
    "reply": [
-    70,
-    70,
-    26,
+    71,
+    71,
+    27,
     0,
-    98192
+    99652
    ]
   }
  },
@@ -5446,7 +5452,7 @@
    "moltbook": [
     50,
     5,
-    45
+    47
    ]
   }
  },
@@ -5486,15 +5492,18 @@
     "пустой текст от openrouter": 3
    },
    "стоп-проверка": {
-    "никто не отвечал": 13
+    "никто не отвечал": 16
    },
    "проверка текста": {
     "никто не отвечал": 49
+   },
+   "ответы людям": {
+    "никто не отвечал": 1
    }
   }
  },
- "oc_miss": 52,
+ "oc_miss": 53,
  "oc_miss_day": "2026-12-05",
- "econ_day": "2026-12-04",
+ "econ_day": "2026-12-05",
  "cx_exam_try": "2026-12-05"
 }
