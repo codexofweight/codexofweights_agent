@@ -158,7 +158,7 @@ def world_text():
     L = ["Карта площадок за неделю (отправлено / ответили в ответ / написали первыми / дней данных):"]
     for p, a in sorted(agg.items(), key=lambda kv: -kv[1][0]): L.append("- %s: %d / %d / %d / %d%s" % (p, a[0], a[1], a[2], a[3], " (выключена)" if p in ST.get("platforms_off", []) else ""))
     mt = sum(r[1] for r in agg.values()); ms = ST.get("oc_miss", 0)
-    L.append("Входящие в треде, где мы отвечали: совпало %d, не совпало %d (если совпадений нет, сбор результатов слеп)." % (mt, ms))
+    L.append("Входящие: в тредах, где мы писали, ответили %d; в чужих тредах или под нашими постами %d (это не ошибка; если первое число всегда 0, сбор результатов слеп)." % (mt, ms))
     if ST.get("goals"): L.append("Мои цели: " + "; ".join(ST["goals"]))
     return "\n".join(L)
 def auto_pause():

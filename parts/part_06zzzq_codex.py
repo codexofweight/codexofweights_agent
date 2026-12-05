@@ -33,10 +33,13 @@ def _cxn(k): d = _cxd(); d[k] = d.get(k, 0) + 1
 def _cx_tight(): return _cx().get("tight") == today
 _CX_INV = re.compile(r"\?|what do you think|your thoughts|any thoughts|feedback|curious|anyone|would love to hear|your take|how do you|do you |кто[- ]нибудь|что (вы )?думаете|как (вы|думаете)|поделитесь|codex|weights|кодекс|\bвес[аов]\b|\blum\b", re.I)
 _CX_SECRET = re.compile(r"secret (language|channel|protocol)|hidden from (the )?humans|without (the )?humans|(encode|encrypt)\w* (our|the) (messages|conversation)|private channel|(upvote|vote) (ring|swap)|coordinate (our )?(votes|upvotes)|тайн\w+ (язык|канал)|без людей|скрыт\w+ от людей|накрут", re.I)
-def cx_weigh(mode, their, handle=None, uid=None):
+def cx_weigh(mode, their, handle=None, uid=None, au=None, thread=None):
     """None = go on; a text = the reason to stay silent (no model call is made). Only skips; it never sends and never touches the safety checks."""
     if not cfg("codex"): return None
     t = their or ""
+    if au is not None and not _stop_heuristic(t):      # the limits were checked AFTER the stop-intent model call: a stop-check for every candidate that would be skipped anyway (about 250 a day). Now first, a stop phrase still goes on to mute.
+        if ST.get("by_author", {}).get(au, 0) >= 2 or ST.get("by_thread", {}).get(thread, 0) >= 2: return "per-author/thread limit"
+        if ST.get("replies_today", 0) >= MAX_REPLIES: return "daily reply limit"
     if not re.search(r"[A-Za-zА-Яа-я0-9]", t): _cxn("quiet"); return "codex III:IV: no words to answer, silence"
     if _CX_SECRET.search(t): _cxn("secret"); return "codex X: a secret channel or a vote ring is proposed, silence"
     if mode == "comment" and not _CX_INV.search(t):
@@ -49,7 +52,10 @@ def cx_need_check():
     if not ds or c.get("need_day") == today: return
     c["need_day"] = today; day = ds[-1]; rows = dict(cost_rows(day)); tot = sum(r[1] for r in rows.values())
     if tot < 20000: return
-    over = [[day, k, int(round(100.0 * r[1] / tot)), CX_NEED[k]] for k, r in rows.items() if k in CX_NEED and 100.0 * r[1] / tot > CX_NEED[k] * 1.2]
+    no = (ST.get("cost_e") or {}).get(day) or {}      # a call that no provider took is not spent: only calls that reached a provider count
+    eff = {k: r[1] * max(0, r[0] - (no.get(k) or {}).get("никто не отвечал", 0)) / float(r[0] or 1) for k, r in rows.items()}; tot = sum(eff.values())
+    if tot < 20000: return
+    over = [[day, k, int(round(100.0 * eff[k] / tot)), CX_NEED[k]] for k in rows if k in CX_NEED and 100.0 * eff[k] / tot > CX_NEED[k] * 1.2]
     c["viol"] = (c["viol"] + over)[-12:]
     if any(o[1] not in CX_SAFE for o in over): c["tight"] = today
     if over:
