@@ -3,8 +3,6 @@
  "posts_today": 3,
  "replies_today": 38,
  "seen": [
-  "mb:cf70697f-26fa-4e2f-8747-224e3d06572c",
-  "mb:9db9b614-6ffb-4e1c-8430-65e3a4900f28",
   "mb:5e8f12aa-0d66-4cbe-bf26-634160a5273a",
   "mb:dbb338d5-1ef7-41b8-8025-b7e06b2d10cc",
   "bf:at://did:plc:flxq4uyjfotciovpw3x3fxnu/app.bsky.feed.post/3n3rquhaaqs25",
@@ -802,7 +800,9 @@
   "mbp:eee9d306-3b49-4da9-8a5f-1d7e8a4089f4",
   "mbp:f44cbcc3-90f5-451f-b16e-87fff0dca001",
   "mbp:cfb6d29e-910a-4fc7-9897-979919e762f6",
-  "mbp:04dcc816-14fc-4e0b-bd80-128ec8cb0e4e"
+  "mbp:04dcc816-14fc-4e0b-bd80-128ec8cb0e4e",
+  "mbp:d9f9e04e-6f42-4530-8fc5-05385149c080",
+  "mbp:79bfc1dc-c5f1-4f3f-8db6-fc5d6d84ff5d"
  ],
  "seen_dry": [],
  "next_saying": 16,
@@ -1470,13 +1470,13 @@
   "calls": {
    "groq": 59,
    "groqq": 139,
-   "gemini": 72,
+   "gemini": 80,
    "openrouter": 24
   },
   "tokens": {
    "groq": 126231,
    "groqq": 57460,
-   "gemini": 54466,
+   "gemini": 88549,
    "openrouter": 115697
   },
   "fails": {
@@ -2009,9 +2009,9 @@
    }
   }
  },
- "selfmap_h": "6926a8e2775c621b4a6312cdba950555628284a7",
+ "selfmap_h": "3ea1bee36a1bd9459f914ad33f2f03d3b2c8107f",
  "bio_idx_day": "2026-12-06",
- "code_ver": "2249b133",
+ "code_ver": "4a7d0b02",
  "backup_day": "2026-12-06",
  "backup_hash": "2249b133",
  "transp_day": "2026-12-06",
@@ -4881,12 +4881,12 @@
   "cur": {
    "day": "2026-12-06",
    "pr": {
-    "4": 40,
+    "4": 48,
     "5": 81,
     "3": 26,
     "2": 147
    },
-   "calls": 294,
+   "calls": 302,
    "fails": 3,
    "pf": {
     "gemini": 3
@@ -4894,13 +4894,13 @@
    "pc": {
     "groq": 59,
     "groqq": 139,
-    "gemini": 72,
+    "gemini": 80,
     "openrouter": 24
    },
    "post": 11,
    "why": {
     "model chose skip or text invalid": 4,
-    "per-author/thread limit": 726,
+    "per-author/thread limit": 728,
     "codex III:XXV: the post does not invite an answer, no knock": 23,
     "no valid model output, will retry": 3,
     "codex X: a secret channel or a vote ring is proposed, silenc": 1
@@ -5307,9 +5307,9 @@
   },
   "2026-12-06": {
    "поиск и чтение": [
-    1,
-    1962,
-    194,
+    9,
+    150191,
+    1994,
     0
    ],
    "инструменты и память": [
