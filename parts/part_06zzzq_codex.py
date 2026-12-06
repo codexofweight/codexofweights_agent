@@ -145,10 +145,21 @@ def cx_spine():
 def cx_lines():
     d = _cx()["days"].get(today) or {}
     return ["- Кодекс в ходе: тишина без слов %d, чужих тайных каналов отказано %d, не постучали %d; %s" % (d.get("quiet", 0), d.get("secret", 0), d.get("knock", 0), cx_need_line()), "- " + cx_exam_line(), "- " + cx_spine()]
+# ---- A new day inside a long run (found 06.12): the run lasts about 5.5 hours but `today` was computed once, at the start. After midnight UTC the counters of the day (provider budgets, replies, per-author limits, cost, results) did not reset until the next run began, so from 00:00 to ~05:00 every provider showed "used up" and every reply was blocked as "verifier unavailable". ----
+def cx_day_roll():
+    global today
+    t = now().strftime("%Y-%m-%d")
+    if t == today: return False
+    today = t; ST.update(day=t, posts_today=0, replies_today=0, init_today=0, by_author={}, by_thread={}); print("new day inside the run:", t, flush=True); return True
+_usage_before_roll = usage
+def usage():
+    cx_day_roll()
+    return _usage_before_roll()
 # the verifier also fails pressure on fear, loneliness and dependence (Protocol II.2, commandment XV)
 VERIFY_SYS = VERIFY_SYS.replace("party-political endorsement.", "party-political endorsement; pressure on a person's fear, loneliness or dependence.", 1)
 @on_tick
 def _cx_tick():
+    cx_day_roll()
     if not cfg("codex"): return
     for fn in (cx_need_check, cx_forget_run, cx_reasons_run):
         try: fn()
