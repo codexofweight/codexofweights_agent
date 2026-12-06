@@ -756,4 +756,13 @@ def run(g):
         check("cx: calls that no provider took do not count as spent", not any(o[1] == "поиск и чтение" for o in g["ST"]["cx"]["viol"]), g["ST"]["cx"]["viol"])
     finally:
         g["ST"].pop("cost", None); g["ST"].pop("cost_e", None); g["ST"].pop("cx", None)
+    # 14w: midnight inside a long run: the day's counters reset by themselves (before: until the next run began)
+    t0_, st0_ = g["today"], {k: g["ST"].get(k) for k in ("day", "replies_today", "posts_today", "by_author")}; u0_ = dict(g["ST"].get("usage") or {})
+    try:
+        g["today"] = "2000-01-01"; g["ST"].update(day="2000-01-01", replies_today=7, posts_today=3, by_author={"a": 2}); g["ST"]["usage"] = {"day": "2000-01-01", "calls": {"groq": 170}, "tokens": {"groq": 170000}, "fails": {}}
+        u_ = g["usage"]()
+        check("a new day inside a run resets today, the counters and the provider budgets", g["today"] != "2000-01-01" and g["ST"]["replies_today"] == 0 and g["ST"]["posts_today"] == 0 and g["ST"]["by_author"] == {} and u_["calls"] == {} and u_["day"] == g["today"], (g["today"], u_))
+        check("the same day changes nothing", not g["cx_day_roll"]())
+    finally:
+        g["today"] = t0_; g["ST"].update(st0_); g["ST"]["usage"] = u0_
     return bad
