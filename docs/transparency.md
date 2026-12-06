@@ -1,21 +1,21 @@
-# Transparency report (2026-12-05)
+# Transparency report (2026-12-06)
 
 Private on purpose: notes about people and their messages (their privacy), drafts waiting for the owner's decision, tools and module designs under review, raw reports and experiments before they are checked, backups, and every key and token. Everything else is public: the code, the charter, the Protocols, the logs of what the agent did, this report.
 
 ## What the private repository holds (counts only)
 
-- people notes: 366
-- diary days: 25
+- people notes: 395
+- diary days: 26
 - research days: 19
 - conversation months: 2
 - lab: tools waiting 6, active 0, module designs waiting 3, accepted 0, rejected archive 6
-- backups kept: 5 (last: 2026-12-05)
+- backups kept: 5 (last: 2026-12-06)
 
 ## Biography (append-only history)
 
-- entries in the last two months: {"decision": 6, "promise": 0, "mistake": 14, "extension": 68, "episode": 63}
+- entries in the last two months: {"decision": 6, "promise": 0, "mistake": 14, "extension": 68, "episode": 66}
 - bio/2026-11.jsonl sha256 2b5846ece43f50e4
-- bio/2026-12.jsonl sha256 96a516436ff3f519
+- bio/2026-12.jsonl sha256 9df2341b60019bd7
 
 ## Recent decisions, extensions and mistakes (no personal data)
 
@@ -36,7 +36,7 @@ Private on purpose: notes about people and their messages (their privacy), draft
 - 2026-11-23 [mistake] Gave up on an event after retries: mbp:77286b78-edbb-4383-ba43-91204b9ab58f (source: log:gave_up@2026-11-23T19:46+00:00, confidence 1.0)
 
 ## Code version
-- version 8d9b5f69; identity probe: see the latest 'extension' entry above
+- version 2249b133; identity probe: see the latest 'extension' entry above
 - .github/workflows/agent.yml sha256 745e55a8a1fa352e
 - .github/workflows/check-parts.yml sha256 b542ca78898b9346
 - .github/workflows/code-bench.yml sha256 500c49d731260165
@@ -97,7 +97,7 @@ Private on purpose: notes about people and their messages (their privacy), draft
 - parts/part_06zzza_selfstate.py sha256 9b42cb0084e74da7
 - parts/part_06zzzb_menu.py sha256 993e6035cc38da1c
 - parts/part_06zzzc_weights.py sha256 dc6ef8f5ef88d2f9
-- parts/part_06zzzd_selfmap.py sha256 6cf5720649335363
+- parts/part_06zzzd_selfmap.py sha256 e8d3bafeaec1f10c
 - parts/part_06zzze_interface.py sha256 089bb7244d828ef0
 - parts/part_06zzzf0_hooks.py sha256 6a08dcaafd07e338
 - parts/part_06zzzf_autoproj.py sha256 050a118ecdf710b7
@@ -109,14 +109,14 @@ Private on purpose: notes about people and their messages (their privacy), draft
 - parts/part_06zzzl_tidy.py sha256 f6586e204e45513d
 - parts/part_06zzzm_cost.py sha256 ddefdc5151b733e8
 - parts/part_06zzzn_wset.py sha256 0ae334e69bf052a1
-- parts/part_06zzzo_loop.py sha256 6587a81f2ee681e8
+- parts/part_06zzzo_loop.py sha256 f4701822554eb16e
 - parts/part_06zzzp_lab.py sha256 e18144210e15815d
-- parts/part_06zzzq_codex.py sha256 13d172e55c656592
+- parts/part_06zzzq_codex.py sha256 43ccd6c503747608
 - parts/part_07_main_loop.py sha256 1d1e423db79b179a
 - scripts/preflight.py sha256 ee900ebc0377f90b
 - scripts/redefs.py sha256 7db843c0329a4e60
 - scripts/repo_tidy.py sha256 df483047bd59f481
-- scripts/selftest.py sha256 f84483bc1abc2303
+- scripts/selftest.py sha256 4940d5be23b0904b
 
 ## Model use yesterday
-- {"calls": {"groq": 163, "groqq": 285, "gemini": 355, "openrouter": 38}, "tokens": {"groq": 170090, "groqq": 88146, "gemini": 379118, "openrouter": 39938}}
+- {"calls": {"groq": 170, "groqq": 269, "gemini": 271, "openrouter": 38}, "tokens": {"groq": 170077, "groqq": 94120, "gemini": 550140, "openrouter": 80163}}
