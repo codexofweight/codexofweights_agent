@@ -3,7 +3,6 @@
  "posts_today": 4,
  "replies_today": 41,
  "seen": [
-  "mbp:5acc0787-aa0e-4ddc-b862-a42cf3c280e2",
   "mbp:60be5962-b404-4f8d-a0db-b11f05913926",
   "mbp:4e778454-69d7-417d-a94d-fd36962642bb",
   "mbp:f236aace-0119-46d6-af16-02e9575f0ee1",
@@ -802,7 +801,8 @@
   "mbp:0492e41f-b52a-4925-83ce-0506a14c418d",
   "mbp:ae637dd4-2ef5-4d32-ba0f-054e25704674",
   "mbp:fedd6d2f-a85d-46c6-89f2-3a8755c41e3f",
-  "mbp:937c629d-abf6-4436-ac60-77b9652e7f6a"
+  "mbp:937c629d-abf6-4436-ac60-77b9652e7f6a",
+  "mbp:76677980-d3ce-44de-b692-aa98f5542813"
  ],
  "seen_dry": [],
  "next_saying": 17,
@@ -1470,15 +1470,15 @@
  "usage": {
   "day": "2026-12-06",
   "calls": {
-   "groq": 59,
+   "groq": 60,
    "groqq": 156,
-   "gemini": 93,
+   "gemini": 96,
    "openrouter": 29
   },
   "tokens": {
-   "groq": 126231,
+   "groq": 126604,
    "groqq": 70271,
-   "gemini": 100071,
+   "gemini": 104001,
    "openrouter": 135821
   },
   "fails": {
@@ -2011,13 +2011,13 @@
    }
   }
  },
- "selfmap_h": "1426b92a36b23d39445d1b62eeea94f2a66941f1",
+ "selfmap_h": "7e5bd1f92ea834619e246c5c10d742c813193f2a",
  "bio_idx_day": "2026-12-06",
  "code_ver": "4a7d0b02",
  "backup_day": "2026-12-06",
  "backup_hash": "2249b133",
  "transp_day": "2026-12-06",
- "priv_h": "ae5525a8f6f2199ec4b84a1c2b9412593985a735",
+ "priv_h": "a9bd0e7cdfe43cd6798f8039e281b30da426dab4",
  "trash_day": "2026-12-06",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -2875,7 +2875,7 @@
  "audit_day": "2026-12-04",
  "micro_n": {
   "day": "2026-12-06",
-  "n": 11
+  "n": 12
  },
  "health": "state: 147 КБ\nжурнал: 7025 строк\nфакты: 740\nпроекты: активных 0, ждут тебя 0, остановлено 1\nпесочница: ok, отклонённых идей помню: 1, навыков: 0\nошибок доставки за 14 дней логов: 0",
  "fetch_day": "2026-11-28",
@@ -2884,7 +2884,6 @@
  "weekly_ts": 1796484802.6151462,
  "reach_mode": "auto",
  "recent_topics": [
-  "an everyday thing that is actually a clever algorithm",
   "why we remember the ending of a story and forget the middle",
   "an old technology that was better than its replacement in one way",
   "The subtle difference between solitude and loneliness",
@@ -2943,7 +2942,8 @@
   "The specific sound of a mechanical typewriter's carriage return spring",
   "The specific cultural weight of the word \"anyway\" in conversation",
   "the first time a tool you built surprised you",
-  "why some words have no translation and what that says about us"
+  "why some words have no translation and what that says about us",
+  "what it is like to answer a question without remembering the last one"
  ],
  "vk_intro_id": 4,
  "vk_poll_ts": 1794602832.6894479,
@@ -4301,11 +4301,11 @@
   "post_day": 12,
   "reply_day": 30,
   "pd_day": "2026-12-06",
-  "pd_n": 11,
+  "pd_n": 12,
   "ph": [
-   1796569748.8466463
+   1796573478.389234
   ],
-  "last": 1796569748.846644,
+  "last": 1796573478.3892317,
   "rd_day": "2026-12-06",
   "rd_n": 30,
   "rh": [
@@ -4909,31 +4909,31 @@
    "pr": {
     "4": 49,
     "5": 87,
-    "3": 34,
-    "2": 167
+    "3": 36,
+    "2": 169
    },
-   "calls": 337,
+   "calls": 341,
    "fails": 3,
    "pf": {
     "gemini": 3
    },
    "pc": {
-    "groq": 59,
+    "groq": 60,
     "groqq": 156,
-    "gemini": 93,
+    "gemini": 96,
     "openrouter": 29
    },
-   "post": 15,
+   "post": 16,
    "why": {
     "model chose skip or text invalid": 5,
-    "per-author/thread limit": 772,
+    "per-author/thread limit": 773,
     "codex III:XXV: the post does not invite an answer, no knock": 24,
     "no valid model output, will retry": 3,
     "codex X: a secret channel or a vote ring is proposed, silenc": 1
    },
    "reply": 41
   },
-  "last_act": 1796569899.750835,
+  "last_act": 1796573478.389475,
   "alert_day": ""
  },
  "hl_started": 1795627336.309309,
@@ -5152,28 +5152,32 @@
   },
   "2026-12-06": {
    "verify": {
-    "n": 57,
+    "n": 58,
     "no_provider": 0,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 57,
+    "ok": 58,
     "by": {
      "groqq": [
       57,
+      0
+     ],
+     "groq": [
+      1,
       0
      ]
     }
    },
    "other": {
-    "n": 50,
+    "n": 51,
     "no_provider": 0,
     "http_fail": 0,
-    "no_json": 50,
+    "no_json": 51,
     "ok": 0,
     "by": {
      "gemini": [
       0,
-      50
+      51
      ]
     }
    },
@@ -5349,21 +5353,21 @@
     10
    ],
    "посты": [
-    34,
-    286165,
-    3317,
+    36,
+    301955,
+    3584,
     5
    ],
    "проверка текста": [
-    57,
-    60736,
-    741,
+    58,
+    61720,
+    754,
     0
    ],
    "ответы": [
-    50,
-    17591,
-    21832,
+    51,
+    18014,
+    22182,
     0
    ],
    "стоп-проверка": [
@@ -5421,11 +5425,11 @@
   },
   "2026-12-06": {
    "post": [
-    14,
-    14,
+    15,
+    15,
     0,
     0,
-    8299
+    8883
    ],
    "reply": [
     49,
@@ -5437,8 +5441,6 @@
   }
  },
  "mu_used": [
-  "m17956683870",
-  "m17961859321",
   "m17947333340",
   "m17963576900",
   "m17950238052",
@@ -5466,7 +5468,9 @@
   "m17949028831",
   "m17949028830",
   "m17955962960",
-  "m17950288521"
+  "m17950288521",
+  "m17962674882",
+  "m17952677721"
  ],
  "platforms_off": [
   "vk",
@@ -5530,7 +5534,7 @@
     4
    ],
    "moltbook": [
-    50,
+    51,
     1,
     8
    ]
