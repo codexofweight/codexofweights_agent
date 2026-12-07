@@ -320,6 +320,7 @@ def run(g):
         check("the same check within 20 minutes is answered from the cache", r2_ == {"pass": True} and len(seen_) == n_)
     finally: g["llm"] = old_llm_g; time.sleep = old_sleep; g["_GJ_CACHE"].clear()
     # 14g. spend by circuit (2026-11-26)
+    old_us2 = g["ST"].get("usage"); g["ST"]["usage"] = {"day": g["today"], "calls": {}, "tokens": {}, "fails": {}}      # the real state of the day has calls of real providers: the count by circuit must start from nothing
     old_hl2 = g["ST"].get("hl"); g["ST"]["hl"] = {"days": {}, "cur": {"day": g["today"]}, "last_act": time.time(), "alert_day": ""}
     old_inner2, old_pr = g["_llm_before_fail"], g["PRIO"][0]
     def _ok(system, user, *a_, **k_): u_ = g["usage"](); u_["calls"]["aa"] = u_["calls"].get("aa", 0) + 2; return "x", "aa"
@@ -327,7 +328,7 @@ def run(g):
     try:
         g["LLMS"][:] = [("aa", "", "k", "m")]; g["_llm_before_fail"] = _ok; g["PRIO"][0] = 5; g["llm"]("s", "u", order=("aa",), gap=0)
         check("model calls are counted by priority (circuit)", g["ST"]["hl"]["cur"].get("pr") == {"5": 2}, g["ST"]["hl"]["cur"])
-    finally: g["_llm_before_fail"] = old_inner2; g["PRIO"][0] = old_pr; g["LLMS"][:] = old_ll; g["ST"]["hl"] = old_hl2 if old_hl2 is not None else {"days": {}, "cur": {"day": g["today"]}}
+    finally: g["_llm_before_fail"] = old_inner2; g["PRIO"][0] = old_pr; g["LLMS"][:] = old_ll; g["ST"]["usage"] = old_us2 if old_us2 is not None else {"day": g["today"], "calls": {}, "tokens": {}, "fails": {}}; g["ST"]["hl"] = old_hl2 if old_hl2 is not None else {"days": {}, "cur": {"day": g["today"]}}
     # 14h. slimmer private memory (2026-11-27)
     put_ = []; olds_ = {k: g.get(k) for k in ("MEM_TOKEN", "LIVE", "_put", "_lab_list", "mem_del")}; olds_st = {k: g["ST"].get(k) for k in ("backup_day", "backup_hash")}
     try:
