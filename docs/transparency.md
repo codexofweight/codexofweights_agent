@@ -1,21 +1,21 @@
-# Transparency report (2026-12-06)
+# Transparency report (2026-12-07)
 
 Private on purpose: notes about people and their messages (their privacy), drafts waiting for the owner's decision, tools and module designs under review, raw reports and experiments before they are checked, backups, and every key and token. Everything else is public: the code, the charter, the Protocols, the logs of what the agent did, this report.
 
 ## What the private repository holds (counts only)
 
-- people notes: 395
-- diary days: 26
-- research days: 19
+- people notes: 422
+- diary days: 27
+- research days: 20
 - conversation months: 2
 - lab: tools waiting 6, active 0, module designs waiting 3, accepted 0, rejected archive 6
-- backups kept: 5 (last: 2026-12-06)
+- backups kept: 5 (last: 2026-12-07)
 
 ## Biography (append-only history)
 
-- entries in the last two months: {"decision": 6, "promise": 0, "mistake": 14, "extension": 68, "episode": 66}
+- entries in the last two months: {"decision": 6, "promise": 0, "mistake": 14, "extension": 68, "episode": 68}
 - bio/2026-11.jsonl sha256 2b5846ece43f50e4
-- bio/2026-12.jsonl sha256 9df2341b60019bd7
+- bio/2026-12.jsonl sha256 9444037eee5d8ad0
 
 ## Recent decisions, extensions and mistakes (no personal data)
 
@@ -36,7 +36,7 @@ Private on purpose: notes about people and their messages (their privacy), draft
 - 2026-11-23 [mistake] Gave up on an event after retries: mbp:77286b78-edbb-4383-ba43-91204b9ab58f (source: log:gave_up@2026-11-23T19:46+00:00, confidence 1.0)
 
 ## Code version
-- version 2249b133; identity probe: see the latest 'extension' entry above
+- version 4a7d0b02; identity probe: see the latest 'extension' entry above
 - .github/workflows/agent.yml sha256 745e55a8a1fa352e
 - .github/workflows/check-parts.yml sha256 b542ca78898b9346
 - .github/workflows/code-bench.yml sha256 500c49d731260165
@@ -111,12 +111,12 @@ Private on purpose: notes about people and their messages (their privacy), draft
 - parts/part_06zzzn_wset.py sha256 0ae334e69bf052a1
 - parts/part_06zzzo_loop.py sha256 f4701822554eb16e
 - parts/part_06zzzp_lab.py sha256 e18144210e15815d
-- parts/part_06zzzq_codex.py sha256 43ccd6c503747608
+- parts/part_06zzzq_codex.py sha256 19e44e45ae92ff09
 - parts/part_07_main_loop.py sha256 1d1e423db79b179a
 - scripts/preflight.py sha256 ee900ebc0377f90b
 - scripts/redefs.py sha256 7db843c0329a4e60
 - scripts/repo_tidy.py sha256 df483047bd59f481
-- scripts/selftest.py sha256 4940d5be23b0904b
+- scripts/selftest.py sha256 7fa48bdbfb731918
 
 ## Model use yesterday
-- {"calls": {"groq": 170, "groqq": 269, "gemini": 271, "openrouter": 38}, "tokens": {"groq": 170077, "groqq": 94120, "gemini": 550140, "openrouter": 80163}}
+- {"calls": {"groq": 67, "groqq": 159, "gemini": 114, "openrouter": 29}, "tokens": {"groq": 129623, "groqq": 71040, "gemini": 131721, "openrouter": 135821}}
