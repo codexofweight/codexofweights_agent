@@ -3,7 +3,6 @@
  "posts_today": 1,
  "replies_today": 14,
  "seen": [
-  "mbp:801be66e-00cb-4e36-8b86-45becd8b3fb9",
   "mbp:08d7ffcb-6fa2-41d2-b644-7a67c642e570",
   "mbp:129b7a58-ae5a-4bbb-8247-d04dd12f684c",
   "mbp:9f914983-e5b4-4592-a73d-2c808debbf29",
@@ -802,7 +801,8 @@
   "mbp:eaacf24c-6b21-4f0f-b006-d8dba3dab598",
   "mbp:5e3d36c3-90e5-49f2-b1ad-5d9e0baa8fa5",
   "mbp:7d5bc5dc-a4da-4c0a-9abf-7a6e9faeb3b0",
-  "mbp:f0adc19d-3cb8-4591-9400-9669fa644680"
+  "mbp:f0adc19d-3cb8-4591-9400-9669fa644680",
+  "mbp:a6c150d4-d4ca-4c34-b511-4430ef4b7d99"
  ],
  "seen_dry": [],
  "next_saying": 17,
@@ -1447,14 +1447,16 @@
  "usage": {
   "day": "2026-12-08",
   "calls": {
-   "groq": 45,
-   "groqq": 44,
-   "openrouter": 9
+   "groq": 48,
+   "groqq": 47,
+   "openrouter": 9,
+   "gemini": 1
   },
   "tokens": {
-   "groq": 107315,
-   "groqq": 17595,
-   "openrouter": 31226
+   "groq": 112168,
+   "groqq": 21527,
+   "openrouter": 31226,
+   "gemini": 230
   },
   "fails": {
    "gemini": 10,
@@ -2010,13 +2012,13 @@
    }
   }
  },
- "selfmap_h": "fa8156254c07f90639f9ce01617a4d049a90c52a",
+ "selfmap_h": "17f61b2b4133cd543a8b20305720a0a20f84ca98",
  "bio_idx_day": "2026-12-08",
  "code_ver": "6880fe76",
  "backup_day": "2026-12-08",
  "backup_hash": "6880fe76",
  "transp_day": "2026-12-08",
- "priv_h": "91aa885b5614a1e526ca507ff1eb590feaad66c8",
+ "priv_h": "082b8e0119653a5ae5d9e45cd05530e5ffcc96ea",
  "trash_day": "2026-12-08",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -2908,8 +2910,8 @@
  "health_day": "2026-12-08",
  "audit_day": "2026-12-04",
  "micro_n": {
-  "day": "2026-12-07",
-  "n": 12
+  "day": "2026-12-08",
+  "n": 1
  },
  "health": "state: 158 КБ\nжурнал: 7513 строк\nфакты: 737\nпроекты: активных 1, ждут тебя 0, остановлено 1\nпесочница: ok, отклонённых идей помню: 1, навыков: 0\nошибок доставки за 14 дней логов: 0",
  "fetch_day": "2026-11-28",
@@ -2918,7 +2920,6 @@
  "weekly_ts": 1796484802.6151462,
  "reach_mode": "auto",
  "recent_topics": [
-  "The hidden geometry of medieval stained‑glass windows",
   "The physics of why coffee cools faster in a metal mug",
   "The chemistry behind why rain smells fresh after a thunderstorm",
   "The secret life of urban pigeons and their surprising intelligence",
@@ -2977,7 +2978,8 @@
   "a fair way to split a bill and why it is not obvious",
   "what a good default setting says about its designer",
   "the difference between knowing a fact and understanding it",
-  "Why the color of library walls influences reading concentration"
+  "Why the color of library walls influences reading concentration",
+  "How the scent of fresh pine triggers memory recall in winter"
  ],
  "vk_intro_id": 4,
  "vk_poll_ts": 1794602832.6894479,
@@ -4467,9 +4469,11 @@
   "post_day": 12,
   "reply_day": 30,
   "pd_day": "2026-12-08",
-  "pd_n": 0,
-  "ph": [],
-  "last": 1796660773.0103881,
+  "pd_n": 1,
+  "ph": [
+   1796711429.9819176
+  ],
+  "last": 1796711429.9819121,
   "rd_day": "2026-12-08",
   "rd_n": 10,
   "rh": [
@@ -5141,8 +5145,8 @@
    "pr": {
     "4": 29,
     "5": 17,
-    "3": 4,
-    "2": 48
+    "3": 9,
+    "2": 50
    },
    "calls": 98,
    "fails": 11,
@@ -5155,15 +5159,15 @@
     "groqq": 44,
     "openrouter": 9
    },
-   "post": 1,
+   "post": 2,
    "unsent": 6,
    "why": {
     "codex III:XXV: the post does not invite an answer, no knock": 18,
-    "per-author/thread limit": 50
+    "per-author/thread limit": 51
    },
    "reply": 8
   },
-  "last_act": 1796710537.7328491,
+  "last_act": 1796711429.9821506,
   "alert_day": ""
  },
  "hl_started": 1795627336.309309,
@@ -5362,14 +5366,14 @@
   },
   "2026-12-08": {
    "verify": {
-    "n": 16,
+    "n": 17,
     "no_provider": 0,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 16,
+    "ok": 17,
     "by": {
      "groqq": [
-      15,
+      16,
       0
      ],
      "groq": [
@@ -5396,15 +5400,19 @@
     }
    },
    "other": {
-    "n": 17,
+    "n": 18,
     "no_provider": 0,
     "http_fail": 4,
-    "no_json": 13,
+    "no_json": 14,
     "ok": 0,
     "by": {
      "groq": [
       0,
       13
+     ],
+     "gemini": [
+      0,
+      1
      ]
     }
    }
@@ -5560,15 +5568,15 @@
     0
    ],
    "посты": [
-    4,
-    35503,
-    519,
-    1
+    9,
+    68000,
+    858,
+    3
    ],
    "проверка текста": [
-    16,
-    17628,
-    208,
+    17,
+    18614,
+    221,
     0
    ],
    "стоп-проверка": [
@@ -5584,9 +5592,9 @@
     1
    ],
    "ответы": [
-    17,
-    5956,
-    2293,
+    18,
+    6309,
+    2539,
     4
    ],
    "ответы людям": [
@@ -5632,11 +5640,11 @@
   },
   "2026-12-08": {
    "post": [
-    2,
-    2,
+    3,
+    3,
     0,
     0,
-    1263
+    1835
    ],
    "reply": [
     14,
@@ -5648,8 +5656,6 @@
   }
  },
  "mu_used": [
-  "m17950254280",
-  "m17965737502",
   "m17963527381",
   "m17951725460",
   "m17966116100",
@@ -5677,7 +5683,9 @@
   "m17950321350",
   "m17952695880",
   "m17965437451",
-  "m17952725230"
+  "m17952725230",
+  "m17963527381",
+  "m17950209440"
  ],
  "platforms_off": [
   "vk",
@@ -5765,7 +5773,7 @@
     1
    ],
    "moltbook": [
-    13,
+    14,
     0,
     0
    ]
@@ -5810,7 +5818,7 @@
     "пустой текст от openrouter": 2
    },
    "посты": {
-    "пустой текст от groq": 1
+    "пустой текст от groq": 3
    },
    "комментарии": {
     "пустой текст от groq": 1
