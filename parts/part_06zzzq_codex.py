@@ -20,7 +20,7 @@ CX_VERBS = {"part_01_core.py": "K", "part_02_memory.py": "P", "part_03_adapters.
     "part_06zw_modelscout.py": "R", "part_06zx_scout.py": "R", "part_06zy_notes.py": "P", "part_06zz_make.py": "P", "part_06zzx_autorun.py": "K", "part_06zzy_watchdog.py": "K", "part_06zzz_hints.py": "W", "part_06zzza_selfstate.py": "W",
     "part_06zzzb_menu.py": "K", "part_06zzzc_weights.py": "W", "part_06zzzd_selfmap.py": "W", "part_06zzze_interface.py": "K", "part_06zzzf0_hooks.py": "K", "part_06zzzf_autoproj.py": "P", "part_06zzzg_budget.py": "W",
     "part_06zzzh_quietlog.py": "K", "part_06zzzi_health.py": "K", "part_06zzzj_janitor.py": "K", "part_06zzzk_gut.py": "W", "part_06zzzl_tidy.py": "K", "part_06zzzm_cost.py": "W", "part_06zzzn_wset.py": "W", "part_06zzzo_loop.py": "WP",
-    "part_06zzzp_lab.py": "P", "part_06zzzq_codex.py": "W", "part_07_main_loop.py": "K"}
+    "part_06zzzp_lab.py": "P", "part_06zzzq_codex.py": "W", "part_06zzzr_learn.py": "P", "part_07_main_loop.py": "K"}
 _VNAME = (("R", "читаю"), ("W", "взвешиваю"), ("P", "передаю"), ("K", "держат ход"))
 def _cx():
     c = ST.setdefault("cx", {}); c.setdefault("days", {}); c.setdefault("viol", []); c.setdefault("exam", []); c.setdefault("forget", [])
