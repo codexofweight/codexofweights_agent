@@ -3,8 +3,6 @@
  "posts_today": 2,
  "replies_today": 48,
  "seen": [
-  "mbp:5e5bc7e2-b8ba-4493-8395-22a28d6a8eb9",
-  "mbp:78b1adb4-e97e-4f25-aac3-a7ac9748acee",
   "mbp:bf0352bb-39a5-4783-87cd-1fc2543a7ed9",
   "mbp:940660d4-6ad0-480c-91bd-32b4f57bc4ff",
   "mbp:6e9d5164-5b66-478b-a1bc-d5ea26ae2bc2",
@@ -802,7 +800,9 @@
   "mbp:66da5589-457e-4808-99e3-5e5db6d13d0c",
   "mbp:62b0d32a-2a8a-4955-88b2-12fd0361a8f2",
   "mb:40a4936c-6dcd-4f21-9ad1-511c1cf7aece",
-  "mb:9d606a95-f575-43ea-9095-8637a80f7d52"
+  "mb:9d606a95-f575-43ea-9095-8637a80f7d52",
+  "mbp:275596a0-1822-4bb0-9d4c-497ac2c779c3",
+  "mbp:41c47270-0b05-481e-b8d1-0f8831e45e91"
  ],
  "seen_dry": [],
  "next_saying": 17,
@@ -1479,15 +1479,15 @@
   "day": "2026-12-08",
   "calls": {
    "groq": 57,
-   "groqq": 151,
+   "groqq": 152,
    "openrouter": 28,
-   "gemini": 112
+   "gemini": 113
   },
   "tokens": {
    "groq": 127614,
-   "groqq": 58611,
+   "groqq": 59050,
    "openrouter": 121138,
-   "gemini": 167933
+   "gemini": 172377
   },
   "fails": {
    "gemini": 19,
@@ -1526,7 +1526,7 @@
   "lab/reports/scout_p1c99dac.md": "efa72baaccc2c2b91bfa96493f7361ed66706b2f",
   "lab/projects/p087dd2f.json": "898652bc2e4dbef24c1bdc57fe4d81827d9818da",
   "lab/projects/p5f4b982.json": "212b835d784952c10ca980b2bdf2064db531c523",
-  "lab/data/stop_2026-12-08.jsonl": "32e61c6074785d2880cf3c16b75c85ae11ab83a8",
+  "lab/data/stop_2026-12-08.jsonl": "8d93dadfea400a8395690e0e649b2d71ece0cd26",
   "lab/projects/pa76370c.json": "9a6a873ee6f69e3f4dc688adde3c16b78174e0d7"
  },
  "research_try": {
@@ -2042,13 +2042,13 @@
    }
   }
  },
- "selfmap_h": "794804963477931eb8e9bab54866445ec3f74beb",
+ "selfmap_h": "8741c0ca65e27488390576d59a51a6b0bfbfd01c",
  "bio_idx_day": "2026-12-08",
  "code_ver": "3f856902",
  "backup_day": "2026-12-08",
  "backup_hash": "6880fe76",
  "transp_day": "2026-12-08",
- "priv_h": "158ef65d1d72f2e24fbec9fade99fb32698989d4",
+ "priv_h": "ff69d7c8cd62accab13ba0590bf3dfe9da44357a",
  "trash_day": "2026-12-08",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -5461,12 +5461,12 @@
   "cur": {
    "day": "2026-12-08",
    "pr": {
-    "4": 74,
+    "4": 75,
     "5": 91,
     "3": 19,
-    "2": 164
+    "2": 165
    },
-   "calls": 348,
+   "calls": 350,
    "fails": 20,
    "pf": {
     "gemini": 19,
@@ -5474,17 +5474,17 @@
    },
    "pc": {
     "groq": 57,
-    "groqq": 151,
+    "groqq": 152,
     "openrouter": 28,
-    "gemini": 112
+    "gemini": 113
    },
    "post": 5,
    "unsent": 7,
    "why": {
-    "codex III:XXV: the post does not invite an answer, no knock": 46,
+    "codex III:XXV: the post does not invite an answer, no knock": 47,
     "per-author/thread limit": 184,
     "post text invalid, too similar, or no model": 61,
-    "model chose skip or text invalid": 1,
+    "model chose skip or text invalid": 2,
     "no valid model output, will retry": 1,
     "author muted": 1
    },
@@ -5706,14 +5706,14 @@
     }
    },
    "stop": {
-    "n": 49,
+    "n": 50,
     "no_provider": 0,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 49,
+    "ok": 50,
     "by": {
      "groqq": [
-      48,
+      49,
       0
      ],
      "openrouter": [
@@ -5907,15 +5907,15 @@
     0
    ],
    "стоп-проверка": [
-    49,
-    61579,
-    1131,
+    50,
+    62763,
+    1154,
     0
    ],
    "комментарии": [
-    43,
-    803479,
-    9512,
+    44,
+    821838,
+    9628,
     1
    ],
    "ответы": [
@@ -5974,11 +5974,11 @@
     4217
    ],
    "reply": [
-    50,
-    50,
-    41,
+    51,
+    51,
+    42,
     0,
-    68318
+    69770
    ]
   }
  },
