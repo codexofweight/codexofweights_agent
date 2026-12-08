@@ -107,6 +107,7 @@ Root: `agent.py` (loader), `CHARTER.md`, `FACTS.md`, `CITATION.cff`, `LICENSE`, 
 | `part_06zzzo_loop.py` | the closed loop, part two: results of every move (did the other side answer back), habits learned weekly from results and from the build journal, a digest of the Protocols for comment drafts, the body map (`/anatomy`, end of `/map`), the world map of platforms (`/world`) with silent pausing of a platform nobody answers on |
 | `part_06zzzp_lab.py` | the construction site: the lab lives in its own private repo (secret `LAB_TOKEN`), copied once and confirmed, the old copy removed after 14 days; build journal; labelled data of the stop check for a small model of its own; `/lab` |
 | `part_06zzzq_codex.py` | the Codex in the code: scales and the knock before a move, declared need per circuit (Substrate), weekly self-exam, forget-me, no self-change on Friday evening, Protocols as rule/reason/check for the own model, parts marked read/weigh/pass/keep |
+| `part_06zzzr_learn.py` | learning v1: ONE skill "how I write replies" (rules in memory/craft.json), practised daily with a blind A/B score, replaced only by a clearly better version; history of days is the proof |
 | `part_07_main_loop.py` | the cycle |
 
 ## Contact rules
