@@ -766,4 +766,43 @@ def run(g):
         check("the same day changes nothing", not g["cx_day_roll"]())
     finally:
         g["today"] = t0_; g["ST"].update(st0_); g["ST"]["usage"] = u0_
+    # 14x: learning v1: ONE skill is practised daily and replaced only by a clearly better version
+    c0_ = (dict(g["CRAFT"]), list(g["CRAFT"]["rules"]), list(g["CRAFT"]["hist"])); o_ = {k: g[k] for k in ("llm", "guard_json", "mem_get", "mem_put", "_cr_rows", "tg")}; saved_, sent_ = [], []
+    try:
+        g["CRAFT"].update(v=1, rules=list(g["_CR_SEED"]), hist=[], loaded=True)
+        mk_ = lambda i, k, t, why="": {"kind": k, "their": ("Message number %d about how swarms choose a new nest site and why" % i) + " x" * 12, "text": t, "reason": why}
+        rows_ = [mk_(i, "reply", "I wonder if that holds " + str(i % 2)) for i in range(8)] + [mk_(20 + i, "blocked_by_verifier", "bad", "Invented number") for i in range(3)]
+        sh_, ops_, blk_ = g["craft_stats"](rows_)
+        check("stats: repeated openers and block reasons are counted without a model", sh_ == 1.0 and ops_[0][0] == "i wonder" and blk_[0][0] == "Invented number" and blk_[0][1] == 3, (sh_, ops_, blk_))
+        ex_ = g["craft_examples"](rows_, 4); check("examples: half come from blocked drafts, no duplicates", len(ex_) == 4 and sum(1 for r in rows_[8:] if r["their"][:300] in ex_) == 2, ex_)
+        check("accept: clear gain only", g["craft_accept"]([1, 1, 1, 0]) and not g["craft_accept"]([1, 0, 0, 0]) and not g["craft_accept"]([2, 2, 1, -2]) and not g["craft_accept"]([0.5, 0.5]), "")
+        g["_cr_rows"] = lambda: rows_; g["tg"] = lambda t, *a, **k: sent_.append(t); g["mem_get"] = lambda p: ("", None); g["mem_put"] = lambda p, t, sha, m="": saved_.append(json.loads(t)) or True
+        new_ = ["Quote one detail of the other message in your reply.", "Start every reply with a different word.", "Say you do not know when you do not know.", "Keep to three short sentences."]
+        g["llm"] = lambda s, u, **k: ("reply for " + ("NEWGUIDE" if "Quote one detail" in s else "OLDGUIDE"), "x:y")
+        def gj_(good):
+            def f(system, user, mt=1200, order=None, exclude=()):
+                if "improve a short guide" in system: return {"rules": new_}
+                n_ = len(json.loads(user)); return {"scores": [{"i": i + 1, "x": 3, "y": 3} for i in range(n_)]} if not good else None
+            return f
+        def judge_(better):
+            def f(system, user, mt=1200, order=None, exclude=()):
+                if "improve a short guide" in system: return {"rules": new_}
+                pairs = json.loads(user); out = []
+                for p_ in pairs:
+                    newx_ = "NEWGUIDE" in p_["X"]; out.append({"i": p_["i"], "x": (4 if newx_ == better else 2), "y": (2 if newx_ == better else 4)})
+                return {"scores": out}
+            return f
+        g["guard_json"] = judge_(False); r_ = g["craft_practice"](); check("a worse guide is rejected and the old one stays", r_ == "rejected" and g["CRAFT"]["v"] == 1 and g["CRAFT"]["rules"] == list(g["_CR_SEED"]) and not sent_, (r_, g["CRAFT"]["v"]))
+        g["guard_json"] = judge_(True); r_ = g["craft_practice"](); check("a better guide is accepted: version 2, saved, owner told", r_ == "accepted" and g["CRAFT"]["v"] == 2 and g["CRAFT"]["rules"] == new_ and saved_[-1]["v"] == 2 and len(sent_) == 1, (r_, g["CRAFT"]["v"], saved_[-1:] and saved_[-1]["v"]))
+        check("the history of days is kept with numbers", len(g["CRAFT"]["hist"]) == 2 and g["CRAFT"]["hist"][-1]["res"] == "accepted" and g["CRAFT"]["hist"][-1]["diff"] == 2.0 and g["CRAFT"]["hist"][0]["rep"] == 1.0, g["CRAFT"]["hist"])
+        cap_ = []; g["guard_json"] = lambda system, user, *a, **k: cap_.append(json.loads(user)) or None; g["_cr_judge"]([("Message %d about something long enough to hash differently" % i, "OLD", "NEW") for i in range(12)])
+        xs_ = sum(1 for q in cap_[0] if q["X"] == "NEW"); check("the judge sees the pair in a shuffled order (not always the new one first)", 2 <= xs_ <= 10, xs_)
+        g["guard_json"] = lambda *a, **k: None; check("no verdict: nothing changes", g["craft_practice"]() in ("no proposal", "no verdict") and g["CRAFT"]["v"] == 2, "")
+        g["mem_get"] = lambda p: (json.dumps({"v": 9, "rules": ["newer rule from memory one", "newer rule from memory two", "newer rule from memory three"]}), "sha"); g["CRAFT"].update(v=2)
+        check("a newer version in memory is never overwritten", g["craft_save"]() is False and g["CRAFT"]["v"] == 9, g["CRAFT"]["v"])
+        g["CRAFT"].update(v=3, rules=list(new_)); mc_ = g["mem_context"]("k", "swarm nest site choice question")
+        check("the guide reaches every reply (memory block)", "v3" in mc_ and "Quote one detail" in mc_, mc_[-200:])
+    finally:
+        g["CRAFT"].clear(); g["CRAFT"].update(c0_[0]); g["CRAFT"]["rules"] = c0_[1]; g["CRAFT"]["hist"] = c0_[2]
+        for k_, v_ in o_.items(): g[k_] = v_
     return bad
