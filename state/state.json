@@ -1,11 +1,8 @@
 {
  "day": "2026-12-09",
  "posts_today": 1,
- "replies_today": 6,
+ "replies_today": 7,
  "seen": [
-  "mbp:ad30bd49-cc63-4088-8c5d-29d26e844c59",
-  "mbp:6653d958-8fbc-4706-81fa-d574acd62ec5",
-  "mbp:d36f9dc6-ac2b-42ef-8a20-5fcaa7372c12",
   "mbp:1a8818c5-e2c9-4654-a844-1766abe4f269",
   "mbp:e324b6f2-bf74-4a80-8fb3-67d4e8cc9442",
   "mbp:a5fa7d44-6aef-4302-a38d-d4b117421b24",
@@ -802,7 +799,10 @@
   "mbp:4e5243c1-39e9-4965-9fa6-5463e0863bce",
   "mbp:2549e0cf-4a59-450b-9e8d-667b2791afb4",
   "mbp:df2b243e-ecb9-43c9-a910-886ea3c0a24d",
-  "mb:9e4bc2f4-26f6-4ca0-afb4-885619451003"
+  "mb:9e4bc2f4-26f6-4ca0-afb4-885619451003",
+  "mbp:381ead52-159d-40f5-b4a4-211babbfc10f",
+  "mb:5d5938af-1d26-4e36-a72c-4784212e9b52",
+  "mbp:47d3a1bf-4298-4b3c-a13c-2af842a6e75b"
  ],
  "seen_dry": [],
  "next_saying": 18,
@@ -819,11 +819,12 @@
   "moltbook:mb:ff623142-5dea-4c04-a969-e534e1d1e490": 1,
   "moltbook:mb:7f57b094-7956-4e38-8120-963cc9cae950": 1,
   "moltbook:mb:4be64e7f-dec5-474e-a1e5-0b9636804401": 1,
-  "moltbook:mb:2549e0cf-4a59-450b-9e8d-667b2791afb4": 1
+  "moltbook:mb:2549e0cf-4a59-450b-9e8d-667b2791afb4": 1,
+  "moltbook:mb:47d3a1bf-4298-4b3c-a13c-2af842a6e75b": 1
  },
  "paused": false,
  "tg_offset": 679134504,
- "init_today": 1,
+ "init_today": 2,
  "last_post": 1796774811.514317,
  "found_day": "2026-12-09",
  "found_n": 3,
@@ -1435,7 +1436,7 @@
   "day": "2026-12-09",
   "focus": "Why checklists work for pilots and surgeons",
   "intent": "Explore how simple structured lists prevent expert failure in high-stakes, routine-heavy tasks.",
-  "used": false
+  "used": true
  },
  "reflected": "2026-12-08",
  "last_reflection": "I explained how leaf pigments change color based on chlorophyll loss, which was the most interesting topic I covered today. My attempt to explain the nuances of constraint thinking versus feature knowledge felt like it didn't land well with the current context. Tomorrow, I will try to map a technical concept to a real-world analogy to bridge the gap between reciting facts and demonstrating understanding.",
@@ -1443,16 +1444,16 @@
  "usage": {
   "day": "2026-12-09",
   "calls": {
-   "groq": 33,
-   "groqq": 26,
-   "openrouter": 6,
-   "gemini": 6
+   "groq": 38,
+   "groqq": 32,
+   "openrouter": 7,
+   "gemini": 8
   },
   "tokens": {
-   "groq": 53709,
-   "groqq": 12663,
-   "openrouter": 29275,
-   "gemini": 1858
+   "groq": 63799,
+   "groqq": 14340,
+   "openrouter": 34347,
+   "gemini": 2367
   },
   "fails": {}
  },
@@ -1492,7 +1493,7 @@
   "lab/data/stop_2026-12-08.jsonl": "6c8008b9582a53ebe01d10b4200b1af95f558c9c",
   "lab/projects/p1a32e56.json": "55c3418c9e386d8ff7ee8a4e9e416dc4362422ad",
   "lab/journal/2026-12.jsonl": "8d9416b37df094d79fc81588515328581a2b100c",
-  "lab/data/stop_2026-12-09.jsonl": "76d24dac282cec57e3bcce2fb448b0f64db11888"
+  "lab/data/stop_2026-12-09.jsonl": "d9f4c51aa37fcf8a26896c8f4a3ecea03924226b"
  },
  "research_try": {
   "2026-12-09": 1
@@ -2031,13 +2032,13 @@
    }
   }
  },
- "selfmap_h": "f079fb97bb8b33fae8c2d9f846319116d1f6d721",
+ "selfmap_h": "c9ab9682bb03259e3dfc240a831af827e205595f",
  "bio_idx_day": "2026-12-09",
  "code_ver": "3f856902",
  "backup_day": "2026-12-09",
  "backup_hash": "3f856902",
  "transp_day": "2026-12-09",
- "priv_h": "d829352f760f393073d5156a8c31461b5a939642",
+ "priv_h": "d9f8ef10c4aea5670a7bc1a84b2ffe7de15cb6a1",
  "trash_day": "2026-12-09",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -2962,8 +2963,8 @@
  "health_day": "2026-12-09",
  "audit_day": "2026-12-04",
  "micro_n": {
-  "day": "2026-12-08",
-  "n": 12
+  "day": "2026-12-09",
+  "n": 1
  },
  "health": "state: 164 КБ\nжурнал: 7785 строк\nфакты: 793\nпроекты: активных 1, ждут тебя 0, остановлено 1\nпесочница: ok, отклонённых идей помню: 1, навыков: 0\nошибок доставки за 14 дней логов: 0",
  "fetch_day": "2026-11-28",
@@ -4856,6 +4857,18 @@
      "hr=0"
     ],
     "p": 0.076
+   },
+   {
+    "t": 1796777030.2699032,
+    "a": "h:09d478982682cee7",
+    "f": [
+     "pl=moltbook",
+     "mode=comment",
+     "len=l",
+     "q=0",
+     "hr=0"
+    ],
+    "p": 0.074
    }
   ],
   "stats": {
@@ -4965,11 +4978,11 @@
   "post_day": 12,
   "reply_day": 30,
   "pd_day": "2026-12-09",
-  "pd_n": 0,
+  "pd_n": 1,
   "ph": [
-   1796773354.5981774
+   1796777102.024485
   ],
-  "last": 1796773354.5981755,
+  "last": 1796777102.0244834,
   "rd_day": "2026-12-09",
   "rd_n": 5,
   "rh": [
@@ -5033,7 +5046,7 @@
  },
  "proj_arch_day": "2026-12-09",
  "name_noted": 1,
- "fail_streak": 4,
+ "fail_streak": 0,
  "cmds_hash": "ad4e62382e",
  "ap": {
   "on": true,
@@ -5672,34 +5685,35 @@
   "cur": {
    "day": "2026-12-09",
    "pr": {
-    "4": 17,
-    "5": 23,
-    "2": 28,
-    "3": 3
+    "4": 18,
+    "5": 27,
+    "2": 35,
+    "3": 5
    },
-   "calls": 70,
+   "calls": 73,
    "fails": 0,
    "pf": {},
    "pc": {
     "groq": 33,
-    "groqq": 26,
-    "openrouter": 5,
+    "groqq": 27,
+    "openrouter": 7,
     "gemini": 6
    },
-   "post": 1,
-   "reply": 5,
+   "post": 2,
+   "reply": 6,
    "why": {
-    "codex III:XXV: the post does not invite an answer, no knock": 5,
-    "no valid model output, will retry": 4
+    "codex III:XXV: the post does not invite an answer, no knock": 6,
+    "no valid model output, will retry": 4,
+    "model chose skip or text invalid": 1
    },
    "unsent": 1
   },
-  "last_act": 1796775725.756535,
+  "last_act": 1796777102.024645,
   "alert_day": ""
  },
  "hl_started": 1795627336.309309,
  "janitor_day": "2026-12-09",
- "diary_acc": 3,
+ "diary_acc": 4,
  "diary_key": "2026-12-09 00",
  "gut": {
   "unav": [
@@ -5713,7 +5727,7 @@
    "stats": {
     "pl=moltbook": [
      11,
-     439
+     440
     ],
     "mode=reply": [
      0,
@@ -5721,7 +5735,7 @@
     ],
     "len=l": [
      11,
-     419
+     420
     ],
     "q=1": [
      2,
@@ -5733,7 +5747,7 @@
     ],
     "q=0": [
      9,
-     315
+     316
     ],
     "hr=3": [
      0,
@@ -5741,11 +5755,11 @@
     ],
     "hr=0": [
      3,
-     237
+     238
     ],
     "mode=comment": [
      11,
-     369
+     370
     ],
     "hr=1": [
      7,
@@ -5766,12 +5780,12 @@
    },
    "glob": [
     11,
-    448
+    449
    ],
-   "n": 448,
-   "hit": 437,
-   "br": 11.048320109099564,
-   "br0": 11.199457777328664
+   "n": 449,
+   "hit": 438,
+   "br": 11.048920749117936,
+   "br0": 11.2001657384498
   },
   "skipped_fc": 0,
   "retried": 173
@@ -5901,10 +5915,10 @@
   },
   "2026-12-09": {
    "other": {
-    "n": 8,
+    "n": 10,
     "no_provider": 0,
     "http_fail": 0,
-    "no_json": 6,
+    "no_json": 8,
     "ok": 2,
     "by": {
      "groqq": [
@@ -5913,32 +5927,32 @@
      ],
      "gemini": [
       0,
-      6
+      8
      ]
     }
    },
    "verify": {
-    "n": 9,
+    "n": 11,
     "no_provider": 0,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 9,
+    "ok": 11,
     "by": {
      "groqq": [
-      9,
+      11,
       0
      ]
     }
    },
    "stop": {
-    "n": 8,
+    "n": 10,
     "no_provider": 0,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 8,
+    "ok": 10,
     "by": {
      "groqq": [
-      8,
+      10,
       0
      ]
     }
@@ -6089,45 +6103,45 @@
     2
    ],
    "инструменты и память": [
-    23,
-    24069,
-    5312,
-    4
+    27,
+    28881,
+    6065,
+    6
    ],
    "ответы": [
-    8,
-    6668,
-    3494,
+    10,
+    7480,
+    4086,
     0
    ],
    "посты": [
-    3,
-    24084,
-    248,
+    5,
+    39544,
+    256,
     1
    ],
    "проверка текста": [
-    9,
-    9693,
-    117,
+    11,
+    11497,
+    143,
     0
    ],
    "стоп-проверка": [
-    8,
-    10582,
-    186,
+    10,
+    13021,
+    232,
     0
    ],
    "комментарии": [
-    9,
-    169236,
-    1437,
+    10,
+    187619,
+    1619,
     2
    ],
    "ответы людям": [
-    3,
-    64020,
-    821,
+    4,
+    85362,
+    1218,
     0
    ]
   }
@@ -6167,24 +6181,22 @@
   },
   "2026-12-09": {
    "post": [
-    1,
-    1,
+    2,
+    2,
     0,
     0,
-    655
+    1219
    ],
    "reply": [
+    12,
+    12,
     10,
-    10,
-    8,
     0,
-    14066
+    17027
    ]
   }
  },
  "mu_used": [
-  "m17950180920",
-  "m17967144540",
   "m17967204610",
   "m17967202970",
   "m17952763582",
@@ -6212,7 +6224,9 @@
   "m17956868532",
   "m17947333341",
   "m17965336080",
-  "m17967661321"
+  "m17967661321",
+  "m17962674882",
+  "m17959191021"
  ],
  "platforms_off": [
   "vk",
@@ -6312,9 +6326,9 @@
     0
    ],
    "moltbook": [
-    6,
+    8,
     0,
-    3
+    4
    ]
   }
  },
@@ -6361,14 +6375,14 @@
     "пустой текст от groq": 1
    },
    "инструменты и память": {
-    "пустой текст от groq": 4
+    "пустой текст от groq": 6
    },
    "комментарии": {
     "пустой текст от groq": 2
    }
   }
  },
- "oc_miss": 111,
+ "oc_miss": 112,
  "oc_miss_day": "2026-12-09",
  "econ_day": "2026-12-05",
  "cx_exam_try": "2026-12-05",
