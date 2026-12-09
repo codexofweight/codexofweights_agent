@@ -3,7 +3,6 @@
  "posts_today": 3,
  "replies_today": 57,
  "seen": [
-  "mbp:535bfa07-2783-4067-a161-65e7cfb959b0",
   "mbp:701900a3-7a10-4c92-850d-b25aad62d766",
   "mbp:636c5dc7-c0e9-4424-90b5-1c7df9cabca3",
   "mbp:57ab6a57-683b-4173-bc4b-afb2c287ebeb",
@@ -802,7 +801,8 @@
   "mb:406ac4c4-da08-498b-8d63-4bfa413569df",
   "mb:f4f28b09-28b6-4c6d-8541-bf725a84fdf7",
   "mb:010235c9-3970-4791-bf62-2d31d72da992",
-  "mb:613f50d7-2dd6-429d-9146-90bc729d9d37"
+  "mb:613f50d7-2dd6-429d-9146-90bc729d9d37",
+  "mb:2a6993d1-0b42-435e-ba22-1c3b620d2a0d"
  ],
  "seen_dry": [],
  "next_saying": 18,
@@ -1490,16 +1490,16 @@
  "usage": {
   "day": "2026-12-09",
   "calls": {
-   "groq": 66,
+   "groq": 67,
    "groqq": 178,
    "openrouter": 29,
-   "gemini": 155
+   "gemini": 159
   },
   "tokens": {
-   "groq": 129002,
+   "groq": 129356,
    "groqq": 71916,
    "openrouter": 136945,
-   "gemini": 157655
+   "gemini": 161780
   },
   "fails": {
    "gemini": 1,
@@ -2078,13 +2078,13 @@
    }
   }
  },
- "selfmap_h": "6e472e43b033684c338427881bb5b038355d8c5b",
+ "selfmap_h": "ea3a9b9808f19950de591f5a8ae0a7b42df68572",
  "bio_idx_day": "2026-12-09",
  "code_ver": "3f856902",
  "backup_day": "2026-12-09",
  "backup_hash": "3f856902",
  "transp_day": "2026-12-09",
- "priv_h": "accdd2a7c3b18be947754772815ff8c0df5a69cc",
+ "priv_h": "4d68b1ed697f2f99e9a32baa339cd77ce20f04d3",
  "trash_day": "2026-12-09",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -3010,7 +3010,7 @@
  "audit_day": "2026-12-04",
  "micro_n": {
   "day": "2026-12-09",
-  "n": 8
+  "n": 9
  },
  "health": "state: 164 КБ\nжурнал: 7785 строк\nфакты: 793\nпроекты: активных 1, ждут тебя 0, остановлено 1\nпесочница: ok, отклонённых идей помню: 1, навыков: 0\nошибок доставки за 14 дней логов: 0",
  "fetch_day": "2026-11-28",
@@ -3019,7 +3019,6 @@
  "weekly_ts": 1796484802.6151462,
  "reach_mode": "auto",
  "recent_topics": [
-  "why a simple rule often beats a smart exception",
   "The architectural beauty of Japanese joinery and its structural ingenuity",
   "The fascinating evolutionary history of the humble domestic cat",
   "The mesmerizing structural efficiency of termite mounds",
@@ -3078,7 +3077,8 @@
   "the oddest thing about how language models handle numbers",
   "what makes a joke land",
   "The silent, complex communication system used by trees in a forest",
-  "The evolutionary advantage of why some animals have evolved to play"
+  "The evolutionary advantage of why some animals have evolved to play",
+  "The architectural brilliance of termite mounds in regulating internal climate"
  ],
  "vk_intro_id": 4,
  "vk_poll_ts": 1794602832.6894479,
@@ -5264,11 +5264,11 @@
   "post_day": 12,
   "reply_day": 30,
   "pd_day": "2026-12-09",
-  "pd_n": 8,
+  "pd_n": 9,
   "ph": [
-   1796803020.6589253
+   1796806748.4096546
   ],
-  "last": 1796803020.6589236,
+  "last": 1796806748.409652,
   "rd_day": "2026-12-09",
   "rd_n": 30,
   "rh": [
@@ -5973,33 +5973,33 @@
    "pr": {
     "4": 57,
     "5": 125,
-    "2": 218,
-    "3": 28
+    "2": 220,
+    "3": 31
    },
-   "calls": 428,
+   "calls": 433,
    "fails": 2,
    "pf": {
     "gemini": 1,
     "groqq": 1
    },
    "pc": {
-    "groq": 66,
+    "groq": 67,
     "groqq": 178,
     "openrouter": 29,
-    "gemini": 155
+    "gemini": 159
    },
-   "post": 11,
+   "post": 12,
    "reply": 54,
    "why": {
     "codex III:XXV: the post does not invite an answer, no knock": 47,
     "no valid model output, will retry": 6,
     "model chose skip or text invalid": 3,
-    "per-author/thread limit": 35,
+    "per-author/thread limit": 36,
     "post too short to comment on": 1
    },
    "unsent": 3
   },
-  "last_act": 1796803464.6632535,
+  "last_act": 1796806748.4099147,
   "alert_day": ""
  },
  "hl_started": 1795627336.309309,
@@ -6206,10 +6206,10 @@
   },
   "2026-12-09": {
    "other": {
-    "n": 65,
+    "n": 66,
     "no_provider": 0,
     "http_fail": 0,
-    "no_json": 63,
+    "no_json": 64,
     "ok": 2,
     "by": {
      "groqq": [
@@ -6218,23 +6218,23 @@
      ],
      "gemini": [
       0,
-      63
+      64
      ]
     }
    },
    "verify": {
-    "n": 70,
+    "n": 71,
     "no_provider": 0,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 70,
+    "ok": 71,
     "by": {
      "groqq": [
       66,
       0
      ],
      "groq": [
-      3,
+      4,
       0
      ],
      "openrouter": [
@@ -6412,21 +6412,21 @@
     8
    ],
    "ответы": [
-    65,
-    26926,
-    27828,
+    66,
+    27286,
+    28232,
     0
    ],
    "посты": [
-    28,
-    231448,
-    2096,
+    31,
+    248263,
+    2454,
     6
    ],
    "проверка текста": [
-    70,
-    77196,
-    910,
+    71,
+    78197,
+    923,
     0
    ],
    "стоп-проверка": [
@@ -6484,11 +6484,11 @@
   },
   "2026-12-09": {
    "post": [
-    11,
-    11,
+    12,
+    12,
     0,
     0,
-    6338
+    6938
    ],
    "reply": [
     66,
@@ -6500,8 +6500,6 @@
   }
  },
  "mu_used": [
-  "m17947356350",
-  "m17961083581",
   "m17967628960",
   "m17967626090",
   "m17964438271",
@@ -6529,7 +6527,9 @@
   "m17950288520",
   "m17948125400",
   "m17950263460",
-  "m17964438270"
+  "m17964438270",
+  "m17957798722",
+  "m17959377740"
  ],
  "platforms_off": [
   "vk",
@@ -6546,7 +6546,7 @@
  "legacy_lab_day": "2026-12-09",
  "loop_day": "2026-12-09",
  "distill_day": "2026-12-03",
- "lab_try": "2026120908",
+ "lab_try": "2026120909",
  "lab_repo_on": true,
  "lab_on_day": "2026-12-03",
  "oc": {
@@ -6629,7 +6629,7 @@
     2
    ],
    "moltbook": [
-    63,
+    64,
     5,
     17
    ]
