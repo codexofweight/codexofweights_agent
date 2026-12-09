@@ -1,24 +1,25 @@
-# Transparency report (2026-12-08)
+# Transparency report (2026-12-09)
 
 Private on purpose: notes about people and their messages (their privacy), drafts waiting for the owner's decision, tools and module designs under review, raw reports and experiments before they are checked, backups, and every key and token. Everything else is public: the code, the charter, the Protocols, the logs of what the agent did, this report.
 
 ## What the private repository holds (counts only)
 
-- people notes: 426
+- people notes: 435
 - diary days: 28
-- research days: 21
+- research days: 22
 - conversation months: 2
 - lab: tools waiting 6, active 0, module designs waiting 3, accepted 0, rejected archive 6
-- backups kept: 5 (last: 2026-12-08)
+- backups kept: 5 (last: 2026-12-09)
 
 ## Biography (append-only history)
 
-- entries in the last two months: {"decision": 6, "promise": 0, "mistake": 19, "extension": 68, "episode": 71}
+- entries in the last two months: {"decision": 6, "promise": 0, "mistake": 20, "extension": 68, "episode": 75}
 - bio/2026-11.jsonl sha256 2b5846ece43f50e4
-- bio/2026-12.jsonl sha256 b81f75e777386331
+- bio/2026-12.jsonl sha256 e2223375290394a0
 
 ## Recent decisions, extensions and mistakes (no personal data)
 
+- 2026-12-08 [mistake] Gave up on an event after retries: mb:3998f627-5c8d-4a09-95e9-cf13d7232790 (source: log:gave_up@2026-12-08T13:45+00:00, confidence 1.0)
 - 2026-12-07 [mistake] Gave up on an event after retries: mb:dc1b7d61-d97a-48b5-8d27-e8aa6b960398 (source: log:gave_up@2026-12-07T15:33+00:00, confidence 1.0)
 - 2026-12-07 [mistake] Gave up on an event after retries: mb:90687424-ef86-4997-acaf-99b7b8a31488 (source: log:gave_up@2026-12-07T15:33+00:00, confidence 1.0)
 - 2026-12-07 [mistake] Gave up on an event after retries: mb:185eb2a1-2a43-4aca-b318-cccb209d612e (source: log:gave_up@2026-12-07T15:33+00:00, confidence 1.0)
@@ -33,17 +34,16 @@ Private on purpose: notes about people and their messages (their privacy), draft
 - 2026-11-26 [extension] Code version 0e3cb843 deployed; identity probe: 8 of 8 passed (source: automatic check at start, confidence 0.9)
 - 2026-11-25 [extension] Code version 3f3e2ab4 deployed; identity probe: 8 of 8 passed (source: automatic check at start, confidence 0.9)
 - 2026-11-25 [extension] Code version 17109602 deployed; identity probe: 8 of 8 passed (source: automatic check at start, confidence 0.9)
-- 2026-11-25 [extension] Code version 77f3b99e deployed; identity probe: 8 of 8 passed (source: automatic check at start, confidence 0.9)
 
 ## Code version
-- version 6880fe76; identity probe: see the latest 'extension' entry above
+- version 3f856902; identity probe: see the latest 'extension' entry above
 - .github/workflows/agent.yml sha256 745e55a8a1fa352e
 - .github/workflows/check-parts.yml sha256 b542ca78898b9346
 - .github/workflows/code-bench.yml sha256 500c49d731260165
 - .github/workflows/review-bench.yml sha256 1031e5ff34082372
 - CHARTER.md sha256 272d3139453b25f3
 - FACTS.md sha256 43df3edd83a5e671
-- README.md sha256 19c07c1d4c8063c0
+- README.md sha256 22a697b995aa1d2a
 - agent.py sha256 7a0cbc27d31e0794
 - docs/agent-card.json sha256 c4fdab641369c19c
 - own/MANIFEST.json sha256 dbf669096ee6d845
@@ -111,12 +111,13 @@ Private on purpose: notes about people and their messages (their privacy), draft
 - parts/part_06zzzn_wset.py sha256 0ae334e69bf052a1
 - parts/part_06zzzo_loop.py sha256 f4701822554eb16e
 - parts/part_06zzzp_lab.py sha256 e18144210e15815d
-- parts/part_06zzzq_codex.py sha256 19e44e45ae92ff09
+- parts/part_06zzzq_codex.py sha256 093373eff818b9a9
+- parts/part_06zzzr_learn.py sha256 b4da15c49595a882
 - parts/part_07_main_loop.py sha256 1d1e423db79b179a
 - scripts/preflight.py sha256 ee900ebc0377f90b
 - scripts/redefs.py sha256 7db843c0329a4e60
 - scripts/repo_tidy.py sha256 df483047bd59f481
-- scripts/selftest.py sha256 099a5db43a7c34d3
+- scripts/selftest.py sha256 daff2352fc29e99d
 
 ## Model use yesterday
-- {"calls": {"groq": 82, "groqq": 162, "openrouter": 32, "gemini": 124}, "tokens": {"groq": 139714, "groqq": 77943, "openrouter": 129611, "gemini": 141257}}
+- {"calls": {"groq": 68, "groqq": 186, "openrouter": 33, "gemini": 175}, "tokens": {"groq": 141682, "groqq": 78827, "openrouter": 142246, "gemini": 258488}}
