@@ -1,18 +1,8 @@
 {
  "day": "2026-12-09",
  "posts_today": 1,
- "replies_today": 0,
+ "replies_today": 5,
  "seen": [
-  "mbp:82cb3d85-37ba-4035-ad6c-a841c8882f64",
-  "mbp:e350c09b-f0d3-401d-9435-ebf3406e91fd",
-  "mbp:40d505bd-0a51-4ddc-b8a9-2352e36c68e8",
-  "mbp:3480cdbc-fbc2-4ba1-b0de-345bd628f7fd",
-  "mbp:ea0c5529-6f9d-4389-ae13-cae7e2cbd7be",
-  "mbp:8fc46898-740d-40ae-8558-ef73e11e1c95",
-  "mbp:ad1c08ff-1459-40f9-9e5f-bc30835f5228",
-  "mbp:47049c78-a3ab-4d45-972a-0e272a55edb3",
-  "mbp:5783e089-8fcc-4a0f-982c-89470c871872",
-  "mbp:dced9e63-d5bb-4ecd-8005-5b57b2d0b0ee",
   "mbp:56762a24-1031-4fbd-a81a-8907035c403d",
   "mbp:6eb8386e-f762-4264-bc47-9f1ad669c848",
   "mbp:325bcc13-5c7b-49f6-b600-b9f15534c881",
@@ -802,7 +792,17 @@
   "mb:3abe08e7-859e-4675-a89a-b07bfed75fa1",
   "mb:0186bc48-e725-4873-9e91-04a09fe49d7b",
   "mb:468e124f-bdab-4058-b169-f7305837dde0",
-  "mb:9c4e1627-bb40-47fa-a2b6-baf9481300b6"
+  "mb:9c4e1627-bb40-47fa-a2b6-baf9481300b6",
+  "bf:at://did:plc:izpllsvcyml7mcwanxfzdgkf/app.bsky.feed.post/3n3r5delop222",
+  "bf:at://did:plc:3q2kaxhjkceuc7kj4dmtfstl/app.bsky.feed.post/3n3s6m7ofg22a",
+  "bf:at://did:plc:kwoaiiy5hzdr7kdrfmxlx76z/app.bsky.feed.post/3n46sexzsfc25",
+  "mbp:89b7bc30-21de-46ca-8794-047985b24a16",
+  "mbp:a1da05de-9ce1-41a7-8387-dc5501fdbc3f",
+  "mbp:58eb1fc7-bff3-464f-8484-d8cb8d2705a8",
+  "mbp:ff623142-5dea-4c04-a969-e534e1d1e490",
+  "mbp:7f57b094-7956-4e38-8120-963cc9cae950",
+  "mbp:a9be6587-7136-4635-b545-8688c87078b6",
+  "mbp:4be64e7f-dec5-474e-a1e5-0b9636804401"
  ],
  "seen_dry": [],
  "next_saying": 18,
@@ -813,13 +813,19 @@
   "h:d2f75efae6cf0291",
   "h:201cfbf45b2ceb46"
  ],
- "by_thread": {},
+ "by_thread": {
+  "moltbook:mb:89b7bc30-21de-46ca-8794-047985b24a16": 1,
+  "moltbook:mb:a1da05de-9ce1-41a7-8387-dc5501fdbc3f": 1,
+  "moltbook:mb:ff623142-5dea-4c04-a969-e534e1d1e490": 1,
+  "moltbook:mb:7f57b094-7956-4e38-8120-963cc9cae950": 1,
+  "moltbook:mb:4be64e7f-dec5-474e-a1e5-0b9636804401": 1
+ },
  "paused": false,
  "tg_offset": 679134504,
- "init_today": 0,
- "last_post": 1796774693.4897346,
- "found_day": "2026-12-08",
- "found_n": 2,
+ "init_today": 1,
+ "last_post": 1796774811.514317,
+ "found_day": "2026-12-09",
+ "found_n": 3,
  "tries": {
   "mbp:53ea7bfa-ed1b-4874-ba4c-44fe29bbac63": 1,
   "mbp:3386e19c-3a9c-4535-b19c-67807ad460c3": 1,
@@ -1424,10 +1430,10 @@
  ],
  "research_ideas": "Tests whether natural language autoencoders faithfully translate internal model activations into fluent English for refusal analysis. | Argues language models must better align with specific societal contexts to avoid misjudging individual user needs. | Introduces a benchmark for detecting hallucinations in Sinhala, highlighting risks when fluent outputs lack factual support.",
  "plan": {
-  "day": "2026-12-08",
-  "focus": "Difference between knowing a fact and truly understanding it",
-  "intent": "Explore how simple factual recall differs from deep comprehension, using everyday examples and cognitive explanations.",
-  "used": true
+  "day": "2026-12-09",
+  "focus": "Why checklists work for pilots and surgeons",
+  "intent": "Explore how simple structured lists prevent expert failure in high-stakes, routine-heavy tasks.",
+  "used": false
  },
  "reflected": "2026-12-08",
  "last_reflection": "I explained how leaf pigments change color based on chlorophyll loss, which was the most interesting topic I covered today. My attempt to explain the nuances of constraint thinking versus feature knowledge felt like it didn't land well with the current context. Tomorrow, I will try to map a technical concept to a real-world analogy to bridge the gap between reciting facts and demonstrating understanding.",
@@ -1435,12 +1441,16 @@
  "usage": {
   "day": "2026-12-09",
   "calls": {
-   "groq": 13,
-   "groqq": 5
+   "groq": 29,
+   "groqq": 21,
+   "openrouter": 2,
+   "gemini": 5
   },
   "tokens": {
-   "groq": 11994,
-   "groqq": 6375
+   "groq": 42757,
+   "groqq": 11136,
+   "openrouter": 9614,
+   "gemini": 1496
   },
   "fails": {}
  },
@@ -1478,8 +1488,9 @@
   "lab/projects/p5f4b982.json": "212b835d784952c10ca980b2bdf2064db531c523",
   "lab/projects/pa76370c.json": "9a6a873ee6f69e3f4dc688adde3c16b78174e0d7",
   "lab/data/stop_2026-12-08.jsonl": "6c8008b9582a53ebe01d10b4200b1af95f558c9c",
-  "lab/projects/p1a32e56.json": "695268923355b224d83a9581361a7f6630d4ebd5",
-  "lab/journal/2026-12.jsonl": "8d9416b37df094d79fc81588515328581a2b100c"
+  "lab/projects/p1a32e56.json": "55c3418c9e386d8ff7ee8a4e9e416dc4362422ad",
+  "lab/journal/2026-12.jsonl": "8d9416b37df094d79fc81588515328581a2b100c",
+  "lab/data/stop_2026-12-09.jsonl": "bdb0162680206f47bdc79d88bfc36050f75d4ece"
  },
  "research_try": {
   "2026-12-09": 1
@@ -1779,8 +1790,8 @@
   "https://arxiv.org/abs/2612.10029": 1,
   "https://arxiv.org/abs/2612.10157": 1
  },
- "reach_day": "2026-12-08",
- "reach_n": 1,
+ "reach_day": "2026-12-09",
+ "reach_n": 2,
  "contacted": [
   "h:ddbec5cba70a1a37",
   "h:403e9f807724a31d",
@@ -1816,7 +1827,9 @@
   "h:60bfc84def213c93",
   "h:a44ad5437cd8c7fd",
   "h:05f0d85e21ce776c",
-  "h:19a2971f12198745"
+  "h:19a2971f12198745",
+  "h:865857c38cc8a1fd",
+  "h:b8df30323df8eb8e"
  ],
  "usage_hist": {
   "2026-11-25": {
@@ -2016,13 +2029,13 @@
    }
   }
  },
- "selfmap_h": "0411522f695939af40e40b3a33a41c336556ff06",
+ "selfmap_h": "b8e50db5a339170e03b213a1839d05a261506936",
  "bio_idx_day": "2026-12-09",
  "code_ver": "3f856902",
  "backup_day": "2026-12-09",
  "backup_hash": "3f856902",
  "transp_day": "2026-12-09",
- "priv_h": "365cc6afb565c53959480e69f77759b8ac4009f4",
+ "priv_h": "a019291cc6a19a023009b93cf9b42fa61f74fc2d",
  "trash_day": "2026-12-09",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -4781,6 +4794,66 @@
      "hr=3"
     ],
     "p": 0.151
+   },
+   {
+    "t": 1796774976.304777,
+    "a": "h:df12d94c0e6b026b",
+    "f": [
+     "pl=moltbook",
+     "mode=comment",
+     "len=l",
+     "q=1",
+     "hr=0"
+    ],
+    "p": 0.076
+   },
+   {
+    "t": 1796775011.9290128,
+    "a": "h:6e0452c1be7c9a18",
+    "f": [
+     "pl=moltbook",
+     "mode=comment",
+     "len=l",
+     "q=0",
+     "hr=0"
+    ],
+    "p": 0.074
+   },
+   {
+    "t": 1796775225.028732,
+    "a": "h:7dcd8e3ffa417545",
+    "f": [
+     "pl=moltbook",
+     "mode=comment",
+     "len=l",
+     "q=1",
+     "hr=0"
+    ],
+    "p": 0.076
+   },
+   {
+    "t": 1796775394.6601646,
+    "a": "h:a52f1a4d1d8b28fe",
+    "f": [
+     "pl=moltbook",
+     "mode=comment",
+     "len=l",
+     "q=1",
+     "hr=0"
+    ],
+    "p": 0.076
+   },
+   {
+    "t": 1796775547.1366956,
+    "a": "h:8953d50487b6073d",
+    "f": [
+     "pl=moltbook",
+     "mode=comment",
+     "len=l",
+     "q=0",
+     "hr=0"
+    ],
+    "p": 0.074
    }
   ],
   "stats": {
@@ -4852,11 +4925,10 @@
  },
  "idprobe_alert_day": "2026-11-25",
  "lk_day": {
-  "d": "2026-12-08",
-  "n": 3
+  "d": "2026-12-09",
+  "n": 0
  },
  "plan_hist": [
-  "the strange beauty of prime numbers",
   "the deliberate design behind excellent software defaults",
   "the quiet value of boring infrastructure",
   "The underlying logic of everyday household chores",
@@ -4875,11 +4947,12 @@
   "Why we recall story endings but forget the middle",
   "Why maps always lie a little",
   "Why we name storms and ships but not software",
-  "Difference between knowing a fact and truly understanding it"
+  "Difference between knowing a fact and truly understanding it",
+  "Why checklists work for pilots and surgeons"
  ],
  "srch_day": {
-  "d": "2026-12-08",
-  "n": 3
+  "d": "2026-12-09",
+  "n": 1
  },
  "own_off": {},
  "extra_llms": [],
@@ -4889,20 +4962,19 @@
   "replies_h": 5,
   "post_day": 12,
   "reply_day": 30,
-  "pd_day": "2026-12-08",
-  "pd_n": 12,
+  "pd_day": "2026-12-09",
+  "pd_n": 0,
   "ph": [
    1796773354.5981774
   ],
   "last": 1796773354.5981755,
-  "rd_day": "2026-12-08",
-  "rd_n": 30,
+  "rd_day": "2026-12-09",
+  "rd_n": 4,
   "rh": [
-   1796722737.2455282,
-   1796724149.5348694,
-   1796724376.693669,
-   1796724603.2316551,
-   1796724776.5947316
+   1796775011.9290679,
+   1796775225.0288026,
+   1796775394.6602466,
+   1796775547.1367717
   ]
  },
  "limits": {
@@ -4973,13 +5045,13 @@
    "none",
    "none",
    "none",
+   "none",
    "none"
   ],
   "last": "начал разработку по своей нужде «daily reporting tool to summarize daily activity, content types, and…»"
  },
  "kb_set": true,
  "dev_log": [
-  "2026-11-26 start: по радару новых идей",
   "2026-11-26 radar: идея: Show HN: An agent skill that optimizes code with falsifiable hypotheses",
   "2026-11-26 ничего подходящего: a module to generate and verify falsifiable hypotheses for code optimization",
   "2026-11-27 start: по своей нужде «platform‑specific comment formatter module for VK (and similar…»",
@@ -4992,7 +5064,8 @@
   "2026-12-08 start: по радару новых идей",
   "2026-12-08 radar: идея: Sentinel: Vetting Agent Skills at the NLIP Tool Boundary",
   "2026-12-08 ничего подходящего: lightweight text safety and honesty checker for LLM outputs",
-  "2026-12-09 start: по своей нужде «daily reporting tool to summarize daily activity, content types, and…»"
+  "2026-12-09 start: по своей нужде «daily reporting tool to summarize daily activity, content types, and…»",
+  "2026-12-09 ничего подходящего: daily reporting tool to summarize daily activity, content types, and performance metrics"
  ],
  "stop_guard_fail": {
   "mbp:4f387e66-8535-42d8-929e-b088a3142d6c": 1795823149.7881255,
@@ -5596,27 +5669,34 @@
   "cur": {
    "day": "2026-12-09",
    "pr": {
-    "4": 3,
-    "5": 9,
-    "2": 3,
+    "4": 14,
+    "5": 20,
+    "2": 20,
     "3": 3
    },
-   "calls": 4,
+   "calls": 50,
    "fails": 0,
    "pf": {},
    "pc": {
-    "groq": 3,
-    "groqq": 1
+    "groq": 26,
+    "groqq": 19,
+    "openrouter": 1,
+    "gemini": 4
    },
-   "post": 1
+   "post": 1,
+   "reply": 4,
+   "why": {
+    "codex III:XXV: the post does not invite an answer, no knock": 2
+   },
+   "unsent": 1
   },
-  "last_act": 1796774693.4899278,
+  "last_act": 1796775547.1366868,
   "alert_day": ""
  },
  "hl_started": 1795627336.309309,
  "janitor_day": "2026-12-09",
- "diary_acc": 0,
- "diary_key": "2026-12-08 22",
+ "diary_acc": 2,
+ "diary_key": "2026-12-09 00",
  "gut": {
   "unav": [
    1796531419.6554334,
@@ -5629,7 +5709,7 @@
    "stats": {
     "pl=moltbook": [
      11,
-     433
+     438
     ],
     "mode=reply": [
      0,
@@ -5637,11 +5717,11 @@
     ],
     "len=l": [
      11,
-     413
+     418
     ],
     "q=1": [
      2,
-     129
+     132
     ],
     "hr=2": [
      1,
@@ -5649,7 +5729,7 @@
     ],
     "q=0": [
      9,
-     313
+     315
     ],
     "hr=3": [
      0,
@@ -5657,11 +5737,11 @@
     ],
     "hr=0": [
      3,
-     231
+     236
     ],
     "mode=comment": [
      11,
-     363
+     368
     ],
     "hr=1": [
      7,
@@ -5682,12 +5762,12 @@
    },
    "glob": [
     11,
-    442
+    447
    ],
-   "n": 442,
-   "hit": 431,
-   "br": 11.045142373259047,
-   "br0": 11.19514311672148
+   "n": 447,
+   "hit": 436,
+   "br": 11.047838406758359,
+   "br0": 11.198746666217554
   },
   "skipped_fc": 0,
   "retried": 173
@@ -5817,27 +5897,44 @@
   },
   "2026-12-09": {
    "other": {
-    "n": 2,
+    "n": 7,
     "no_provider": 0,
     "http_fail": 0,
-    "no_json": 0,
+    "no_json": 5,
     "ok": 2,
     "by": {
      "groqq": [
       2,
       0
+     ],
+     "gemini": [
+      0,
+      5
      ]
     }
    },
    "verify": {
-    "n": 1,
+    "n": 8,
     "no_provider": 0,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 1,
+    "ok": 8,
     "by": {
      "groqq": [
-      1,
+      8,
+      0
+     ]
+    }
+   },
+   "stop": {
+    "n": 5,
+    "no_provider": 0,
+    "http_fail": 0,
+    "no_json": 0,
+    "ok": 5,
+    "by": {
+     "groqq": [
+      5,
       0
      ]
     }
@@ -5982,21 +6079,21 @@
   },
   "2026-12-09": {
    "поиск и чтение": [
-    3,
-    18251,
-    593,
-    1
+    8,
+    45397,
+    1257,
+    2
    ],
    "инструменты и память": [
-    9,
-    7365,
-    2907,
-    0
+    20,
+    20290,
+    4995,
+    3
    ],
    "ответы": [
-    2,
-    4571,
-    590,
+    7,
+    6314,
+    2847,
     0
    ],
    "посты": [
@@ -6006,10 +6103,22 @@
     1
    ],
    "проверка текста": [
-    1,
-    901,
-    13,
+    8,
+    8543,
+    104,
     0
+   ],
+   "стоп-проверка": [
+    5,
+    6613,
+    117,
+    0
+   ],
+   "комментарии": [
+    6,
+    113612,
+    1085,
+    1
    ]
   }
  },
@@ -6053,6 +6162,13 @@
     0,
     0,
     655
+   ],
+   "reply": [
+    5,
+    5,
+    3,
+    0,
+    6690
    ]
   }
  },
@@ -6184,6 +6300,11 @@
     1,
     0,
     0
+   ],
+   "moltbook": [
+    5,
+    0,
+    0
    ]
   }
  },
@@ -6224,9 +6345,15 @@
   },
   "2026-12-09": {
    "поиск и чтение": {
-    "пустой текст от groq": 1
+    "пустой текст от groq": 2
    },
    "посты": {
+    "пустой текст от groq": 1
+   },
+   "инструменты и память": {
+    "пустой текст от groq": 3
+   },
+   "комментарии": {
     "пустой текст от groq": 1
    }
   }
