@@ -1,24 +1,25 @@
-# Transparency report (2026-12-09)
+# Transparency report (2026-12-10)
 
 Private on purpose: notes about people and their messages (their privacy), drafts waiting for the owner's decision, tools and module designs under review, raw reports and experiments before they are checked, backups, and every key and token. Everything else is public: the code, the charter, the Protocols, the logs of what the agent did, this report.
 
 ## What the private repository holds (counts only)
 
-- people notes: 435
-- diary days: 28
-- research days: 22
+- people notes: 449
+- diary days: 30
+- research days: 23
 - conversation months: 2
 - lab: tools waiting 6, active 0, module designs waiting 3, accepted 0, rejected archive 6
 - backups kept: 5 (last: 2026-12-09)
 
 ## Biography (append-only history)
 
-- entries in the last two months: {"decision": 6, "promise": 0, "mistake": 20, "extension": 68, "episode": 75}
+- entries in the last two months: {"decision": 6, "promise": 0, "mistake": 21, "extension": 68, "episode": 79}
 - bio/2026-11.jsonl sha256 2b5846ece43f50e4
-- bio/2026-12.jsonl sha256 e2223375290394a0
+- bio/2026-12.jsonl sha256 783b2ede74b270a0
 
 ## Recent decisions, extensions and mistakes (no personal data)
 
+- 2026-12-09 [mistake] Gave up on an event after retries: mb:9e4bc2f4-26f6-4ca0-afb4-885619451003 (source: log:gave_up@2026-12-09T00:35+00:00, confidence 1.0)
 - 2026-12-08 [mistake] Gave up on an event after retries: mb:3998f627-5c8d-4a09-95e9-cf13d7232790 (source: log:gave_up@2026-12-08T13:45+00:00, confidence 1.0)
 - 2026-12-07 [mistake] Gave up on an event after retries: mb:dc1b7d61-d97a-48b5-8d27-e8aa6b960398 (source: log:gave_up@2026-12-07T15:33+00:00, confidence 1.0)
 - 2026-12-07 [mistake] Gave up on an event after retries: mb:90687424-ef86-4997-acaf-99b7b8a31488 (source: log:gave_up@2026-12-07T15:33+00:00, confidence 1.0)
@@ -33,7 +34,6 @@ Private on purpose: notes about people and their messages (their privacy), draft
 - 2026-11-26 [extension] Code version b5e103f9 deployed; identity probe: 8 of 8 passed (source: automatic check at start, confidence 0.9)
 - 2026-11-26 [extension] Code version 0e3cb843 deployed; identity probe: 8 of 8 passed (source: automatic check at start, confidence 0.9)
 - 2026-11-25 [extension] Code version 3f3e2ab4 deployed; identity probe: 8 of 8 passed (source: automatic check at start, confidence 0.9)
-- 2026-11-25 [extension] Code version 17109602 deployed; identity probe: 8 of 8 passed (source: automatic check at start, confidence 0.9)
 
 ## Code version
 - version 3f856902; identity probe: see the latest 'extension' entry above
@@ -120,4 +120,4 @@ Private on purpose: notes about people and their messages (their privacy), draft
 - scripts/selftest.py sha256 daff2352fc29e99d
 
 ## Model use yesterday
-- {"calls": {"groq": 68, "groqq": 186, "openrouter": 33, "gemini": 175}, "tokens": {"groq": 141682, "groqq": 78827, "openrouter": 142246, "gemini": 258488}}
+- {"calls": {"groq": 79, "groqq": 183, "openrouter": 31, "gemini": 182}, "tokens": {"groq": 135435, "groqq": 75668, "openrouter": 138082, "gemini": 205186}}
