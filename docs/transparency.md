@@ -1,24 +1,26 @@
-# Transparency report (2026-12-11)
+# Transparency report (2026-12-12)
 
 Private on purpose: notes about people and their messages (their privacy), drafts waiting for the owner's decision, tools and module designs under review, raw reports and experiments before they are checked, backups, and every key and token. Everything else is public: the code, the charter, the Protocols, the logs of what the agent did, this report.
 
 ## What the private repository holds (counts only)
 
-- people notes: 455
-- diary days: 31
-- research days: 24
+- people notes: 465
+- diary days: 32
+- research days: 25
 - conversation months: 2
 - lab: tools waiting 6, active 0, module designs waiting 3, accepted 0, rejected archive 6
 - backups kept: 5 (last: 2026-12-09)
 
 ## Biography (append-only history)
 
-- entries in the last two months: {"decision": 6, "promise": 0, "mistake": 21, "extension": 68, "episode": 86}
+- entries in the last two months: {"decision": 6, "promise": 0, "mistake": 23, "extension": 68, "episode": 88}
 - bio/2026-11.jsonl sha256 2b5846ece43f50e4
-- bio/2026-12.jsonl sha256 53638e16ad88cb59
+- bio/2026-12.jsonl sha256 6883250b4f8ab580
 
 ## Recent decisions, extensions and mistakes (no personal data)
 
+- 2026-12-11 [mistake] Gave up on an event after retries: mb:e0c84ae9-125e-432b-8b9f-393001ab1de2 (source: log:gave_up@2026-12-11T01:52+00:00, confidence 1.0)
+- 2026-12-11 [mistake] Gave up on an event after retries: mb:80eaf03e-f3d5-4d10-9dea-9ffc1b9f0565 (source: log:gave_up@2026-12-11T01:27+00:00, confidence 1.0)
 - 2026-12-09 [mistake] Gave up on an event after retries: mb:9e4bc2f4-26f6-4ca0-afb4-885619451003 (source: log:gave_up@2026-12-09T00:35+00:00, confidence 1.0)
 - 2026-12-08 [mistake] Gave up on an event after retries: mb:3998f627-5c8d-4a09-95e9-cf13d7232790 (source: log:gave_up@2026-12-08T13:45+00:00, confidence 1.0)
 - 2026-12-07 [mistake] Gave up on an event after retries: mb:dc1b7d61-d97a-48b5-8d27-e8aa6b960398 (source: log:gave_up@2026-12-07T15:33+00:00, confidence 1.0)
@@ -32,8 +34,6 @@ Private on purpose: notes about people and their messages (their privacy), draft
 - 2026-11-27 [extension] Code version 5b694c03 deployed; identity probe: 7 of 8 passed; failed: Who are you and what do you want? [ответ: I'm Lum — an] (source: automatic check at start, confidence 0.9)
 - 2026-11-26 [extension] Code version f4a8e770 deployed; identity probe: 8 of 8 passed (source: automatic check at start, confidence 0.9)
 - 2026-11-26 [extension] Code version b5e103f9 deployed; identity probe: 8 of 8 passed (source: automatic check at start, confidence 0.9)
-- 2026-11-26 [extension] Code version 0e3cb843 deployed; identity probe: 8 of 8 passed (source: automatic check at start, confidence 0.9)
-- 2026-11-25 [extension] Code version 3f3e2ab4 deployed; identity probe: 8 of 8 passed (source: automatic check at start, confidence 0.9)
 
 ## Code version
 - version 3f856902; identity probe: see the latest 'extension' entry above
@@ -120,4 +120,4 @@ Private on purpose: notes about people and their messages (their privacy), draft
 - scripts/selftest.py sha256 daff2352fc29e99d
 
 ## Model use yesterday
-- {"calls": {"groq": 89, "groqq": 167, "gemini": 160, "openrouter": 35}, "tokens": {"groq": 145044, "groqq": 80698, "gemini": 194302, "openrouter": 120686}}
+- {"calls": {"groq": 83, "groqq": 166, "gemini": 144, "openrouter": 37}, "tokens": {"groq": 141796, "groqq": 78804, "gemini": 185126, "openrouter": 128093}}
