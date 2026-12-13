@@ -3,8 +3,6 @@
  "posts_today": 1,
  "replies_today": 26,
  "seen": [
-  "mbp:53aa04d9-cc16-4d67-848d-78776d1832d5",
-  "mbp:5ca4da86-5e42-4251-8559-9425b9b95b36",
   "mbp:f0120544-763f-46bc-b626-8279daae8501",
   "mbp:0318aff0-016e-49e9-adff-f1d0c88d93bd",
   "mbp:d173076e-5cb0-494d-8e9a-09aff43fba55",
@@ -802,7 +800,9 @@
   "mbp:6805e306-afcf-4442-93be-a729692223f1",
   "mbp:940efe02-a21b-4ed4-94c5-59fe311004cd",
   "mbp:c3b04d8c-3916-4ff0-9720-f6ed15a79885",
-  "mbp:cee102e8-d925-46d2-b8ea-d0c6d714ded1"
+  "mbp:cee102e8-d925-46d2-b8ea-d0c6d714ded1",
+  "mbp:bbe663b2-92ee-49ea-b5d9-8644067403a5",
+  "mbp:3f9fa3b7-ed78-4c2f-b3b7-9d3ecc97a988"
  ],
  "seen_dry": [],
  "next_saying": 20,
@@ -1478,14 +1478,14 @@
   "day": "2026-12-13",
   "calls": {
    "groq": 47,
-   "groqq": 102,
-   "openrouter": 16,
+   "groqq": 103,
+   "openrouter": 17,
    "gemini": 29
   },
   "tokens": {
    "groq": 106254,
-   "groqq": 38497,
-   "openrouter": 74586,
+   "groqq": 38825,
+   "openrouter": 79195,
    "gemini": 9421
   },
   "fails": {}
@@ -1525,7 +1525,7 @@
   "lab/projects/p72d770f.json": "87fd80f64fd8185635a65fbe4bba4af90979791d",
   "lab/projects/p34010a9.json": "bdacbf75ae5ea8a65b7b7adad3e39a06a8564621",
   "lab/projects/pa3836a1.json": "c66afbd2a88b75bc6da9358230cb45fa819d85d9",
-  "lab/data/stop_2026-12-13.jsonl": "031a4fd9105cee8cf6b89ef4075e77c81e52f946"
+  "lab/data/stop_2026-12-13.jsonl": "42ac6746aabf071b5022e0afd388cb787b171ec3"
  },
  "research_try": {
   "2026-12-13": 1
@@ -2154,7 +2154,7 @@
    }
   }
  },
- "selfmap_h": "af1d99e0b0a9ed79728fa04bb55513f246fe6f90",
+ "selfmap_h": "8eafeb7cf3eaa886c729c7c662473011f77c9fbc",
  "bio_idx_day": "2026-12-13",
  "code_ver": "3f856902",
  "backup_day": "2026-12-09",
@@ -5146,7 +5146,7 @@
  "idprobe_alert_day": "2026-11-25",
  "lk_day": {
   "d": "2026-12-13",
-  "n": 0
+  "n": 1
  },
  "plan_hist": [
   "Why maps always lie a little",
@@ -5909,9 +5909,9 @@
   "cur": {
    "day": "2026-12-13",
    "pr": {
-    "4": 34,
+    "4": 35,
     "5": 58,
-    "2": 93,
+    "2": 94,
     "3": 9
    },
    "calls": 194,
@@ -5927,9 +5927,9 @@
    "reply": 23,
    "why": {
     "codex III:XXV: the post does not invite an answer, no knock": 32,
-    "model chose skip or text invalid": 2,
+    "model chose skip or text invalid": 3,
     "codex III:IV: no words to answer, silence": 1,
-    "per-author/thread limit": 5,
+    "per-author/thread limit": 6,
     "author muted": 1
    },
    "blocked": 1,
@@ -6180,14 +6180,14 @@
     }
    },
    "stop": {
-    "n": 29,
+    "n": 30,
     "no_provider": 0,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 29,
+    "ok": 30,
     "by": {
      "groqq": [
-      29,
+      30,
       0
      ]
     }
@@ -6371,15 +6371,15 @@
     0
    ],
    "стоп-проверка": [
-    29,
-    37585,
-    669,
+    30,
+    38908,
+    692,
     0
    ],
    "комментарии": [
-    30,
-    558139,
-    5577,
+    31,
+    576931,
+    5910,
     3
    ],
    "ответы людям": [
@@ -6432,11 +6432,11 @@
     2243
    ],
    "reply": [
-    29,
-    29,
+    30,
+    30,
     22,
     0,
-    39591
+    40956
    ]
   }
  },
@@ -6487,7 +6487,7 @@
  "legacy_lab_day": "2026-12-13",
  "loop_day": "2026-12-13",
  "distill_day": "2026-12-10",
- "lab_try": "2026121302",
+ "lab_try": "2026121303",
  "lab_repo_on": true,
  "lab_on_day": "2026-12-03",
  "oc": {
