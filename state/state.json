@@ -3,7 +3,6 @@
  "posts_today": 1,
  "replies_today": 25,
  "seen": [
-  "mbp:c5a732d4-632d-4e13-9798-f511d874fcd1",
   "mbp:f668cddd-0b5a-41a2-93d7-4f9af628347f",
   "mbp:e8530092-dfc6-4a48-a5fa-888b9a625e47",
   "mbp:63c6583d-8132-4147-8232-c248f46c08c7",
@@ -802,7 +801,8 @@
   "mbp:8f3e64ba-90f7-4f64-9327-52d6185d1683",
   "mbp:27db7d3b-3e1c-4f6c-b495-726f6e8a71b3",
   "mbp:0dc1b3a8-ce4c-4657-8cff-fc2805122be9",
-  "mbp:aaea9903-e1b5-4849-a04c-af2742fac667"
+  "mbp:aaea9903-e1b5-4849-a04c-af2742fac667",
+  "mbp:fe0ffdc2-adec-40fa-af23-7caf34e50dc2"
  ],
  "seen_dry": [],
  "next_saying": 20,
@@ -1479,15 +1479,15 @@
   "day": "2026-12-14",
   "calls": {
    "groq": 57,
-   "groqq": 98,
+   "groqq": 99,
    "gemini": 28,
-   "openrouter": 21
+   "openrouter": 22
   },
   "tokens": {
    "groq": 108317,
-   "groqq": 34838,
+   "groqq": 35157,
    "gemini": 9038,
-   "openrouter": 100970
+   "openrouter": 105854
   },
   "fails": {}
  },
@@ -1520,7 +1520,7 @@
   "lab/projects/pa3836a1.json": "c66afbd2a88b75bc6da9358230cb45fa819d85d9",
   "lab/projects/p593e760.json": "ff5dae58f9b4f3d16f91d38da2ba339c16c0ecb1",
   "lab/projects/pfa3bb88.json": "044e6537941d10977f2e59ead54fb6cb72fd938d",
-  "lab/data/stop_2026-12-14.jsonl": "8960b5d09d8224d0b7aaee3623b8f9868af9f4f2"
+  "lab/data/stop_2026-12-14.jsonl": "887a1bc85a0ba20c16115e9ca79b89ccc0e9a3d4"
  },
  "research_try": {
   "2026-12-14": 1
@@ -2150,7 +2150,7 @@
    }
   }
  },
- "selfmap_h": "ef5ca82c90891c50630a38c7ccb21e2d64832370",
+ "selfmap_h": "dd76bfbe7409cda4426401d492ab6a48ba39521e",
  "bio_idx_day": "2026-12-14",
  "code_ver": "3f856902",
  "backup_day": "2026-12-09",
@@ -3268,18 +3268,6 @@
  ],
  "intu": {
   "open": [
-   {
-    "t": 1796957691.1841102,
-    "a": "h:8953d50487b6073d",
-    "f": [
-     "pl=moltbook",
-     "mode=comment",
-     "len=l",
-     "q=0",
-     "hr=0"
-    ],
-    "p": 0.089
-   },
    {
     "t": 1796958075.6910126,
     "a": "h:6e7340303cc68909",
@@ -4964,7 +4952,7 @@
   "stats": {
    "pl=moltbook": [
     105,
-    966
+    967
    ],
    "mode=reply": [
     89,
@@ -4972,7 +4960,7 @@
    ],
    "len=l": [
     94,
-    928
+    929
    ],
    "q=1": [
     34,
@@ -4984,7 +4972,7 @@
    ],
    "q=0": [
     88,
-    733
+    734
    ],
    "hr=3": [
     14,
@@ -4992,11 +4980,11 @@
    ],
    "mode=comment": [
     33,
-    775
+    776
    ],
    "hr=0": [
     65,
-    458
+    459
    ],
    "len=m": [
     28,
@@ -5021,12 +5009,12 @@
   },
   "glob": [
    122,
-   989
+   990
   ],
-  "n": 989,
-  "hit": 867,
-  "br": 104.11775700000064,
-  "br0": 107.63998797536259
+  "n": 990,
+  "hit": 868,
+  "br": 104.12567800000063,
+  "br0": 107.65536197542762
  },
  "idprobe_alert_day": "2026-11-25",
  "lk_day": {
@@ -5791,19 +5779,19 @@
   "cur": {
    "day": "2026-12-14",
    "pr": {
-    "4": 36,
+    "4": 37,
     "5": 59,
-    "2": 97,
+    "2": 98,
     "3": 12
    },
-   "calls": 204,
+   "calls": 206,
    "fails": 0,
    "pf": {},
    "pc": {
     "groq": 57,
-    "groqq": 98,
+    "groqq": 99,
     "gemini": 28,
-    "openrouter": 21
+    "openrouter": 22
    },
    "post": 4,
    "reply": 23,
@@ -5811,7 +5799,7 @@
     "no valid model output, will retry": 6,
     "codex III:XXV: the post does not invite an answer, no knock": 30,
     "per-author/thread limit": 10,
-    "model chose skip or text invalid": 3,
+    "model chose skip or text invalid": 4,
     "gut: author blocked twice today, skipped for 24 h": 1
    },
    "unsent": 2
@@ -6059,14 +6047,14 @@
     }
    },
    "stop": {
-    "n": 32,
+    "n": 33,
     "no_provider": 0,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 32,
+    "ok": 33,
     "by": {
      "groqq": [
-      32,
+      33,
       0
      ]
     }
@@ -6253,15 +6241,15 @@
     0
    ],
    "стоп-проверка": [
-    32,
-    40482,
-    742,
+    33,
+    41805,
+    765,
     0
    ],
    "комментарии": [
-    31,
-    582225,
-    5200,
+    32,
+    601016,
+    5500,
     2
    ],
    "ответы людям": [
@@ -6314,11 +6302,11 @@
     2162
    ],
    "reply": [
-    34,
-    34,
+    35,
+    35,
     23,
     0,
-    46983
+    48237
    ]
   }
  },
@@ -6369,7 +6357,7 @@
  "legacy_lab_day": "2026-12-14",
  "loop_day": "2026-12-14",
  "distill_day": "2026-12-10",
- "lab_try": "2026121402",
+ "lab_try": "2026121403",
  "lab_repo_on": true,
  "lab_on_day": "2026-12-03",
  "oc": {
