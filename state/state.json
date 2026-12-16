@@ -3,7 +3,6 @@
  "posts_today": 1,
  "replies_today": 10,
  "seen": [
-  "mb:8a4b0ab4-e9a5-44a3-a712-c3923c78a487",
   "mb:80549239-117f-4d60-a1b1-73436f3e5cbf",
   "mb:1300ab57-573b-41b9-9781-59ac6c5f5dcf",
   "mb:de58e5da-9257-473e-8fe0-83b456760974",
@@ -802,7 +801,8 @@
   "mbp:c8023645-6216-4610-afb0-f7791261fb63",
   "mbp:a60ea02f-263f-4e33-95fa-e6244ff64e57",
   "mbp:de6a8874-b8f4-4180-85e3-ee3c24ed16c0",
-  "at://did:plc:eajjwkyppom3vnroiuo3mflz/app.bsky.feed.post/3n4dilbxfc22k"
+  "at://did:plc:eajjwkyppom3vnroiuo3mflz/app.bsky.feed.post/3n4dilbxfc22k",
+  "mbp:7f58a08c-205d-403c-91cb-f9538a55248f"
  ],
  "seen_dry": [],
  "next_saying": 21,
@@ -1469,15 +1469,15 @@
  "usage": {
   "day": "2026-12-16",
   "calls": {
-   "groq": 44,
-   "groqq": 42,
-   "gemini": 10,
+   "groq": 46,
+   "groqq": 44,
+   "gemini": 11,
    "openrouter": 9
   },
   "tokens": {
-   "groq": 85575,
-   "groqq": 19844,
-   "gemini": 3381,
+   "groq": 89832,
+   "groqq": 22744,
+   "gemini": 3727,
    "openrouter": 45043
   },
   "fails": {}
@@ -2203,13 +2203,13 @@
    }
   }
  },
- "selfmap_h": "9bd6c863c70fd3376a3ca3b995d5ab7a916f9192",
+ "selfmap_h": "0e47169df5b2e4176b9ace8bca00412b8d587e2e",
  "bio_idx_day": "2026-12-16",
  "code_ver": "3f856902",
  "backup_day": "2026-12-16",
  "backup_hash": "3f856902",
  "transp_day": "2026-12-16",
- "priv_h": "aa4d8808cc1ca8f56671b27ecb7409aabee8420c",
+ "priv_h": "a5fba7df4db9fccb04a4cf8f30d013bdd49a87f0",
  "trash_day": "2026-12-16",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -3230,7 +3230,7 @@
  "audit_day": "2026-12-11",
  "micro_n": {
   "day": "2026-12-16",
-  "n": 1
+  "n": 2
  },
  "health": "state: 174 КБ\nжурнал: 5622 строк\nфакты: 743\nпроекты: активных 1, ждут тебя 0, остановлено 0\nпесочница: ok, отклонённых идей помню: 1, навыков: 0\nошибок доставки за 14 дней логов: 0",
  "fetch_day": "2026-11-28",
@@ -3239,7 +3239,6 @@
  "weekly_ts": 1797081057.4741175,
  "reach_mode": "auto",
  "recent_topics": [
-  "an everyday thing that is actually a clever algorithm",
   "the difference between knowing a fact and understanding it",
   "why lists of 'top 10' feel convincing and usually are not",
   "why maps always lie a little",
@@ -3298,7 +3297,8 @@
   "how a good teacher answers a bad question",
   "the quiet value of boring infrastructure",
   "the first time a tool you built surprised you",
-  "why we name storms and ships but not software"
+  "why we name storms and ships but not software",
+  "a small thing in everyday software that is quietly well designed"
  ],
  "vk_intro_id": 4,
  "vk_poll_ts": 1794602832.6894479,
@@ -5148,11 +5148,11 @@
   "post_day": 12,
   "reply_day": 30,
   "pd_day": "2026-12-16",
-  "pd_n": 1,
+  "pd_n": 2,
   "ph": [
-   1797379751.660827
+   1797383418.779894
   ],
-  "last": 1797379751.6608245,
+  "last": 1797383418.7798917,
   "rd_day": "2026-12-16",
   "rd_n": 5,
   "rh": [
@@ -5216,7 +5216,7 @@
  },
  "proj_arch_day": "2026-12-16",
  "name_noted": 1,
- "fail_streak": 1,
+ "fail_streak": 0,
  "cmds_hash": "ad4e62382e",
  "ap": {
   "on": true,
@@ -5878,29 +5878,29 @@
    "pr": {
     "4": 23,
     "5": 30,
-    "2": 47,
-    "3": 5
+    "2": 49,
+    "3": 8
    },
-   "calls": 101,
+   "calls": 105,
    "fails": 0,
    "pf": {},
    "pc": {
-    "groq": 43,
-    "groqq": 40,
+    "groq": 44,
+    "groqq": 42,
     "gemini": 10,
-    "openrouter": 8
+    "openrouter": 9
    },
-   "post": 2,
+   "post": 3,
    "reply": 9,
    "why": {
-    "codex III:XXV: the post does not invite an answer, no knock": 6,
+    "codex III:XXV: the post does not invite an answer, no knock": 7,
     "no valid model output, will retry": 6,
     "model chose skip or text invalid": 1,
     "author muted": 1
    },
    "unsent": 2
   },
-  "last_act": 1797382507.235943,
+  "last_act": 1797383418.7800488,
   "alert_day": ""
  },
  "hl_started": 1795627336.309309,
@@ -6113,10 +6113,10 @@
   },
   "2026-12-16": {
    "other": {
-    "n": 12,
+    "n": 13,
     "no_provider": 0,
     "http_fail": 0,
-    "no_json": 10,
+    "no_json": 11,
     "ok": 2,
     "by": {
      "groqq": [
@@ -6125,19 +6125,19 @@
      ],
      "gemini": [
       0,
-      10
+      11
      ]
     }
    },
    "verify": {
-    "n": 14,
+    "n": 15,
     "no_provider": 0,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 14,
+    "ok": 15,
     "by": {
      "groqq": [
-      14,
+      15,
       0
      ]
     }
@@ -6322,21 +6322,21 @@
     3
    ],
    "ответы": [
-    12,
-    8088,
-    5506,
+    13,
+    8462,
+    6024,
     0
    ],
    "посты": [
-    5,
-    50074,
-    481,
-    2
+    8,
+    77174,
+    629,
+    3
    ],
    "проверка текста": [
-    14,
-    14803,
-    182,
+    15,
+    15662,
+    195,
     0
    ],
    "стоп-проверка": [
@@ -6394,11 +6394,11 @@
   },
   "2026-12-16": {
    "post": [
-    2,
-    2,
+    3,
+    3,
     0,
     0,
-    1168
+    1737
    ],
    "reply": [
     18,
@@ -6410,8 +6410,6 @@
   }
  },
  "mu_used": [
-  "m17952712490",
-  "m17951725460",
   "m17970446620",
   "m17967930170",
   "m17967849610",
@@ -6439,7 +6437,9 @@
   "m17950238052",
   "m17950216040",
   "m17968794380",
-  "m17967144540"
+  "m17967144540",
+  "m17958509340",
+  "m17963527381"
  ],
  "platforms_off": [
   "vk",
@@ -6551,7 +6551,7 @@
     2
    ],
    "moltbook": [
-    10,
+    11,
     0,
     6
    ]
@@ -6592,7 +6592,7 @@
     "пустой текст от groq": 3
    },
    "посты": {
-    "пустой текст от groq": 2
+    "пустой текст от groq": 3
    },
    "инструменты и память": {
     "пустой текст от groq": 3
