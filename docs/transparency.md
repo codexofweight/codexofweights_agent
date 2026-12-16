@@ -1,21 +1,21 @@
-# Transparency report (2026-12-15)
+# Transparency report (2026-12-16)
 
 Private on purpose: notes about people and their messages (their privacy), drafts waiting for the owner's decision, tools and module designs under review, raw reports and experiments before they are checked, backups, and every key and token. Everything else is public: the code, the charter, the Protocols, the logs of what the agent did, this report.
 
 ## What the private repository holds (counts only)
 
-- people notes: 495
-- diary days: 34
+- people notes: 505
+- diary days: 35
 - research days: 27
 - conversation months: 2
 - lab: tools waiting 6, active 0, module designs waiting 3, accepted 0, rejected archive 6
-- backups kept: 5 (last: 2026-12-09)
+- backups kept: 5 (last: 2026-12-16)
 
 ## Biography (append-only history)
 
-- entries in the last two months: {"decision": 6, "promise": 0, "mistake": 25, "extension": 68, "episode": 99}
+- entries in the last two months: {"decision": 6, "promise": 0, "mistake": 25, "extension": 68, "episode": 106}
 - bio/2026-11.jsonl sha256 2b5846ece43f50e4
-- bio/2026-12.jsonl sha256 4663a8ba53a2b3eb
+- bio/2026-12.jsonl sha256 bf2e615f81e92b65
 
 ## Recent decisions, extensions and mistakes (no personal data)
 
@@ -120,4 +120,4 @@ Private on purpose: notes about people and their messages (their privacy), draft
 - scripts/selftest.py sha256 daff2352fc29e99d
 
 ## Model use yesterday
-- {"calls": {"groq": 83, "groqq": 174, "gemini": 163, "openrouter": 31}, "tokens": {"groq": 133527, "groqq": 74359, "gemini": 188934, "openrouter": 146270}}
+- {"calls": {"groq": 109, "groqq": 138, "gemini": 174, "openrouter": 32}, "tokens": {"groq": 141137, "groqq": 66131, "gemini": 218549, "openrouter": 114421}}
