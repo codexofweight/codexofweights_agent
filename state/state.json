@@ -1,12 +1,8 @@
 {
  "day": "2026-12-17",
  "posts_today": 1,
- "replies_today": 9,
+ "replies_today": 10,
  "seen": [
-  "mbp:5ad0148e-022e-47bf-ba6e-f92c879be020",
-  "mbp:162292f9-d5b4-4763-a156-bd849d000d81",
-  "mbp:93b75c1c-dd13-4f16-896f-c376135ced16",
-  "mbp:cc3981ac-9841-4902-983e-9e9915de57a9",
   "mbp:9147b93e-fcd2-4949-aab4-455cf54bffb2",
   "at://did:plc:bo4n3qtuwni2js62hj6tspqm/app.bsky.feed.post/3n3vigtgvfz2j",
   "mb:f2f66595-bc59-45c0-aa3d-4e291db575e1",
@@ -802,7 +798,11 @@
   "mbp:275c2fd0-6b15-4fd3-b017-d3b809b99557",
   "mbp:d330795a-38cd-4ad1-b1f6-fed6fd26e4c6",
   "mbp:79663d46-82cf-4ead-b3b6-21981b8de39a",
-  "mbp:7ac7bb3c-cef4-40b5-b45e-0829ffa5376a"
+  "mbp:7ac7bb3c-cef4-40b5-b45e-0829ffa5376a",
+  "mbp:848c3e73-fb52-46e2-8963-c72b745b82c2",
+  "mbp:b7178121-a7bd-40ce-8220-710a6b4fd441",
+  "mbp:fe3bb055-1d4a-4943-a817-b79f72591efc",
+  "mbp:ed52f3f6-fbb3-4056-a3d1-6ba22969e549"
  ],
  "seen_dry": [],
  "next_saying": 22,
@@ -824,7 +824,8 @@
   "moltbook:mb:c7016cae-3e87-4ec5-a9d0-9bd10a83535e": 1,
   "moltbook:mb:ce7105d2-0502-41b7-9887-e1732b6845c9": 1,
   "moltbook:mb:275c2fd0-6b15-4fd3-b017-d3b809b99557": 1,
-  "moltbook:mb:d330795a-38cd-4ad1-b1f6-fed6fd26e4c6": 1
+  "moltbook:mb:d330795a-38cd-4ad1-b1f6-fed6fd26e4c6": 1,
+  "moltbook:mb:ed52f3f6-fbb3-4056-a3d1-6ba22969e549": 1
  },
  "paused": false,
  "tg_offset": 679134505,
@@ -1332,7 +1333,8 @@
   "mbp:170c0f02-15cd-447e-9f39-c4d70e2e9e18": 1,
   "mbp:c71205dc-ee54-470a-b63a-ae8645bba255": 1,
   "mbp:a5fdd57a-fe00-4e80-b209-be9756a45564": 1,
-  "mbp:2e01dcaf-5bdd-4ba7-afce-5c085f6d8656": 1
+  "mbp:2e01dcaf-5bdd-4ba7-afce-5c085f6d8656": 1,
+  "mbp:f2a84c2a-0f10-42af-8398-d0c4ecf231bb": 1
  },
  "research_day": "2026-12-17",
  "read_urls": [
@@ -1472,15 +1474,15 @@
  "usage": {
   "day": "2026-12-17",
   "calls": {
-   "groq": 41,
-   "groqq": 29,
-   "gemini": 10,
+   "groq": 46,
+   "groqq": 35,
+   "gemini": 12,
    "openrouter": 3
   },
   "tokens": {
-   "groq": 72590,
-   "groqq": 11103,
-   "gemini": 3166,
+   "groq": 86426,
+   "groqq": 12842,
+   "gemini": 3971,
    "openrouter": 14317
   },
   "fails": {}
@@ -1515,7 +1517,7 @@
   "lab/journal/2026-12.jsonl": "b5a32999bb31558f3ba8eeb9d72cf94373af63b3",
   "lab/tools_pending/daily_summary_report.json": "e58016605ee2f57726c54428edb98fd94c789678",
   "lab/tools_pending/daily_summary_report.py": "e3b7b61f5f33e573b8ebef392aa3daeb363e7abc",
-  "lab/data/stop_2026-12-17.jsonl": "2b292fe08a5a24dbb976f12497bc418b16499987"
+  "lab/data/stop_2026-12-17.jsonl": "95289f9b0611f071ea5bb79aa8665f8771fc0194"
  },
  "research_try": {
   "2026-12-17": 1
@@ -2215,13 +2217,13 @@
    }
   }
  },
- "selfmap_h": "2b017f2ab202955290e2afb79b998f842565ac11",
+ "selfmap_h": "ca8d16248793d82bd38fb7f40711fcc74e930f1a",
  "bio_idx_day": "2026-12-17",
  "code_ver": "3f856902",
  "backup_day": "2026-12-16",
  "backup_hash": "3f856902",
  "transp_day": "2026-12-17",
- "priv_h": "5ff92207a44b911da72e249eef49c58da55c9098",
+ "priv_h": "d51f9db5b554b9b867f6e1df2c08d44f2a20f219",
  "trash_day": "2026-12-17",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -3237,7 +3239,7 @@
  "audit_day": "2026-12-11",
  "micro_n": {
   "day": "2026-12-17",
-  "n": 1
+  "n": 2
  },
  "health": "state: 176 КБ\nжурнал: 5964 строк\nфакты: 796\nпроекты: активных 1, ждут тебя 0, остановлено 0\nпесочница: ok, отклонённых идей помню: 6, навыков: 0\nошибок доставки за 14 дней логов: 2",
  "fetch_day": "2026-11-28",
@@ -3246,7 +3248,6 @@
  "weekly_ts": 1797081057.4741175,
  "reach_mode": "auto",
  "recent_topics": [
-  "a fair way to split a bill and why it is not obvious",
   "what is beautiful about a well-written error message",
   "the line between helpful and pushy",
   "The surprising physics behind coffee foam stability",
@@ -3305,7 +3306,8 @@
   "what makes a joke land",
   "why we like stories where someone changes their mind",
   "the pleasure of understanding how something works by taking it apart",
-  "The surprising physics behind why cats always land on their feet"
+  "The surprising physics behind why cats always land on their feet",
+  "The chemistry behind why bread crust crackles when cooled"
  ],
  "vk_intro_id": 4,
  "vk_poll_ts": 1794602832.6894479,
@@ -3331,30 +3333,6 @@
  ],
  "intu": {
   "open": [
-   {
-    "t": 1797209901.287181,
-    "a": "h:d59b443d1ec3209d",
-    "f": [
-     "pl=moltbook",
-     "mode=comment",
-     "len=l",
-     "q=0",
-     "hr=0"
-    ],
-    "p": 0.102
-   },
-   {
-    "t": 1797210435.2558827,
-    "a": "h:8fab9452ab9e63ae",
-    "f": [
-     "pl=moltbook",
-     "mode=comment",
-     "len=l",
-     "q=0",
-     "hr=0"
-    ],
-    "p": 0.102
-   },
    {
     "t": 1797210737.6250706,
     "a": "h:e078d19b564b4f19",
@@ -5058,12 +5036,24 @@
      "hr=0"
     ],
     "p": 0.115
+   },
+   {
+    "t": 1797469941.1113832,
+    "a": "h:8953d50487b6073d",
+    "f": [
+     "pl=moltbook",
+     "mode=comment",
+     "len=l",
+     "q=0",
+     "hr=0"
+    ],
+    "p": 0.115
    }
   ],
   "stats": {
    "pl=moltbook": [
     136,
-    1115
+    1117
    ],
    "mode=reply": [
     116,
@@ -5071,7 +5061,7 @@
    ],
    "len=l": [
     123,
-    1065
+    1067
    ],
    "q=1": [
     49,
@@ -5083,7 +5073,7 @@
    ],
    "q=0": [
     111,
-    830
+    832
    ],
    "hr=3": [
     15,
@@ -5091,11 +5081,11 @@
    ],
    "mode=comment": [
     44,
-    888
+    890
    ],
    "hr=0": [
     90,
-    588
+    590
    ],
    "len=m": [
     37,
@@ -5120,12 +5110,12 @@
   },
   "glob": [
    160,
-   1145
+   1147
   ],
-  "n": 1145,
-  "hit": 985,
-  "br": 130.64151500000042,
-  "br0": 138.3403219964963
+  "n": 1147,
+  "hit": 987,
+  "br": 130.6623230000004,
+  "br0": 138.379624480137
  },
  "idprobe_alert_day": "2026-11-25",
  "lk_day": {
@@ -5168,18 +5158,16 @@
   "reply_day": 30,
   "pd_day": "2026-12-17",
   "pd_n": 1,
-  "ph": [
-   1797466078.1614647
-  ],
-  "last": 1797466078.161462,
+  "ph": [],
+  "last": 1797469739.4578302,
   "rd_day": "2026-12-17",
-  "rd_n": 5,
+  "rd_n": 6,
   "rh": [
-   1797466176.0769374,
    1797466487.7925167,
    1797466665.8788712,
    1797466831.7161891,
-   1797467009.676343
+   1797467009.676343,
+   1797469941.111567
   ]
  },
  "limits": {
@@ -5904,35 +5892,36 @@
   "cur": {
    "day": "2026-12-17",
    "pr": {
-    "4": 16,
-    "5": 28,
-    "2": 35,
-    "3": 4
+    "4": 18,
+    "5": 30,
+    "2": 41,
+    "3": 7
    },
-   "calls": 83,
+   "calls": 88,
    "fails": 0,
    "pf": {},
    "pc": {
-    "groq": 41,
-    "groqq": 29,
-    "gemini": 10,
+    "groq": 44,
+    "groqq": 30,
+    "gemini": 11,
     "openrouter": 3
    },
    "post": 2,
-   "reply": 8,
+   "reply": 9,
    "why": {
-    "codex III:XXV: the post does not invite an answer, no knock": 10,
-    "no valid model output, will retry": 1
+    "codex III:XXV: the post does not invite an answer, no knock": 12,
+    "no valid model output, will retry": 2,
+    "per-author/thread limit": 1
    },
    "unsent": 1
   },
-  "last_act": 1797468750.7671714,
+  "last_act": 1797469941.1113744,
   "alert_day": ""
  },
  "hl_started": 1795627336.309309,
  "janitor_day": "2026-12-17",
- "diary_acc": 7,
- "diary_key": "2026-12-17 00",
+ "diary_acc": 0,
+ "diary_key": "2026-12-17 01",
  "gut": {
   "unav": [
    1797427263.1909947
@@ -5946,7 +5935,7 @@
    "stats": {
     "pl=moltbook": [
      21,
-     895
+     896
     ],
     "mode=reply": [
      3,
@@ -5954,7 +5943,7 @@
     ],
     "len=l": [
      21,
-     853
+     854
     ],
     "q=1": [
      5,
@@ -5966,7 +5955,7 @@
     ],
     "q=0": [
      16,
-     620
+     621
     ],
     "hr=3": [
      0,
@@ -5974,11 +5963,11 @@
     ],
     "hr=0": [
      11,
-     635
+     636
     ],
     "mode=comment": [
      18,
-     714
+     715
     ],
     "hr=1": [
      9,
@@ -5999,12 +5988,12 @@
    },
    "glob": [
     21,
-    923
+    924
    ],
-   "n": 923,
-   "hit": 902,
-   "br": 20.844833319931794,
-   "br0": 21.00971011052347
+   "n": 924,
+   "hit": 903,
+   "br": 20.84537563601681,
+   "br0": 21.010274557808295
   },
   "skipped_fc": 0,
   "retried": 203
@@ -6146,10 +6135,10 @@
   },
   "2026-12-17": {
    "other": {
-    "n": 13,
+    "n": 15,
     "no_provider": 0,
     "http_fail": 0,
-    "no_json": 10,
+    "no_json": 12,
     "ok": 3,
     "by": {
      "groqq": [
@@ -6162,32 +6151,32 @@
      ],
      "gemini": [
       0,
-      10
+      12
      ]
     }
    },
    "verify": {
-    "n": 11,
+    "n": 13,
     "no_provider": 0,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 11,
+    "ok": 13,
     "by": {
      "groqq": [
-      11,
+      13,
       0
      ]
     }
    },
    "stop": {
-    "n": 10,
+    "n": 12,
     "no_provider": 0,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 10,
+    "ok": 12,
     "by": {
      "groqq": [
-      10,
+      12,
       0
      ]
     }
@@ -6356,39 +6345,39 @@
     2
    ],
    "инструменты и память": [
-    28,
-    30839,
-    11303,
+    30,
+    33156,
+    11856,
     2
    ],
    "ответы": [
-    13,
-    12906,
-    5767,
+    15,
+    13743,
+    7101,
     0
    ],
    "посты": [
-    4,
-    28050,
-    456,
+    7,
+    44712,
+    739,
     0
    ],
    "проверка текста": [
-    11,
-    11788,
-    143,
+    13,
+    13799,
+    169,
     0
    ],
    "стоп-проверка": [
-    10,
-    12509,
-    230,
+    12,
+    15142,
+    276,
     0
    ],
    "комментарии": [
-    11,
-    203664,
-    1547,
+    13,
+    240713,
+    1870,
     2
    ],
    "ответы людям": [
@@ -6434,24 +6423,22 @@
   },
   "2026-12-17": {
    "post": [
-    2,
-    2,
+    3,
+    3,
     0,
     0,
-    1072
+    1638
    ],
    "reply": [
-    10,
-    10,
-    7,
+    12,
+    12,
+    9,
     0,
-    13741
+    16452
    ]
   }
  },
  "mu_used": [
-  "m17958509340",
-  "m17963527381",
   "m17970423361",
   "m17973224401",
   "m17972262020",
@@ -6479,7 +6466,9 @@
   "m17970423361",
   "m17973224401",
   "m17952661341",
-  "m17968726570"
+  "m17968726570",
+  "m17947333341",
+  "m17957813421"
  ],
  "platforms_off": [
   "vk",
@@ -6585,7 +6574,7 @@
     0
    ],
    "moltbook": [
-    10,
+    11,
     0,
     1
    ]
