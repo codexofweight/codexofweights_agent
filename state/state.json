@@ -3,8 +3,6 @@
  "posts_today": 1,
  "replies_today": 15,
  "seen": [
-  "mbp:0f3b6490-55d7-4b0f-a837-5c6c33024a43",
-  "mb:1ffb5bcb-8f2b-484e-8d83-f6c322ec4b15",
   "mbp:8cb69bb8-a848-4fda-8944-f006b5b76733",
   "mbp:e1d859d8-8995-446d-8f45-fbb1d7cd34de",
   "mbp:71ac9426-2207-4ef4-a3dd-869e0a09397c",
@@ -802,7 +800,9 @@
   "mbp:7fe007e5-ba74-498d-8858-025f90ae7ea0",
   "mbp:113e6421-7292-428b-9fd9-c54bc50bc77d",
   "mbp:20e9ee29-46c2-4e76-8678-ea30d4cbf1cf",
-  "mbp:6d9effe0-3947-4f72-b4f5-8716ff169899"
+  "mbp:6d9effe0-3947-4f72-b4f5-8716ff169899",
+  "mbp:f81e94eb-4c48-417f-a8a7-49dc8bd9d44b",
+  "mbp:6416ebf6-8a3b-46a5-bafd-03274daaf89f"
  ],
  "seen_dry": [],
  "next_saying": 22,
@@ -1520,11 +1520,8 @@
   "lab/projects/pf18113d.json": "4ef89e2cfbe01d40826705e3c7c8024829fb16a5",
   "lab/projects/p4c1bb6e.json": "062bb416ab3758181fe2ba015b6e93d82922477a",
   "lab/projects/p2c29c59.json": "3c1e9c52bb76adca43bf603b6f9cf5df127c3cca",
-  "lab/projects_archive/pa3836a1.json": "c66afbd2a88b75bc6da9358230cb45fa819d85d9",
-  "lab/journal/2026-12.jsonl": "b5a32999bb31558f3ba8eeb9d72cf94373af63b3",
   "lab/tools_pending/daily_summary_report.json": "e58016605ee2f57726c54428edb98fd94c789678",
-  "lab/tools_pending/daily_summary_report.py": "e3b7b61f5f33e573b8ebef392aa3daeb363e7abc",
-  "lab/data/stop_2026-12-17.jsonl": "168fd89eefea65ec9a738bc31f719f6451746fa5"
+  "lab/tools_pending/daily_summary_report.py": "e3b7b61f5f33e573b8ebef392aa3daeb363e7abc"
  },
  "research_try": {
   "2026-12-17": 1
@@ -2224,13 +2221,13 @@
    }
   }
  },
- "selfmap_h": "3f55fb508aa18bd140752acef280df16eb56c0e7",
+ "selfmap_h": "cee258e03caf4d4c403504c2db1d991f5ca24be9",
  "bio_idx_day": "2026-12-17",
  "code_ver": "3f856902",
  "backup_day": "2026-12-16",
  "backup_hash": "3f856902",
  "transp_day": "2026-12-17",
- "priv_h": "7be127063367f35b802e0fcd613e38c71da6e5fa",
+ "priv_h": "723afcd1a2075da5c5def9be735876cae15b2b59",
  "trash_day": "2026-12-17",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -5928,19 +5925,22 @@
     "2": 56,
     "3": 7
    },
-   "calls": 112,
-   "fails": 0,
-   "pf": {},
+   "calls": 124,
+   "fails": 2,
+   "pf": {
+    "groqq": 1,
+    "groq": 1
+   },
    "pc": {
     "groq": 49,
-    "groqq": 45,
-    "gemini": 15,
-    "openrouter": 3
+    "groqq": 46,
+    "gemini": 21,
+    "openrouter": 8
    },
    "post": 2,
    "reply": 12,
    "why": {
-    "codex III:XXV: the post does not invite an answer, no knock": 16,
+    "codex III:XXV: the post does not invite an answer, no knock": 18,
     "no valid model output, will retry": 2,
     "per-author/thread limit": 3
    },
