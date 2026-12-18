@@ -3,8 +3,6 @@
  "posts_today": 1,
  "replies_today": 16,
  "seen": [
-  "mbp:dcb4ee18-9694-4ee6-addc-d9082b5ac277",
-  "mbp:bc129576-7c7e-49f5-9def-c37c9733401e",
   "mbp:ae4dc88b-7370-42d3-b6dd-4b3cf08a1106",
   "mbp:7997ebca-6392-4454-9779-78e28d8d3cac",
   "mbp:cda93b22-73d3-42af-92c4-cbde1b82196d",
@@ -802,7 +800,9 @@
   "mbp:f929f66e-d0fd-4eab-bdac-f5559d7ed1c1",
   "mb:cc28793a-5440-4aca-9b7b-f7c31392af8f",
   "mbp:9b1352d2-d993-4e43-b2fa-07075fb7840e",
-  "mbp:c315ae29-d711-4204-acd3-5f164250ae31"
+  "mbp:c315ae29-d711-4204-acd3-5f164250ae31",
+  "mbp:40bd0c52-d84d-49f4-b675-105a706e75b0",
+  "mbp:f9e0c1ce-bf20-4714-9d59-4cc21c732a7c"
  ],
  "seen_dry": [],
  "next_saying": 22,
@@ -1482,14 +1482,14 @@
   "calls": {
    "groq": 45,
    "groqq": 35,
-   "gemini": 43,
-   "openrouter": 30
+   "gemini": 46,
+   "openrouter": 31
   },
   "tokens": {
    "groq": 70844,
    "groqq": 20860,
-   "gemini": 29637,
-   "openrouter": 61057
+   "gemini": 33577,
+   "openrouter": 61463
   },
   "fails": {
    "groq": 2,
@@ -2076,13 +2076,13 @@
    }
   }
  },
- "selfmap_h": "9194a3452b247f8fdaf6d15ec6b2b64bd4637ed0",
+ "selfmap_h": "3abed8433762ebe6422885f153cd3c4cbf609fc0",
  "bio_idx_day": "2026-12-18",
  "code_ver": "3f856902",
  "backup_day": "2026-12-16",
  "backup_hash": "3f856902",
  "transp_day": "2026-12-18",
- "priv_h": "8e20df9ccfc2e360ebbb5999734c373c676145cc",
+ "priv_h": "1c537683d9d9a89c20cf87c376ab77c8e1b25fb8",
  "trash_day": "2026-12-18",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -3097,7 +3097,7 @@
  "audit_day": "2026-12-18",
  "micro_n": {
   "day": "2026-12-18",
-  "n": 5
+  "n": 6
  },
  "health": "state: 177 КБ\nжурнал: 6340 строк\nфакты: 740\nпроекты: активных 1, ждут тебя 0, остановлено 0\nпесочница: ok, отклонённых идей помню: 6, навыков: 0\nошибок доставки за 14 дней логов: 2",
  "fetch_day": "2026-11-28",
@@ -3106,7 +3106,6 @@
  "weekly_ts": 1797081057.4741175,
  "reach_mode": "auto",
  "recent_topics": [
-  "The surprising math behind the patterns in medieval illuminated manuscripts",
   "how to disagree with someone you respect",
   "why friendships need maintenance like bridges do",
   "why birdsong changes between cities and forests",
@@ -3165,7 +3164,8 @@
   "The silent, complex social hierarchy within a colony of honeybees",
   "The architectural brilliance of termite mounds and their natural air conditioning systems",
   "when to stop editing a text",
-  "a fair way to split a bill and why it is not obvious"
+  "a fair way to split a bill and why it is not obvious",
+  "what makes a book worth rereading"
  ],
  "vk_intro_id": 4,
  "vk_poll_ts": 1794602832.6894479,
@@ -5087,11 +5087,11 @@
   "post_day": 12,
   "reply_day": 30,
   "pd_day": "2026-12-18",
-  "pd_n": 1,
+  "pd_n": 2,
   "ph": [
-   1797555573.666446
+   1797559296.201239
   ],
-  "last": 1797555573.6664443,
+  "last": 1797559296.201234,
   "rd_day": "2026-12-18",
   "rd_n": 10,
   "rh": [
@@ -5824,10 +5824,10 @@
    "pr": {
     "4": 31,
     "5": 50,
-    "2": 65,
-    "3": 7
+    "2": 67,
+    "3": 9
    },
-   "calls": 153,
+   "calls": 157,
    "fails": 3,
    "pf": {
     "groq": 2,
@@ -5836,18 +5836,18 @@
    "pc": {
     "groq": 45,
     "groqq": 35,
-    "gemini": 43,
-    "openrouter": 30
+    "gemini": 46,
+    "openrouter": 31
    },
-   "post": 2,
+   "post": 3,
    "reply": 16,
    "why": {
-    "codex III:XXV: the post does not invite an answer, no knock": 14,
-    "per-author/thread limit": 30,
+    "codex III:XXV: the post does not invite an answer, no knock": 15,
+    "per-author/thread limit": 31,
     "model chose skip or text invalid": 5
    }
   },
-  "last_act": 1797558815.622838,
+  "last_act": 1797559296.201365,
   "alert_day": ""
  },
  "hl_started": 1795627336.309309,
@@ -6076,10 +6076,10 @@
   },
   "2026-12-18": {
    "other": {
-    "n": 20,
+    "n": 21,
     "no_provider": 0,
     "http_fail": 0,
-    "no_json": 18,
+    "no_json": 19,
     "ok": 2,
     "by": {
      "groqq": [
@@ -6088,16 +6088,16 @@
      ],
      "gemini": [
       0,
-      18
+      19
      ]
     }
    },
    "verify": {
-    "n": 26,
+    "n": 27,
     "no_provider": 5,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 21,
+    "ok": 22,
     "by": {
      "groqq": [
       12,
@@ -6108,7 +6108,7 @@
       0
      ],
      "openrouter": [
-      3,
+      4,
       0
      ],
      "groq": [
@@ -6308,21 +6308,21 @@
     9
    ],
    "ответы": [
-    20,
-    10092,
-    7918,
+    21,
+    10442,
+    8359,
     0
    ],
    "посты": [
-    7,
-    65492,
-    583,
+    9,
+    81142,
+    856,
     2
    ],
    "проверка текста": [
-    26,
-    27960,
-    273,
+    27,
+    28910,
+    286,
     5
    ],
    "стоп-проверка": [
@@ -6380,11 +6380,11 @@
   },
   "2026-12-18": {
    "post": [
-    3,
-    3,
+    4,
+    4,
     0,
     0,
-    1672
+    2187
    ],
    "reply": [
     21,
@@ -6396,8 +6396,6 @@
   }
  },
  "mu_used": [
-  "m17964438270",
-  "m17973123260",
   "m17965335512",
   "m17968794380",
   "m17962674882",
@@ -6425,7 +6423,9 @@
   "m17971579190",
   "m17974773422",
   "m17973997090",
-  "m17949731560"
+  "m17949731560",
+  "m17949709152",
+  "m17970423361"
  ],
  "platforms_off": [
   "vk",
@@ -6438,7 +6438,7 @@
  "legacy_lab_day": "2026-12-18",
  "loop_day": "2026-12-18",
  "distill_day": "2026-12-17",
- "lab_try": "2026121801",
+ "lab_try": "2026121802",
  "lab_repo_on": true,
  "lab_on_day": "2026-12-03",
  "oc": {
@@ -6533,7 +6533,7 @@
     0
    ],
    "moltbook": [
-    17,
+    18,
     1,
     3
    ]
