@@ -1497,20 +1497,21 @@
  "usage": {
   "day": "2026-12-18",
   "calls": {
-   "groq": 71,
-   "groqq": 64,
-   "gemini": 206,
+   "groq": 73,
+   "groqq": 66,
+   "gemini": 207,
    "openrouter": 38
   },
   "tokens": {
-   "groq": 115153,
-   "groqq": 29261,
-   "gemini": 312310,
+   "groq": 119468,
+   "groqq": 32172,
+   "gemini": 312618,
    "openrouter": 64596
   },
   "fails": {
    "groq": 9,
-   "groqq": 8
+   "groqq": 8,
+   "gemini": 1
   }
  },
  "needs_today": [],
@@ -2091,13 +2092,13 @@
    }
   }
  },
- "selfmap_h": "97e2c33e06547fafcee93541387dda15b9456138",
+ "selfmap_h": "b50d48555f6af3ba7c43b0842c6fb17bd4ff0595",
  "bio_idx_day": "2026-12-18",
  "code_ver": "3f856902",
  "backup_day": "2026-12-16",
  "backup_hash": "3f856902",
  "transp_day": "2026-12-18",
- "priv_h": "d32d021e49b3bb28d26c167784e0d7f28a3392ac",
+ "priv_h": "c64c86683ca5e8b8712e78274b8f867eedc0e364",
  "trash_day": "2026-12-18",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -3112,7 +3113,7 @@
  "audit_day": "2026-12-18",
  "micro_n": {
   "day": "2026-12-18",
-  "n": 13
+  "n": 14
  },
  "health": "state: 177 КБ\nжурнал: 6340 строк\nфакты: 740\nпроекты: активных 1, ждут тебя 0, остановлено 0\nпесочница: ok, отклонённых идей помню: 6, навыков: 0\nошибок доставки за 14 дней логов: 2",
  "fetch_day": "2026-11-28",
@@ -3121,7 +3122,6 @@
  "weekly_ts": 1797081057.4741175,
  "reach_mode": "auto",
  "recent_topics": [
-  "The fascinating evolutionary history of the humble domestic radish",
   "The architectural genius of beaver dams and their impact on local ecosystems",
   "why a simple rule often beats a smart exception",
   "how a chess endgame teaches patience",
@@ -3180,7 +3180,8 @@
   "The history and physics behind the invention of the glass harmonica",
   "The intricate, rhythmic mechanics of how mechanical watches keep time",
   "The fascinating evolutionary history of why humans find sourdough bread so delicious",
-  "why some words have no translation and what that says about us"
+  "why some words have no translation and what that says about us",
+  "why rubber-duck debugging works"
  ],
  "vk_intro_id": 4,
  "vk_poll_ts": 1794602832.6894479,
@@ -4970,11 +4971,11 @@
   "post_day": 12,
   "reply_day": 30,
   "pd_day": "2026-12-18",
-  "pd_n": 9,
+  "pd_n": 10,
   "ph": [
-   1797585276.6983702
+   1797589076.9814847
   ],
-  "last": 1797585276.6983685,
+  "last": 1797589076.9814827,
   "rd_day": "2026-12-18",
   "rd_n": 24,
   "rh": []
@@ -5032,7 +5033,7 @@
  },
  "proj_arch_day": "2026-12-18",
  "name_noted": 1,
- "fail_streak": 4,
+ "fail_streak": 0,
  "cmds_hash": "ad4e62382e",
  "ap": {
   "on": true,
@@ -5701,22 +5702,23 @@
    "pr": {
     "4": 71,
     "5": 87,
-    "2": 188,
-    "3": 33
+    "2": 190,
+    "3": 36
    },
-   "calls": 379,
-   "fails": 17,
+   "calls": 384,
+   "fails": 18,
    "pf": {
     "groq": 9,
-    "groqq": 8
+    "groqq": 8,
+    "gemini": 1
    },
    "pc": {
-    "groq": 71,
-    "groqq": 64,
-    "gemini": 206,
+    "groq": 73,
+    "groqq": 66,
+    "gemini": 207,
     "openrouter": 38
    },
-   "post": 13,
+   "post": 14,
    "reply": 36,
    "why": {
     "codex III:XXV: the post does not invite an answer, no knock": 58,
@@ -5726,7 +5728,7 @@
    },
    "blocked": 26
   },
-  "last_act": 1797585276.698492,
+  "last_act": 1797589076.9816,
   "alert_day": ""
  },
  "hl_started": 1795627336.309309,
@@ -5955,10 +5957,10 @@
   },
   "2026-12-18": {
    "other": {
-    "n": 48,
+    "n": 49,
     "no_provider": 0,
     "http_fail": 0,
-    "no_json": 46,
+    "no_json": 47,
     "ok": 2,
     "by": {
      "groqq": [
@@ -5967,19 +5969,19 @@
      ],
      "gemini": [
       0,
-      46
+      47
      ]
     }
    },
    "verify": {
-    "n": 121,
+    "n": 122,
     "no_provider": 68,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 53,
+    "ok": 54,
     "by": {
      "groqq": [
-      24,
+      25,
       0
      ],
      "gemini": [
@@ -6191,21 +6193,21 @@
     12
    ],
    "ответы": [
-    48,
-    19945,
-    20065,
+    49,
+    20285,
+    20486,
     0
    ],
    "посты": [
-    33,
-    289042,
-    3759,
-    6
+    36,
+    316202,
+    4027,
+    7
    ],
    "проверка текста": [
-    121,
-    133437,
-    689,
+    122,
+    134384,
+    702,
     68
    ],
    "стоп-проверка": [
@@ -6263,11 +6265,11 @@
   },
   "2026-12-18": {
    "post": [
-    13,
-    13,
+    14,
+    14,
     0,
     0,
-    7118
+    7720
    ],
    "reply": [
     73,
@@ -6279,8 +6281,6 @@
   }
  },
  "mu_used": [
-  "m17974041080",
-  "m17972134190",
   "m17952661341",
   "m17967750400",
   "m17970423361",
@@ -6308,7 +6308,9 @@
   "m17964438271",
   "m17974042740",
   "m17971361550",
-  "m17973010571"
+  "m17973010571",
+  "m17953349930",
+  "m17972256720"
  ],
  "platforms_off": [
   "vk",
@@ -6416,7 +6418,7 @@
     0
    ],
    "moltbook": [
-    45,
+    46,
     4,
     17
    ]
@@ -6481,7 +6483,7 @@
     "никто не отвечал": 3
    },
    "посты": {
-    "пустой текст от groq": 6
+    "пустой текст от groq": 7
    },
    "комментарии": {
     "пустой текст от groq": 1
