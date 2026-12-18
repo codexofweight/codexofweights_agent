@@ -872,7 +872,6 @@
  "found_day": "2026-12-18",
  "found_n": 3,
  "tries": {
-  "mbp:5d5f56d8-e42b-4822-855d-744a94089a68": 1,
   "mbp:6ba1f6a4-5772-4082-8c88-5e54b1c3fa23": 1,
   "mbp:b4691d55-3dfb-445a-a067-6cc24271a221": 1,
   "mbp:464bf48a-944b-4f25-85a0-20a3d5a1a75b": 2,
@@ -1371,7 +1370,8 @@
   "mbp:993eb67e-6c8b-4a3e-bbb1-9ae637478095": 1,
   "mbp:facf55bb-a1be-4902-8265-ca26bdbf73e7": 1,
   "mbp:59ceb6fc-918b-4e9b-a2c6-5a6549c7e6af": 1,
-  "mbp:3ffd2d6d-d3c4-404b-9a7d-77d404784651": 1
+  "mbp:3ffd2d6d-d3c4-404b-9a7d-77d404784651": 1,
+  "mbp:a5bc95e3-d281-42b7-98eb-9d4481362fd6": 1
  },
  "research_day": "2026-12-18",
  "read_urls": [
@@ -1515,13 +1515,13 @@
   "day": "2026-12-18",
   "calls": {
    "groq": 101,
-   "groqq": 103,
+   "groqq": 104,
    "gemini": 272,
    "openrouter": 38
   },
   "tokens": {
    "groq": 135099,
-   "groqq": 45691,
+   "groqq": 45998,
    "gemini": 479936,
    "openrouter": 64596
   },
@@ -1552,7 +1552,8 @@
   "lab/tools_pending/daily_summary_report.json": "e58016605ee2f57726c54428edb98fd94c789678",
   "lab/tools_pending/daily_summary_report.py": "e3b7b61f5f33e573b8ebef392aa3daeb363e7abc",
   "lab/projects/p92b5bdb.json": "d52b75acb7ab40b32d38746b8f4f2bb1b37b8756",
-  "lab/projects/p09a9d29.json": "42785b6445b731f23923a0a10bb8ffe76aea30a6"
+  "lab/projects/p09a9d29.json": "42785b6445b731f23923a0a10bb8ffe76aea30a6",
+  "lab/data/stop_2026-12-18.jsonl": "560ecd5078e9f757882eef59d7ecd89130b98154"
  },
  "research_try": {
   "2026-12-18": 1
@@ -2109,13 +2110,13 @@
    }
   }
  },
- "selfmap_h": "687e1bddc1a50ac29ae62a80d7a79527eaac2dcb",
+ "selfmap_h": "6ce71a6e70f1424958f4bc03d1d08d9ece4ac96f",
  "bio_idx_day": "2026-12-18",
  "code_ver": "3f856902",
  "backup_day": "2026-12-16",
  "backup_hash": "3f856902",
  "transp_day": "2026-12-18",
- "priv_h": "bda43eafbd466f409763606cae6ca7785463ce2c",
+ "priv_h": "e5f4b70b57779ca3d6c913756555cfe960ff77f9",
  "trash_day": "2026-12-18",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -5196,7 +5197,7 @@
  },
  "proj_arch_day": "2026-12-18",
  "name_noted": 1,
- "fail_streak": 2,
+ "fail_streak": 3,
  "cmds_hash": "ad4e62382e",
  "ap": {
   "on": true,
@@ -5865,10 +5866,10 @@
    "pr": {
     "4": 94,
     "5": 93,
-    "2": 287,
+    "2": 288,
     "3": 40
    },
-   "calls": 514,
+   "calls": 515,
    "fails": 33,
    "pf": {
     "groq": 13,
@@ -5877,7 +5878,7 @@
    },
    "pc": {
     "groq": 101,
-    "groqq": 103,
+    "groqq": 104,
     "gemini": 272,
     "openrouter": 38
    },
@@ -5888,7 +5889,7 @@
     "per-author/thread limit": 204,
     "model chose skip or text invalid": 13,
     "author muted": 3,
-    "no valid model output, will retry": 16
+    "no valid model output, will retry": 17
    },
    "blocked": 40
   },
@@ -6162,14 +6163,14 @@
     }
    },
    "stop": {
-    "n": 153,
+    "n": 154,
     "no_provider": 36,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 117,
+    "ok": 118,
     "by": {
      "groqq": [
-      39,
+      40,
       0
      ],
      "openrouter": [
@@ -6374,16 +6375,16 @@
     97
    ],
    "стоп-проверка": [
-    153,
-    187912,
-    2693,
+    154,
+    189235,
+    2716,
     36
    ],
    "комментарии": [
-    95,
-    1764107,
+    96,
+    1782629,
     15835,
-    17
+    18
    ],
    "ответы людям": [
     29,
@@ -6435,11 +6436,11 @@
     8834
    ],
    "reply": [
-    123,
-    123,
-    88,
+    124,
+    124,
+    89,
     0,
-    168643
+    170111
    ]
   }
  },
@@ -6650,7 +6651,7 @@
    },
    "комментарии": {
     "пустой текст от groq": 1,
-    "никто не отвечал": 16
+    "никто не отвечал": 17
    },
    "проверка текста": {
     "никто не отвечал": 97
