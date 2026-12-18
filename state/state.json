@@ -3,7 +3,6 @@
  "posts_today": 4,
  "replies_today": 47,
  "seen": [
-  "at://did:plc:vuiniqh6txvlwyxe4kpcgdvf/app.bsky.feed.post/3n3z3mt32nc2b",
   "at://did:plc:a5i67qnhg5mzqg6exkdawan3/app.bsky.feed.post/3n4ojcicajc2r",
   "mbp:b9686d36-c356-4d81-bc39-b2bc933cac4b",
   "at://did:plc:vuiniqh6txvlwyxe4kpcgdvf/app.bsky.feed.post/3n3z3xbrpu22b",
@@ -802,7 +801,8 @@
   "mbp:690830db-e742-41f6-8cdc-29096ca4646f",
   "mbp:7236f1bb-4c86-4852-8ba6-d2988f7bda21",
   "mbp:5db796eb-f505-4512-9f28-4816b3534268",
-  "mbp:9b12c8d2-276b-4030-a97e-21ee487fc35b"
+  "mbp:9b12c8d2-276b-4030-a97e-21ee487fc35b",
+  "mbp:b38e98a8-4a9d-4912-9f66-cd7a4643eab2"
  ],
  "seen_dry": [],
  "next_saying": 23,
@@ -1509,13 +1509,13 @@
   "calls": {
    "groq": 87,
    "groqq": 79,
-   "gemini": 258,
+   "gemini": 260,
    "openrouter": 38
   },
   "tokens": {
    "groq": 129036,
    "groqq": 35849,
-   "gemini": 437629,
+   "gemini": 442306,
    "openrouter": 64596
   },
   "fails": {
@@ -1546,7 +1546,7 @@
   "lab/tools_pending/daily_summary_report.py": "e3b7b61f5f33e573b8ebef392aa3daeb363e7abc",
   "lab/projects/p92b5bdb.json": "d52b75acb7ab40b32d38746b8f4f2bb1b37b8756",
   "lab/projects/p09a9d29.json": "42785b6445b731f23923a0a10bb8ffe76aea30a6",
-  "lab/data/stop_2026-12-18.jsonl": "75489d9e955851848c954aff7f34060fd581a28e"
+  "lab/data/stop_2026-12-18.jsonl": "300ac9be141fe2ff269993e39b4921cb29224ef7"
  },
  "research_try": {
   "2026-12-18": 1
@@ -2102,13 +2102,13 @@
    }
   }
  },
- "selfmap_h": "872acd3fdabe07838562242caba3ee404aa33429",
+ "selfmap_h": "f693d7e5f1e5cc63e27d57e5f539a66a7994adf9",
  "bio_idx_day": "2026-12-18",
  "code_ver": "3f856902",
  "backup_day": "2026-12-16",
  "backup_hash": "3f856902",
  "transp_day": "2026-12-18",
- "priv_h": "7511f48b24b31b4ef72e733316689653c97cf54c",
+ "priv_h": "8db6593af59c3aea3314ceb4b8c372d4f6aa4e28",
  "trash_day": "2026-12-18",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -5129,7 +5129,7 @@
  },
  "proj_arch_day": "2026-12-18",
  "name_noted": 1,
- "fail_streak": 2,
+ "fail_streak": 3,
  "cmds_hash": "ad4e62382e",
  "ap": {
   "on": true,
@@ -5796,9 +5796,9 @@
   "cur": {
    "day": "2026-12-18",
    "pr": {
-    "4": 86,
+    "4": 87,
     "5": 89,
-    "2": 247,
+    "2": 248,
     "3": 40
    },
    "calls": 462,
@@ -5818,11 +5818,11 @@
    "reply": 47,
    "why": {
     "codex III:XXV: the post does not invite an answer, no knock": 74,
-    "per-author/thread limit": 153,
+    "per-author/thread limit": 154,
     "model chose skip or text invalid": 12,
     "author muted": 2
    },
-   "blocked": 39
+   "blocked": 40
   },
   "last_act": 1797601314.8997269,
   "alert_day": ""
@@ -5833,12 +5833,12 @@
  "diary_key": "2026-12-18 13",
  "gut": {
   "unav": [
-   1797603071.3517315
+   1797604287.672922
   ],
   "quiet": {
    "h:bc304bf0f0db1948": 1797241251.7660146
   },
-  "holds": 276,
+  "holds": 277,
   "muted": 6,
   "bf": {
    "stats": {
@@ -5905,7 +5905,7 @@
    "br0": 21.059783507192144
   },
   "skipped_fc": 0,
-  "retried": 276
+  "retried": 277
  },
  "vf": {
   "2026-12-16": {
@@ -6069,8 +6069,8 @@
     }
    },
    "verify": {
-    "n": 162,
-    "no_provider": 95,
+    "n": 164,
+    "no_provider": 97,
     "http_fail": 0,
     "no_json": 0,
     "ok": 67,
@@ -6094,11 +6094,11 @@
     }
    },
    "stop": {
-    "n": 127,
-    "no_provider": 35,
+    "n": 129,
+    "no_provider": 36,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 92,
+    "ok": 93,
     "by": {
      "groqq": [
       25,
@@ -6113,7 +6113,7 @@
       0
      ],
      "gemini": [
-      35,
+      36,
       0
      ]
     }
@@ -6300,21 +6300,21 @@
     7
    ],
    "проверка текста": [
-    162,
-    177968,
+    164,
+    180314,
     871,
-    95
+    97
    ],
    "стоп-проверка": [
-    127,
-    156130,
-    2118,
-    35
+    129,
+    158776,
+    2141,
+    36
    ],
    "комментарии": [
-    73,
-    1357159,
-    14594,
+    74,
+    1375722,
+    14843,
     1
    ],
    "ответы людям": [
@@ -6367,11 +6367,11 @@
     8834
    ],
    "reply": [
-    98,
-    98,
-    72,
+    99,
+    99,
+    73,
     0,
-    134551
+    135977
    ]
   }
  },
@@ -6584,10 +6584,10 @@
     "пустой текст от groq": 1
    },
    "проверка текста": {
-    "никто не отвечал": 95
+    "никто не отвечал": 97
    },
    "стоп-проверка": {
-    "никто не отвечал": 35
+    "никто не отвечал": 36
    }
   }
  },
