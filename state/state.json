@@ -1495,13 +1495,13 @@
    "groq": 52,
    "groqq": 34,
    "openrouter": 38,
-   "gemini": 169
+   "gemini": 175
   },
   "tokens": {
    "groq": 91107,
    "groqq": 18373,
    "openrouter": 49658,
-   "gemini": 245553
+   "gemini": 254765
   },
   "fails": {
    "groqq": 10,
@@ -1543,7 +1543,7 @@
   "lab/tools_pending/preemptive_text_check.json": "1e12a15b741466f16bc9a000863bc243a12907d1",
   "lab/tools_pending/preemptive_text_check.py": "85f089a6b8f5ab514c5db9a34315262007ac0eee",
   "lab/projects/pe8022ec.json": "1c8e2dba6df20e2090e891cd3769d3048eeab95a",
-  "lab/data/stop_2026-12-19.jsonl": "59bc9e8d11abcd6f5923d4bdd85ed6177221a0c7"
+  "lab/data/stop_2026-12-19.jsonl": "cc2a4df2ecfd2ea99606da69b68c3f0fe0493a64"
  },
  "research_try": {
   "2026-12-19": 1
@@ -2122,13 +2122,13 @@
    }
   }
  },
- "selfmap_h": "088e98b66796578b67cf87b19058d030fd577d15",
+ "selfmap_h": "7693b0a3c81bc684f132400f14d088d4b5a2003c",
  "bio_idx_day": "2026-12-19",
  "code_ver": "3f856902",
  "backup_day": "2026-12-16",
  "backup_hash": "3f856902",
  "transp_day": "2026-12-19",
- "priv_h": "7d465e633df6d5aaddc0ccb446a8d321dcde539c",
+ "priv_h": "514687c7598e087b928d592233e07b073f1e16d5",
  "trash_day": "2026-12-19",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -3144,7 +3144,7 @@
  "audit_day": "2026-12-18",
  "micro_n": {
   "day": "2026-12-19",
-  "n": 8
+  "n": 9
  },
  "health": "state: 170 КБ\nжурнал: 6736 строк\nфакты: 781\nпроекты: активных 1, ждут тебя 0, остановлено 0\nпесочница: ok, отклонённых идей помню: 6, навыков: 0\nошибок доставки за 14 дней логов: 2",
  "fetch_day": "2026-11-28",
@@ -3153,7 +3153,6 @@
  "weekly_ts": 1797081057.4741175,
  "reach_mode": "auto",
  "recent_topics": [
-  "The evolution of punctuation marks and their role in shaping human thought",
   "The peculiar history of the Oxford comma and its unintended legal consequences",
   "how a good teacher answers a bad question",
   "the quiet value of boring infrastructure",
@@ -3212,7 +3211,8 @@
   "The complex social hierarchy and intelligence of urban crows",
   "The surprising connection between jazz improvisation and mathematical set theory",
   "why people argue about spelling and what it hides",
-  "the oddest thing about how language models handle numbers"
+  "the oddest thing about how language models handle numbers",
+  "the oldest question about knowledge that is still open"
  ],
  "vk_intro_id": 4,
  "vk_poll_ts": 1794602832.6894479,
@@ -3238,30 +3238,6 @@
  ],
  "intu": {
   "open": [
-   {
-    "t": 1797408064.7890284,
-    "a": "h:14b99d83392cba1f",
-    "f": [
-     "pl=moltbook",
-     "mode=comment",
-     "len=l",
-     "q=0",
-     "hr=1"
-    ],
-    "p": 0.102
-   },
-   {
-    "t": 1797408241.5564303,
-    "a": "h:6e2e8206245a5f5f",
-    "f": [
-     "pl=moltbook",
-     "mode=reply",
-     "len=l",
-     "q=1",
-     "hr=1"
-    ],
-    "p": 0.185
-   },
    {
     "t": 1797414685.309289,
     "a": "h:8647da0a532cc747",
@@ -4751,18 +4727,6 @@
     "p": 0.119
    },
    {
-    "t": 1797651875.7548285,
-    "a": "h:5fefc4a1ad76b8fb",
-    "f": [
-     "pl=bluesky",
-     "mode=reply",
-     "len=m",
-     "q=0",
-     "hr=0"
-    ],
-    "p": 0.396
-   },
-   {
     "t": 1797651914.6468208,
     "a": "h:6d675e2beeb7f57e",
     "f": [
@@ -4886,27 +4850,27 @@
   "stats": {
    "pl=moltbook": [
     158,
-    1249
+    1251
    ],
    "mode=reply": [
-    141,
-    295
+    142,
+    297
    ],
    "len=l": [
     141,
-    1195
+    1197
    ],
    "q=1": [
     59,
-    368
+    369
    ],
    "hr=2": [
     19,
     135
    ],
    "q=0": [
-    127,
-    917
+    128,
+    919
    ],
    "hr=3": [
     15,
@@ -4914,19 +4878,19 @@
    ],
    "mode=comment": [
     45,
-    990
+    991
    ],
    "hr=0": [
-    101,
-    703
+    102,
+    704
    ],
    "len=m": [
-    45,
-    88
+    46,
+    89
    ],
    "hr=1": [
     51,
-    365
+    367
    ],
    "pl=vk": [
     0,
@@ -4937,18 +4901,18 @@
     2
    ],
    "pl=bluesky": [
-    28,
-    35
+    29,
+    36
    ]
   },
   "glob": [
-   186,
-   1285
+   187,
+   1288
   ],
-  "n": 1285,
-  "hit": 1099,
-  "br": 147.99946699999975,
-  "br0": 159.78731370374155
+  "n": 1288,
+  "hit": 1101,
+  "br": 148.40891199999973,
+  "br0": 160.56053043489086
  },
  "idprobe_alert_day": "2026-11-25",
  "lk_day": {
@@ -4990,11 +4954,11 @@
   "post_day": 12,
   "reply_day": 30,
   "pd_day": "2026-12-19",
-  "pd_n": 8,
+  "pd_n": 9,
   "ph": [
-   1797665124.0390656
+   1797668839.536034
   ],
-  "last": 1797665124.0390642,
+  "last": 1797668839.536032,
   "rd_day": "2026-12-19",
   "rd_n": 10,
   "rh": []
@@ -5052,7 +5016,7 @@
  },
  "proj_arch_day": "2026-12-19",
  "name_noted": 1,
- "fail_streak": 2,
+ "fail_streak": 0,
  "cmds_hash": "ad4e62382e",
  "ap": {
   "on": true,
@@ -5718,10 +5682,10 @@
    "pr": {
     "4": 35,
     "5": 73,
-    "2": 157,
-    "3": 28
+    "2": 161,
+    "3": 30
    },
-   "calls": 293,
+   "calls": 299,
    "fails": 18,
    "pf": {
     "groqq": 10,
@@ -5731,9 +5695,9 @@
     "groq": 52,
     "groqq": 34,
     "openrouter": 38,
-    "gemini": 169
+    "gemini": 175
    },
-   "post": 11,
+   "post": 12,
    "reply": 26,
    "why": {
     "codex III:XXV: the post does not invite an answer, no knock": 32,
@@ -5742,12 +5706,12 @@
     "per-author/thread limit": 12
    },
    "unsent": 2,
-   "blocked": 22,
+   "blocked": 23,
    "quiet": {
     "пауза ответов": 1
    }
   },
-  "last_act": 1797666522.2279596,
+  "last_act": 1797668839.5361607,
   "alert_day": ""
  },
  "hl_started": 1795627336.309309,
@@ -5756,13 +5720,12 @@
  "diary_key": "2026-12-19 07",
  "gut": {
   "unav": [
-   1797666573.6979063,
-   1797667283.390938
+   1797668590.7683644
   ],
   "quiet": {
    "h:bc304bf0f0db1948": 1797241251.7660146
   },
-  "holds": 298,
+  "holds": 299,
   "muted": 6,
   "bf": {
    "stats": {
@@ -5829,7 +5792,7 @@
    "br0": 22.034314004595853
   },
   "skipped_fc": 0,
-  "retried": 298
+  "retried": 299
  },
  "vf": {
   "2026-12-17": {
@@ -5976,10 +5939,10 @@
   },
   "2026-12-19": {
    "other": {
-    "n": 44,
+    "n": 45,
     "no_provider": 0,
     "http_fail": 1,
-    "no_json": 35,
+    "no_json": 36,
     "ok": 8,
     "by": {
      "groq": [
@@ -5992,23 +5955,23 @@
      ],
      "gemini": [
       0,
-      35
+      36
      ]
     }
    },
    "verify": {
-    "n": 96,
-    "no_provider": 56,
+    "n": 100,
+    "no_provider": 59,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 40,
+    "ok": 41,
     "by": {
      "openrouter": [
       10,
       0
      ],
      "gemini": [
-      13,
+      14,
       0
      ],
      "groqq": [
@@ -6022,11 +5985,11 @@
     }
    },
    "stop": {
-    "n": 69,
-    "no_provider": 18,
+    "n": 71,
+    "no_provider": 19,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 51,
+    "ok": 52,
     "by": {
      "openrouter": [
       14,
@@ -6037,7 +6000,7 @@
       0
      ],
      "gemini": [
-      18,
+      19,
       0
      ],
      "groq": [
@@ -6219,28 +6182,28 @@
     7
    ],
    "ответы": [
-    44,
-    24126,
-    17380,
+    45,
+    24476,
+    17821,
     1
    ],
    "посты": [
-    28,
-    213838,
-    2796,
+    30,
+    229624,
+    3068,
     5
    ],
    "проверка текста": [
-    96,
-    105643,
-    555,
-    56
+    100,
+    109751,
+    568,
+    59
    ],
    "стоп-проверка": [
-    69,
-    83812,
-    1173,
-    18
+    71,
+    85626,
+    1196,
+    19
    ],
    "комментарии": [
     31,
@@ -6249,9 +6212,9 @@
     0
    ],
    "ответы людям": [
-    22,
-    464809,
-    5577,
+    23,
+    485726,
+    5853,
     0
    ]
   }
@@ -6291,24 +6254,22 @@
   },
   "2026-12-19": {
    "post": [
-    11,
-    11,
+    12,
+    12,
     0,
     0,
-    6183
+    6783
    ],
    "reply": [
-    53,
-    53,
-    44,
+    54,
+    54,
+    45,
     0,
-    73132
+    74567
    ]
   }
  },
  "mu_used": [
-  "m17971361550",
-  "m17973010571",
   "m17953349930",
   "m17972256720",
   "m17970534660",
@@ -6336,7 +6297,9 @@
   "m17970423361",
   "m17973224401",
   "m17950315661",
-  "m17950315660"
+  "m17950315660",
+  "m17961083581",
+  "m17976666130"
  ],
  "platforms_off": [
   "vk",
@@ -6441,11 +6404,11 @@
   "2026-12-19": {
    "bluesky": [
     4,
-    1,
-    4
+    2,
+    5
    ],
    "moltbook": [
-    35,
+    36,
     6,
     19
    ]
@@ -6516,10 +6479,10 @@
     "пустой текст от groq": 5
    },
    "проверка текста": {
-    "никто не отвечал": 56
+    "никто не отвечал": 59
    },
    "стоп-проверка": {
-    "никто не отвечал": 18
+    "никто не отвечал": 19
    }
   }
  },
