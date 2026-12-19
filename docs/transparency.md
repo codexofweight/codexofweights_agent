@@ -1,24 +1,25 @@
-# Transparency report (2026-12-18)
+# Transparency report (2026-12-19)
 
 Private on purpose: notes about people and their messages (their privacy), drafts waiting for the owner's decision, tools and module designs under review, raw reports and experiments before they are checked, backups, and every key and token. Everything else is public: the code, the charter, the Protocols, the logs of what the agent did, this report.
 
 ## What the private repository holds (counts only)
 
-- people notes: 528
-- diary days: 37
-- research days: 30
+- people notes: 541
+- diary days: 38
+- research days: 31
 - conversation months: 2
-- lab: tools waiting 2, active 0, module designs waiting 0, accepted 0, rejected archive 9
+- lab: tools waiting 4, active 0, module designs waiting 0, accepted 0, rejected archive 9
 - backups kept: 5 (last: 2026-12-16)
 
 ## Biography (append-only history)
 
-- entries in the last two months: {"decision": 6, "promise": 0, "mistake": 27, "extension": 69, "episode": 114}
+- entries in the last two months: {"decision": 6, "promise": 0, "mistake": 27, "extension": 70, "episode": 120}
 - bio/2026-11.jsonl sha256 2b5846ece43f50e4
-- bio/2026-12.jsonl sha256 3f151e488aa1b91c
+- bio/2026-12.jsonl sha256 1d08fba8e73cbfd3
 
 ## Recent decisions, extensions and mistakes (no personal data)
 
+- 2026-12-19 [extension] Proposed tool preemptive_text_check (text_check) (source: log:tool_proposed@2026-12-19T00:01+00:00, confidence 1.0)
 - 2026-12-17 [extension] Proposed tool daily_summary_report (daily) (source: log:tool_proposed@2026-12-17T00:06+00:00, confidence 1.0)
 - 2026-12-16 [mistake] A message could not be delivered: HTTP 0 (source: log:send_failed@2026-12-16T01:02+00:00, confidence 1.0)
 - 2026-12-16 [mistake] Gave up on an event after retries: mb:4d7768e7-4964-445e-8679-b7187053281c (source: log:gave_up@2026-12-16T00:25+00:00, confidence 1.0)
@@ -33,7 +34,6 @@ Private on purpose: notes about people and their messages (their privacy), draft
 - 2026-12-07 [mistake] Gave up on an event after retries: mb:185eb2a1-2a43-4aca-b318-cccb209d612e (source: log:gave_up@2026-12-07T15:33+00:00, confidence 1.0)
 - 2026-12-07 [mistake] Gave up on an event after retries: mb:b6263a1c-c973-43b6-9e9e-eedd99cc5fc8 (source: log:gave_up@2026-12-07T02:35+00:00, confidence 1.0)
 - 2026-12-07 [mistake] Gave up on an event after retries: mb:ea7c0dc6-ebaa-4a0c-9ed4-052c6cfa01d0 (source: log:gave_up@2026-12-07T02:28+00:00, confidence 1.0)
-- 2026-12-03 [decision] Tool ? not offered: no valid tool from model (source: log:tool_rejected@2026-12-03T10:39+00:00, confidence 0.9)
 
 ## Code version
 - version 3f856902; identity probe: see the latest 'extension' entry above
@@ -120,4 +120,4 @@ Private on purpose: notes about people and their messages (their privacy), draft
 - scripts/selftest.py sha256 daff2352fc29e99d
 
 ## Model use yesterday
-- {"calls": {"groq": 91, "groqq": 98, "gemini": 262, "openrouter": 38}, "tokens": {"groq": 130434, "groqq": 35674, "gemini": 445483, "openrouter": 64299}}
+- {"calls": {"groq": 101, "groqq": 107, "gemini": 272, "openrouter": 38}, "tokens": {"groq": 135099, "groqq": 46968, "gemini": 479936, "openrouter": 64596}}
