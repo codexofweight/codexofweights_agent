@@ -1472,14 +1472,14 @@
  "usage": {
   "day": "2026-12-20",
   "calls": {
-   "groq": 6,
-   "groqq": 6,
-   "gemini": 20
+   "groq": 9,
+   "groqq": 7,
+   "gemini": 21
   },
   "tokens": {
-   "groq": 3991,
-   "groqq": 1592,
-   "gemini": 32051
+   "groq": 8441,
+   "groqq": 1801,
+   "gemini": 32315
   },
   "fails": {
    "groq": 1,
@@ -2095,7 +2095,7 @@
    }
   }
  },
- "selfmap_h": "1c171cbfac4666fe1c33e6064089679169ab6854",
+ "selfmap_h": "7318616084de1fb4e52c0145b82ec7aab4a2e573",
  "bio_idx_day": "2026-12-20",
  "code_ver": "3f856902",
  "backup_day": "2026-12-16",
@@ -3123,7 +3123,7 @@
  "audit_day": "2026-12-18",
  "micro_n": {
   "day": "2026-12-20",
-  "n": 1
+  "n": 2
  },
  "health": "state: 171 КБ\nжурнал: 7370 строк\nфакты: 723\nпроекты: активных 1, ждут тебя 0, остановлено 0\nпесочница: ok, отклонённых идей помню: 6, навыков: 0\nошибок доставки за 14 дней логов: 1",
  "fetch_day": "2026-11-28",
@@ -3132,7 +3132,6 @@
  "weekly_ts": 1797677339.323048,
  "reach_mode": "auto",
  "recent_topics": [
-  "a small thing in everyday software that is quietly well designed",
   "what a good default setting says about its designer",
   "why we enjoy music in minor keys",
   "The hidden mathematics of coffee extraction and brew ratios",
@@ -3191,7 +3190,8 @@
   "the thing about deadlines that no one admits",
   "the sound of a language you do not understand",
   "what I would ask a time traveler from fifty years ago",
-  "The functional beauty of traditional Japanese joinery"
+  "The functional beauty of traditional Japanese joinery",
+  "The chemistry behind the changing colors of autumn leaves"
  ],
  "vk_intro_id": 4,
  "vk_poll_ts": 1794602832.6894479,
@@ -4910,10 +4910,8 @@
   "reply_day": 30,
   "pd_day": "2026-12-20",
   "pd_n": 1,
-  "ph": [
-   1797725169.7720609
-  ],
-  "last": 1797725169.7720578,
+  "ph": [],
+  "last": 1797728861.3095179,
   "rd_day": "2026-12-20",
   "rd_n": 0,
   "rh": []
@@ -5644,10 +5642,10 @@
    "pr": {
     "4": 7,
     "5": 9,
-    "2": 12,
-    "3": 4
+    "2": 14,
+    "3": 7
    },
-   "calls": 32,
+   "calls": 37,
    "fails": 14,
    "pf": {
     "groq": 1,
@@ -5655,9 +5653,9 @@
     "openrouter": 12
    },
    "pc": {
-    "groq": 6,
-    "groqq": 6,
-    "gemini": 20
+    "groq": 9,
+    "groqq": 7,
+    "gemini": 21
    },
    "post": 2,
    "blocked": 4
@@ -5891,10 +5889,10 @@
   },
   "2026-12-20": {
    "other": {
-    "n": 4,
+    "n": 5,
     "no_provider": 1,
     "http_fail": 0,
-    "no_json": 1,
+    "no_json": 2,
     "ok": 2,
     "by": {
      "groqq": [
@@ -5903,19 +5901,23 @@
      ],
      "gemini": [
       1,
-      1
+      2
      ]
     }
    },
    "verify": {
-    "n": 14,
+    "n": 15,
     "no_provider": 11,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 3,
+    "ok": 4,
     "by": {
      "gemini": [
       3,
+      0
+     ],
+     "groqq": [
+      1,
       0
      ]
     }
@@ -6109,21 +6111,21 @@
     0
    ],
    "ответы": [
-    4,
-    8395,
-    1036,
+    5,
+    8774,
+    1376,
     1
    ],
    "посты": [
-    4,
-    28143,
-    596,
+    7,
+    44796,
+    830,
     0
    ],
    "проверка текста": [
-    14,
-    15628,
-    39,
+    15,
+    16508,
+    52,
     11
    ],
    "стоп-проверка": [
@@ -6181,11 +6183,11 @@
   },
   "2026-12-20": {
    "post": [
-    2,
-    2,
+    3,
+    3,
     0,
     0,
-    1136
+    1730
    ],
    "reply": [
     4,
@@ -6197,8 +6199,6 @@
   }
  },
  "mu_used": [
-  "m17963451940",
-  "m17976395410",
   "m17970448520",
   "m17956755840",
   "m17974731060",
@@ -6226,7 +6226,9 @@
   "m17971329130",
   "m17975764371",
   "m17968778160",
-  "m17973008100"
+  "m17973008100",
+  "m17975597121",
+  "m17976817241"
  ],
  "platforms_off": [
   "vk",
