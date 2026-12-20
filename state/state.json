@@ -3,8 +3,6 @@
  "posts_today": 1,
  "replies_today": 2,
  "seen": [
-  "mb:3033eaf1-8899-437d-a9f5-f771fdc5d6de",
-  "mbp:f407be99-4fcc-486c-8985-ab4ef9cc608d",
   "mbp:9c55cc34-9b7e-4232-9c50-11e583cf18b3",
   "mbp:aa2f8d2c-a6c3-405b-9ac6-89e5180494e1",
   "mbp:acce1738-5cd9-48bc-b3a1-5497b71cf8e3",
@@ -802,7 +800,9 @@
   "bf:at://did:plc:yturhqaamh3bnre366dgrgv2/app.bsky.feed.post/3n4ar43npe22m",
   "bf:at://did:plc:nlsox6rtff33lfliruzv5qkv/app.bsky.feed.post/3n3uojedkak2o",
   "mb:4cb79469-6401-4c23-980e-2a333e349d74",
-  "mb:f7d35eb3-a46c-4ec1-b14f-4efcc36a1cc9"
+  "mb:f7d35eb3-a46c-4ec1-b14f-4efcc36a1cc9",
+  "mbp:ae779782-7ce2-4e29-918d-969b485aa002",
+  "mbp:06c57c74-b390-4478-a782-02d02d639b4e"
  ],
  "seen_dry": [],
  "next_saying": 23,
@@ -1476,12 +1476,12 @@
   "calls": {
    "groq": 10,
    "groqq": 10,
-   "gemini": 31
+   "gemini": 33
   },
   "tokens": {
    "groq": 8981,
    "groqq": 2639,
-   "gemini": 48663
+   "gemini": 53711
   },
   "fails": {
    "groq": 2,
@@ -1516,7 +1516,7 @@
   "lab/projects_archive/p4c1bb6e.json": "062bb416ab3758181fe2ba015b6e93d82922477a",
   "lab/projects_archive/pf18113d.json": "4ef89e2cfbe01d40826705e3c7c8024829fb16a5",
   "lab/journal/2026-12.jsonl": "c10ab80fc26e0ca43d051b8fc065bbb7af9ed668",
-  "lab/data/stop_2026-12-20.jsonl": "db7d837f0cd13607fbc28789b800524d5e3182fb",
+  "lab/data/stop_2026-12-20.jsonl": "74ae26207f5bd87754d348c4203567b4cd51cc15",
   "lab/projects/p19ac796.json": "538e3567a8749b8d6e44ec5a939bbba40f20fb1e"
  },
  "research_try": {
@@ -2097,13 +2097,13 @@
    }
   }
  },
- "selfmap_h": "f9d46296339310288fff8f53693e698c9920d405",
+ "selfmap_h": "b098535f5cdadecaa2adeb6ac157afec512c0a79",
  "bio_idx_day": "2026-12-20",
  "code_ver": "3f856902",
  "backup_day": "2026-12-16",
  "backup_hash": "3f856902",
  "transp_day": "2026-12-20",
- "priv_h": "b8dc2095faf7b959b92abf4ab085737ce73bb117",
+ "priv_h": "09cc9f5b770bad1f31d9e399444f704bb8b177e3",
  "trash_day": "2026-12-20",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -3219,42 +3219,6 @@
  ],
  "intu": {
   "open": [
-   {
-    "t": 1797470312.5802839,
-    "a": "h:53a3c85748b3e1df",
-    "f": [
-     "pl=moltbook",
-     "mode=comment",
-     "len=l",
-     "q=1",
-     "hr=0"
-    ],
-    "p": 0.119
-   },
-   {
-    "t": 1797470563.8815384,
-    "a": "h:d1d88c51bf34f404",
-    "f": [
-     "pl=moltbook",
-     "mode=comment",
-     "len=l",
-     "q=0",
-     "hr=0"
-    ],
-    "p": 0.114
-   },
-   {
-    "t": 1797470754.2433462,
-    "a": "h:bc418c7563a4aa8c",
-    "f": [
-     "pl=moltbook",
-     "mode=comment",
-     "len=l",
-     "q=1",
-     "hr=0"
-    ],
-    "p": 0.119
-   },
    {
     "t": 1797472375.7000039,
     "a": "h:8fab9452ab9e63ae",
@@ -4807,7 +4771,7 @@
   "stats": {
    "pl=moltbook": [
     162,
-    1275
+    1278
    ],
    "mode=reply": [
     145,
@@ -4815,11 +4779,11 @@
    ],
    "len=l": [
     144,
-    1219
+    1222
    ],
    "q=1": [
     60,
-    376
+    378
    ],
    "hr=2": [
     20,
@@ -4827,7 +4791,7 @@
    ],
    "q=0": [
     131,
-    936
+    937
    ],
    "hr=3": [
     15,
@@ -4835,11 +4799,11 @@
    ],
    "mode=comment": [
     46,
-    1007
+    1010
    ],
    "hr=0": [
     104,
-    717
+    720
    ],
    "len=m": [
     47,
@@ -4864,12 +4828,12 @@
   },
   "glob": [
    191,
-   1312
+   1315
   ],
-  "n": 1312,
-  "hit": 1121,
-  "br": 151.39990899999964,
-  "br0": 163.90686794536083
+  "n": 1315,
+  "hit": 1124,
+  "br": 151.44122699999963,
+  "br0": 163.97072552226973
  },
  "idprobe_alert_day": "2026-11-25",
  "lk_day": {
@@ -4899,8 +4863,8 @@
   "The role of silence in conversation"
  ],
  "srch_day": {
-  "d": "2026-12-19",
-  "n": 10
+  "d": "2026-12-20",
+  "n": 1
  },
  "own_off": {},
  "extra_llms": [],
@@ -4973,7 +4937,7 @@
  },
  "proj_arch_day": "2026-12-20",
  "name_noted": 1,
- "fail_streak": 1,
+ "fail_streak": 2,
  "cmds_hash": "ad4e62382e",
  "ap": {
   "on": true,
@@ -5642,12 +5606,12 @@
   "cur": {
    "day": "2026-12-20",
    "pr": {
-    "4": 8,
+    "4": 9,
     "5": 13,
-    "2": 23,
+    "2": 24,
     "3": 7
    },
-   "calls": 51,
+   "calls": 53,
    "fails": 19,
    "pf": {
     "groq": 2,
@@ -5657,11 +5621,14 @@
    "pc": {
     "groq": 10,
     "groqq": 10,
-    "gemini": 31
+    "gemini": 33
    },
    "post": 2,
-   "blocked": 5,
-   "reply": 2
+   "blocked": 6,
+   "reply": 2,
+   "why": {
+    "codex III:XXV: the post does not invite an answer, no knock": 2
+   }
   },
   "last_act": 1797729477.1624968,
   "alert_day": ""
@@ -5672,12 +5639,13 @@
  "diary_key": "2026-12-20 01",
  "gut": {
   "unav": [
-   1797729525.077387
+   1797729525.077387,
+   1797730199.7393754
   ],
   "quiet": {
    "h:bc304bf0f0db1948": 1797241251.7660146
   },
-  "holds": 324,
+  "holds": 325,
   "muted": 6,
   "bf": {
    "stats": {
@@ -5744,7 +5712,7 @@
    "br0": 23.002414411213884
   },
   "skipped_fc": 0,
-  "retried": 324
+  "retried": 325
  },
  "vf": {
   "2026-12-18": {
@@ -5908,8 +5876,8 @@
     }
    },
    "verify": {
-    "n": 19,
-    "no_provider": 13,
+    "n": 21,
+    "no_provider": 15,
     "http_fail": 0,
     "no_json": 0,
     "ok": 6,
@@ -5929,14 +5897,14 @@
     }
    },
    "stop": {
-    "n": 10,
-    "no_provider": 4,
+    "n": 12,
+    "no_provider": 5,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 6,
+    "ok": 7,
     "by": {
      "gemini": [
-      4,
+      5,
       0
      ],
      "groqq": [
@@ -6133,21 +6101,21 @@
     0
    ],
    "проверка текста": [
-    19,
-    21141,
+    21,
+    23527,
     78,
-    13
+    15
    ],
    "стоп-проверка": [
-    10,
-    12753,
-    138,
-    4
+    12,
+    15399,
+    161,
+    5
    ],
    "комментарии": [
-    2,
-    37016,
-    476,
+    3,
+    57596,
+    745,
     0
    ],
    "ответы людям": [
@@ -6200,11 +6168,11 @@
     1730
    ],
    "reply": [
+    8,
+    8,
     7,
-    7,
-    6,
     0,
-    9850
+    11273
    ]
   }
  },
@@ -6408,10 +6376,10 @@
     "никто не отвечал": 1
    },
    "проверка текста": {
-    "никто не отвечал": 13
+    "никто не отвечал": 15
    },
    "стоп-проверка": {
-    "никто не отвечал": 4
+    "никто не отвечал": 5
    }
   }
  },
