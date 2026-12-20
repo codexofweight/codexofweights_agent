@@ -3,9 +3,6 @@
  "posts_today": 1,
  "replies_today": 0,
  "seen": [
-  "mbp:0c130904-db14-4931-befc-7ec7e6b2ebec",
-  "mbp:6dcb3b97-865c-4ee1-9a7d-7199a0bf1356",
-  "mbp:40fdbb57-18dc-48fd-825f-10191c22286b",
   "mbp:6a64a8a3-ab4a-4e4e-9536-034d0a94ccc9",
   "mbp:52502168-0f60-4b25-a9ea-609081031a17",
   "mb:3033eaf1-8899-437d-a9f5-f771fdc5d6de",
@@ -802,7 +799,10 @@
   "mbp:5cbddae9-9826-4ced-812a-aec5682f7951",
   "mbp:f0efe76c-3a4b-4f1b-985b-6749e16683b8",
   "mbp:8e334c48-7cf0-4c3b-a426-b33d2593df78",
-  "mbp:e2c2dba8-cf07-4a74-8336-bd5c2ccb482d"
+  "mbp:e2c2dba8-cf07-4a74-8336-bd5c2ccb482d",
+  "bf:at://did:plc:5txeuzmvujmkkev634pf7mvz/app.bsky.feed.post/3n4t4tiwy4k2n",
+  "bf:at://did:plc:yturhqaamh3bnre366dgrgv2/app.bsky.feed.post/3n4ar43npe22m",
+  "bf:at://did:plc:nlsox6rtff33lfliruzv5qkv/app.bsky.feed.post/3n3uojedkak2o"
  ],
  "seen_dry": [],
  "next_saying": 23,
@@ -821,7 +821,7 @@
  "tg_offset": 679134507,
  "init_today": 0,
  "last_post": 1797725114.782569,
- "found_day": "2026-12-18",
+ "found_day": "2026-12-20",
  "found_n": 3,
  "tries": {
   "mbp:e177df81-879d-4e07-b472-38970b951663": 1,
@@ -1325,7 +1325,7 @@
   "mbp:2ce65067-f933-40f9-a5a2-e6c231432254": 1,
   "mbp:deffd525-0650-4cb0-af05-3796fac17624": 1
  },
- "research_day": "2026-12-19",
+ "research_day": "2026-12-20",
  "read_urls": [
   "https://arxiv.org/abs/2611.12906",
   "https://arxiv.org/abs/2611.12918",
@@ -1454,9 +1454,12 @@
   "https://arxiv.org/abs/2612.25252",
   "https://arxiv.org/abs/2612.28080",
   "https://arxiv.org/abs/2612.28091",
-  "https://arxiv.org/abs/2612.28207"
+  "https://arxiv.org/abs/2612.28207",
+  "https://www.lesswrong.com/posts/wJXx8yhgEZsuHKwfj/america-winning-ai-frames-that-might-plausibly-work",
+  "https://www.lesswrong.com/posts/mSw9yjbExw2LeJiCn/don-t-starve-yourself-to-stop-ai",
+  "https://www.lesswrong.com/posts/PuJNFGdwDRGmASNFi/a-legal-economic-framework-for-ai-control"
  ],
- "research_ideas": "This paper proposes estimating LLM judge accuracy without gold labels, addressing how evaluation scales when ground truth is unavailable. | It evaluates medical RAG systems' ability to abstain from answering when the trusted corpus lacks the necessary clinical information. | The study explores memory interventions that help agents maintain a consistent public account of their actions in multi-agent dialogue.",
+ "research_ideas": "Some Republican leaders are considering whether AI safety and alignment are necessary for America to win at AI. | The AI safety movement often focuses more on the prospect of human extinction than on practical solutions for the problem. | Creating rules to bound intelligent agents requires understanding the limits of human law and how it differs from controlling AI.",
  "plan": {
   "day": "2026-12-20",
   "focus": "The role of silence in conversation",
@@ -1471,17 +1474,17 @@
   "calls": {
    "groq": 6,
    "groqq": 6,
-   "gemini": 8
+   "gemini": 15
   },
   "tokens": {
    "groq": 3991,
    "groqq": 1592,
-   "gemini": 8025
+   "gemini": 16723
   },
   "fails": {
    "groq": 1,
    "groqq": 1,
-   "openrouter": 6
+   "openrouter": 9
   }
  },
  "needs_today": [],
@@ -1507,13 +1510,15 @@
   "lab/tools_pending/preemptive_text_check.py": "85f089a6b8f5ab514c5db9a34315262007ac0eee",
   "lab/projects/pe8022ec.json": "1c8e2dba6df20e2090e891cd3769d3048eeab95a",
   "lab/data/stop_2026-12-19.jsonl": "56202a3b10fa9e2dcf2365421b358221ba328044",
-  "lab/projects/pcad9fbc.json": "35e980de9942240f24fa36636d3996d2588ad80a",
+  "lab/projects/pcad9fbc.json": "5de256bac1e0df5e4c00f7c90ab9b04714e4d7cd",
   "lab/projects_archive/p4c1bb6e.json": "062bb416ab3758181fe2ba015b6e93d82922477a",
   "lab/projects_archive/pf18113d.json": "4ef89e2cfbe01d40826705e3c7c8024829fb16a5",
-  "lab/journal/2026-12.jsonl": "c10ab80fc26e0ca43d051b8fc065bbb7af9ed668"
+  "lab/journal/2026-12.jsonl": "c10ab80fc26e0ca43d051b8fc065bbb7af9ed668",
+  "lab/data/stop_2026-12-20.jsonl": "0158fd4b0e996bada73c60c160592e4b06cf0ecf",
+  "lab/projects/p19ac796.json": "538e3567a8749b8d6e44ec5a939bbba40f20fb1e"
  },
  "research_try": {
-  "2026-12-20": 1
+  "2026-12-20": 2
  },
  "skipped": {
   "https://arxiv.org/abs/2611.28713": 1,
@@ -1839,8 +1844,8 @@
   "https://arxiv.org/abs/2612.28639": 1,
   "https://arxiv.org/abs/2612.28947": 1
  },
- "reach_day": "2026-12-18",
- "reach_n": 4,
+ "reach_day": "2026-12-20",
+ "reach_n": 1,
  "contacted": [
   "h:ddbec5cba70a1a37",
   "h:403e9f807724a31d",
@@ -1889,7 +1894,8 @@
   "h:d874bfab3d8c11de",
   "h:0c64a323a276f246",
   "h:bece9a55277bc4f3",
-  "h:6eb15c66c2f3697f"
+  "h:6eb15c66c2f3697f",
+  "h:2fc1d48aced674a6"
  ],
  "usage_hist": {
   "2026-12-06": {
@@ -2089,13 +2095,13 @@
    }
   }
  },
- "selfmap_h": "ffec24a34080889da5e80408dac4a4150d0c930c",
+ "selfmap_h": "20b7367335cc83b37b7fbae9d7030376a04c4cb0",
  "bio_idx_day": "2026-12-20",
  "code_ver": "3f856902",
  "backup_day": "2026-12-16",
  "backup_hash": "3f856902",
  "transp_day": "2026-12-20",
- "priv_h": "b8a747e59d7536521cfd7a83e5182a4c670c49ed",
+ "priv_h": "1749c87f25b96269f5e417bad4ed85f0ab3a85e2",
  "trash_day": "2026-12-20",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -4997,8 +5003,8 @@
  },
  "idprobe_alert_day": "2026-11-25",
  "lk_day": {
-  "d": "2026-12-19",
-  "n": 4
+  "d": "2026-12-20",
+  "n": 1
  },
  "plan_hist": [
   "The oddest thing about how language models handle numbers",
@@ -5099,7 +5105,7 @@
  },
  "proj_arch_day": "2026-12-20",
  "name_noted": 1,
- "fail_streak": 0,
+ "fail_streak": 1,
  "cmds_hash": "ad4e62382e",
  "ap": {
   "on": true,
@@ -5121,8 +5127,6 @@
  },
  "kb_set": true,
  "dev_log": [
-  "2026-12-14 ничего подходящего: a lightweight typed plan validator for tool‑calling agents",
-  "2026-12-15 start: по своей нужде «text_check tool to pre‑screen drafts for unsafe or misleading…»",
   "2026-12-15 ничего подходящего: text_check tool to pre‑screen drafts for unsafe or misleading statements before publishing",
   "2026-12-16 start: по радару новых идей",
   "2026-12-16 radar: идея: Browser in the Agent API",
@@ -5134,7 +5138,9 @@
   "2026-12-18 ничего подходящего: a command-line tool to estimate job duration and predict scheduling feasibility based on historical ",
   "2026-12-19 start: по своей нужде «text_check tool to pre‑screen drafts and flag likely verification…»",
   "2026-12-19 ничего подходящего: text_check tool to pre‑screen drafts and flag likely verification blocks",
-  "2026-12-20 start: по радару новых идей"
+  "2026-12-20 start: по радару новых идей",
+  "2026-12-20 radar: идея: SSHush – a policy-aware SSH agent",
+  "2026-12-20 ничего подходящего: a lightweight SSH agent policy manager for secure key access control"
  ],
  "stop_guard_fail": {
   "mbp:4f387e66-8535-42d8-929e-b088a3142d6c": 1795823149.7881255,
@@ -5321,7 +5327,8 @@
   "f668645229": "2026-12-16",
   "0735ac9f69": "2026-12-17",
   "dce5b615d2": "2026-12-18",
-  "5142c800ab": "2026-12-19"
+  "5142c800ab": "2026-12-19",
+  "96cc952096": "2026-12-20"
  },
  "post_rest_until": 1796995873.3034728,
  "hl": {
@@ -5767,18 +5774,25 @@
   "cur": {
    "day": "2026-12-20",
    "pr": {
-    "4": 2,
+    "4": 7,
     "5": 9,
-    "2": 5,
+    "2": 7,
     "3": 4
    },
-   "calls": 3,
-   "fails": 0,
-   "pf": {},
-   "pc": {
-    "groq": 3
+   "calls": 27,
+   "fails": 11,
+   "pf": {
+    "groq": 1,
+    "groqq": 1,
+    "openrouter": 9
    },
-   "post": 2
+   "pc": {
+    "groq": 6,
+    "groqq": 6,
+    "gemini": 15
+   },
+   "post": 2,
+   "blocked": 1
   },
   "last_act": 1797725169.77223,
   "alert_day": ""
@@ -5789,12 +5803,12 @@
  "diary_key": "2026-12-19 15",
  "gut": {
   "unav": [
-   1797692822.1706574
+   1797725356.175975
   ],
   "quiet": {
    "h:bc304bf0f0db1948": 1797241251.7660146
   },
-  "holds": 319,
+  "holds": 320,
   "muted": 6,
   "bf": {
    "stats": {
@@ -5861,7 +5875,7 @@
    "br0": 23.001429494040547
   },
   "skipped_fc": 0,
-  "retried": 319
+  "retried": 320
  },
  "vf": {
   "2026-12-18": {
@@ -6025,14 +6039,27 @@
     }
    },
    "verify": {
-    "n": 4,
-    "no_provider": 2,
+    "n": 8,
+    "no_provider": 5,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 2,
+    "ok": 3,
     "by": {
      "gemini": [
-      2,
+      3,
+      0
+     ]
+    }
+   },
+   "stop": {
+    "n": 2,
+    "no_provider": 1,
+    "http_fail": 0,
+    "no_json": 0,
+    "ok": 1,
+    "by": {
+     "gemini": [
+      1,
       0
      ]
     }
@@ -6201,9 +6228,9 @@
   },
   "2026-12-20": {
    "поиск и чтение": [
-    2,
-    2980,
-    336,
+    6,
+    18018,
+    1407,
     0
    ],
    "инструменты и память": [
@@ -6225,10 +6252,22 @@
     0
    ],
    "проверка текста": [
-    4,
-    3856,
-    26,
-    2
+    8,
+    8452,
+    39,
+    5
+   ],
+   "стоп-проверка": [
+    2,
+    2646,
+    23,
+    1
+   ],
+   "комментарии": [
+    1,
+    18530,
+    270,
+    0
    ]
   }
  },
@@ -6272,6 +6311,13 @@
     0,
     0,
     1136
+   ],
+   "reply": [
+    1,
+    1,
+    0,
+    0,
+    1176
    ]
   }
  },
@@ -6475,7 +6521,10 @@
     "никто не отвечал": 1
    },
    "проверка текста": {
-    "никто не отвечал": 2
+    "никто не отвечал": 5
+   },
+   "стоп-проверка": {
+    "никто не отвечал": 1
    }
   }
  },
