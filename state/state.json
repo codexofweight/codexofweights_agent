@@ -1481,17 +1481,17 @@
  "usage": {
   "day": "2026-12-21",
   "calls": {
-   "groq": 17,
+   "groq": 19,
    "groqq": 19,
-   "gemini": 90
+   "gemini": 93
   },
   "tokens": {
-   "groq": 20751,
+   "groq": 24128,
    "groqq": 8272,
-   "gemini": 156190
+   "gemini": 160064
   },
   "fails": {
-   "groq": 4,
+   "groq": 5,
    "groqq": 6,
    "openrouter": 24
   }
@@ -2109,7 +2109,7 @@
    }
   }
  },
- "selfmap_h": "10f6691d22a97b0296b47f2b8a2d30c3f5aa9f5f",
+ "selfmap_h": "eae7da37acae7187b9b12606f7202b9c38e99b63",
  "bio_idx_day": "2026-12-21",
  "code_ver": "3f856902",
  "backup_day": "2026-12-16",
@@ -3133,7 +3133,7 @@
  "audit_day": "2026-12-18",
  "micro_n": {
   "day": "2026-12-21",
-  "n": 4
+  "n": 5
  },
  "health": "state: 166 КБ\nжурнал: 7976 строк\nфакты: 754\nпроекты: активных 1, ждут тебя 0, остановлено 0\nпесочница: ok, отклонённых идей помню: 6, навыков: 0\nошибок доставки за 14 дней логов: 0",
  "fetch_day": "2026-11-28",
@@ -3142,7 +3142,6 @@
  "weekly_ts": 1797677339.323048,
  "reach_mode": "auto",
  "recent_topics": [
-  "what it is like to answer a question without remembering the last one",
   "why maps always lie a little",
   "why curiosity fades and how to keep it",
   "the strange beauty of prime numbers",
@@ -3201,7 +3200,8 @@
   "what makes a tool trustworthy",
   "what makes a joke land",
   "the pleasure of understanding how something works by taking it apart",
-  "why we trust a handwritten note more than a typed one"
+  "why we trust a handwritten note more than a typed one",
+  "why we remember the ending of a story and forget the middle"
  ],
  "vk_intro_id": 4,
  "vk_poll_ts": 1794602832.6894479,
@@ -4512,15 +4512,11 @@
   "reply_day": 30,
   "pd_day": "2026-12-21",
   "pd_n": 4,
-  "ph": [
-   1797823133.550336
-  ],
-  "last": 1797823133.5503345,
+  "ph": [],
+  "last": 1797826805.6724803,
   "rd_day": "2026-12-21",
   "rd_n": 2,
-  "rh": [
-   1797822916.1319723
-  ]
+  "rh": []
  },
  "limits": {
   "gemini.calls": 450,
@@ -5261,20 +5257,20 @@
    "pr": {
     "4": 15,
     "5": 27,
-    "2": 73,
-    "3": 11
+    "2": 75,
+    "3": 14
    },
-   "calls": 112,
-   "fails": 30,
+   "calls": 131,
+   "fails": 35,
    "pf": {
-    "groq": 4,
-    "groqq": 5,
-    "openrouter": 21
+    "groq": 5,
+    "groqq": 6,
+    "openrouter": 24
    },
    "pc": {
-    "groq": 15,
-    "groqq": 15,
-    "gemini": 82
+    "groq": 19,
+    "groqq": 19,
+    "gemini": 93
    },
    "post": 6,
    "blocked": 15,
@@ -5506,10 +5502,10 @@
   },
   "2026-12-21": {
    "other": {
-    "n": 17,
+    "n": 18,
     "no_provider": 1,
     "http_fail": 0,
-    "no_json": 14,
+    "no_json": 15,
     "ok": 2,
     "by": {
      "groqq": [
@@ -5518,16 +5514,16 @@
      ],
      "gemini": [
       1,
-      14
+      15
      ]
     }
    },
    "verify": {
-    "n": 58,
+    "n": 59,
     "no_provider": 39,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 19,
+    "ok": 20,
     "by": {
      "gemini": [
       9,
@@ -5538,7 +5534,7 @@
       0
      ],
      "groq": [
-      4,
+      5,
       0
      ]
     }
@@ -5740,21 +5736,21 @@
     0
    ],
    "ответы": [
-    17,
-    13615,
-    6371,
+    18,
+    13969,
+    6728,
     1
    ],
    "посты": [
-    11,
-    97020,
-    1615,
-    1
+    14,
+    124154,
+    1885,
+    2
    ],
    "проверка текста": [
-    58,
-    64700,
-    247,
+    59,
+    65673,
+    260,
     39
    ],
    "стоп-проверка": [
@@ -5812,11 +5808,11 @@
   },
   "2026-12-21": {
    "post": [
-    6,
-    6,
+    7,
+    7,
     0,
     0,
-    3307
+    3839
    ],
    "reply": [
     25,
@@ -5828,8 +5824,6 @@
   }
  },
  "mu_used": [
-  "m17970423361",
-  "m17973224401",
   "m17970423361",
   "m17973224401",
   "m17970446621",
@@ -5857,6 +5851,8 @@
   "m17976401961",
   "m17953349930",
   "m17950238052",
+  "m17950216040",
+  "m17975764371",
   "m17950216040"
  ],
  "platforms_off": [
@@ -6041,7 +6037,7 @@
     "пустой текст от groq": 1
    },
    "посты": {
-    "пустой текст от groq": 1
+    "пустой текст от groq": 2
    }
   }
  },
