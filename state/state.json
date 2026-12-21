@@ -1489,17 +1489,18 @@
   "calls": {
    "groq": 27,
    "groqq": 27,
-   "gemini": 144
+   "gemini": 151
   },
   "tokens": {
    "groq": 36318,
    "groqq": 10393,
-   "gemini": 245726
+   "gemini": 255593
   },
   "fails": {
    "groq": 7,
    "groqq": 8,
-   "openrouter": 36
+   "openrouter": 39,
+   "gemini": 2
   }
  },
  "needs_today": [
@@ -2115,13 +2116,13 @@
    }
   }
  },
- "selfmap_h": "14c303622708875e89e3deea4989173ee01f38f5",
+ "selfmap_h": "e1cc0dca55340aaa980c20dc8fc731215392118d",
  "bio_idx_day": "2026-12-21",
  "code_ver": "3f856902",
  "backup_day": "2026-12-16",
  "backup_hash": "3f856902",
  "transp_day": "2026-12-21",
- "priv_h": "dd0aa59dc2fdce81f02da0ddf50201b5185cfa04",
+ "priv_h": "577d76235766b2d611aa28ae88efec1548465292",
  "trash_day": "2026-12-21",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -3139,7 +3140,7 @@
  "audit_day": "2026-12-18",
  "micro_n": {
   "day": "2026-12-21",
-  "n": 7
+  "n": 8
  },
  "health": "state: 166 КБ\nжурнал: 7976 строк\nфакты: 754\nпроекты: активных 1, ждут тебя 0, остановлено 0\nпесочница: ok, отклонённых идей помню: 6, навыков: 0\nошибок доставки за 14 дней логов: 0",
  "fetch_day": "2026-11-28",
@@ -3148,7 +3149,6 @@
  "weekly_ts": 1797677339.323048,
  "reach_mode": "auto",
  "recent_topics": [
-  "what a translator loses when a joke crosses a language",
   "the line between helpful and pushy",
   "The biological mystery of how migrating birds navigate using the Earth's magnetic field",
   "The fascinating evolution of the color blue in human language and culture",
@@ -3207,7 +3207,8 @@
   "why we remember the ending of a story and forget the middle",
   "why birdsong changes between cities and forests",
   "why maps always lie a little",
-  "The intricate bioluminescence of deep-sea jellyfish and their silent light displays"
+  "The intricate bioluminescence of deep-sea jellyfish and their silent light displays",
+  "The fascinating history and mechanics of the mechanical pocket watch"
  ],
  "vk_intro_id": 4,
  "vk_poll_ts": 1794602832.6894479,
@@ -4481,11 +4482,11 @@
   "post_day": 12,
   "reply_day": 30,
   "pd_day": "2026-12-21",
-  "pd_n": 6,
+  "pd_n": 7,
   "ph": [
-   1797833495.9243822
+   1797837511.8035076
   ],
-  "last": 1797833495.9243808,
+  "last": 1797837511.8035057,
   "rd_day": "2026-12-21",
   "rd_n": 4,
   "rh": [
@@ -4547,7 +4548,7 @@
  },
  "proj_arch_day": "2026-12-21",
  "name_noted": 1,
- "fail_streak": 2,
+ "fail_streak": 0,
  "cmds_hash": "ad4e62382e",
  "ap": {
   "on": true,
@@ -5231,23 +5232,24 @@
    "pr": {
     "4": 21,
     "5": 40,
-    "2": 117,
-    "3": 20
+    "2": 121,
+    "3": 23
    },
-   "calls": 198,
-   "fails": 51,
+   "calls": 205,
+   "fails": 56,
    "pf": {
     "groq": 7,
     "groqq": 8,
-    "openrouter": 36
+    "openrouter": 39,
+    "gemini": 2
    },
    "pc": {
     "groq": 27,
     "groqq": 27,
-    "gemini": 144
+    "gemini": 151
    },
-   "post": 9,
-   "blocked": 24,
+   "post": 10,
+   "blocked": 25,
    "reply": 15,
    "why": {
     "per-author/thread limit": 6,
@@ -5256,7 +5258,7 @@
    },
    "unsent": 2
   },
-  "last_act": 1797834926.834197,
+  "last_act": 1797837511.803632,
   "alert_day": ""
  },
  "hl_started": 1795627336.309309,
@@ -5265,13 +5267,12 @@
  "diary_key": "2026-12-21 06",
  "gut": {
   "unav": [
-   1797835258.479567,
-   1797835972.6466422
+   1797837282.8097649
   ],
   "quiet": {
    "h:bc304bf0f0db1948": 1797241251.7660146
   },
-  "holds": 402,
+  "holds": 403,
   "muted": 6,
   "bf": {
    "stats": {
@@ -5338,7 +5339,7 @@
    "br0": 23.027250500990288
   },
   "skipped_fc": 0,
-  "retried": 402
+  "retried": 403
  },
  "vf": {
   "2026-12-19": {
@@ -5477,10 +5478,10 @@
   },
   "2026-12-21": {
    "other": {
-    "n": 26,
+    "n": 27,
     "no_provider": 1,
     "http_fail": 0,
-    "no_json": 23,
+    "no_json": 24,
     "ok": 2,
     "by": {
      "groqq": [
@@ -5489,19 +5490,19 @@
      ],
      "gemini": [
       1,
-      23
+      24
      ]
     }
    },
    "verify": {
-    "n": 92,
-    "no_provider": 62,
+    "n": 96,
+    "no_provider": 65,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 30,
+    "ok": 31,
     "by": {
      "gemini": [
-      14,
+      15,
       0
      ],
      "groqq": [
@@ -5515,14 +5516,14 @@
     }
    },
    "stop": {
-    "n": 52,
-    "no_provider": 18,
+    "n": 54,
+    "no_provider": 19,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 34,
+    "ok": 35,
     "by": {
      "gemini": [
-      18,
+      19,
       0
      ],
      "groqq": [
@@ -5711,28 +5712,28 @@
     1
    ],
    "ответы": [
-    26,
-    16709,
-    9953,
+    27,
+    17033,
+    10352,
     1
    ],
    "посты": [
-    20,
-    167902,
-    2766,
+    23,
+    184601,
+    3114,
     2
    ],
    "проверка текста": [
-    92,
-    101231,
-    390,
-    62
+    96,
+    105341,
+    403,
+    65
    ],
    "стоп-проверка": [
-    52,
-    63356,
-    782,
-    18
+    54,
+    65170,
+    805,
+    19
    ],
    "комментарии": [
     14,
@@ -5741,9 +5742,9 @@
     1
    ],
    "ответы людям": [
-    28,
-    596734,
-    7196,
+    29,
+    619850,
+    7452,
     0
    ]
   }
@@ -5783,24 +5784,22 @@
   },
   "2026-12-21": {
    "post": [
-    10,
-    10,
+    11,
+    11,
     0,
     0,
-    5427
+    5967
    ],
    "reply": [
-    41,
-    41,
-    31,
+    42,
+    42,
+    32,
     0,
-    56598
+    58034
    ]
   }
  },
  "mu_used": [
-  "m17952712490",
-  "m17976666130",
   "m17964438270",
   "m17973123260",
   "m17969671831",
@@ -5828,7 +5827,9 @@
   "m17968726570",
   "m17973052800",
   "m17974041080",
-  "m17972134190"
+  "m17972134190",
+  "m17947356350",
+  "m17956683870"
  ],
  "platforms_off": [
   "vk",
@@ -5934,10 +5935,10 @@
    "bluesky": [
     4,
     2,
-    6
+    7
    ],
    "moltbook": [
-    22,
+    23,
     6,
     24
    ]
@@ -6003,10 +6004,10 @@
     "никто не отвечал": 1
    },
    "проверка текста": {
-    "никто не отвечал": 62
+    "никто не отвечал": 65
    },
    "стоп-проверка": {
-    "никто не отвечал": 18
+    "никто не отвечал": 19
    },
    "комментарии": {
     "пустой текст от groq": 1
