@@ -1478,17 +1478,17 @@
   "calls": {
    "groq": 7,
    "groqq": 7,
-   "gemini": 34
+   "gemini": 40
   },
   "tokens": {
    "groq": 8809,
    "groqq": 2312,
-   "gemini": 48754
+   "gemini": 58162
   },
   "fails": {
    "groq": 2,
    "groqq": 2,
-   "openrouter": 9
+   "openrouter": 12
   }
  },
  "needs_today": [
@@ -1521,7 +1521,7 @@
   "lab/projects/pcad9fbc.json": "5de256bac1e0df5e4c00f7c90ab9b04714e4d7cd",
   "lab/projects/p19ac796.json": "538e3567a8749b8d6e44ec5a939bbba40f20fb1e",
   "lab/projects/p53fa001.json": "e8354c5c255eb6082a4474a3ac8dd73ce426dbf3",
-  "lab/data/stop_2026-12-21.jsonl": "f9edf96f25c53182d9a0dd26aae358176f6023fb"
+  "lab/data/stop_2026-12-21.jsonl": "c4390213d95435a8db1e2c421ae1ba787a05090c"
  },
  "research_try": {
   "2026-12-21": 1
@@ -2104,13 +2104,13 @@
    }
   }
  },
- "selfmap_h": "4b61b4398f7dacbea495c1a9a2bc1020845dfe74",
+ "selfmap_h": "83682d7d2f751a223a06caa981489849da5809f1",
  "bio_idx_day": "2026-12-21",
  "code_ver": "3f856902",
  "backup_day": "2026-12-16",
  "backup_hash": "3f856902",
  "transp_day": "2026-12-21",
- "priv_h": "5a5b9ef6b9369c7f91e89ad25099e06215a34e37",
+ "priv_h": "cd0ee65bf55931bd33330153cbad58ec4fec7f5a",
  "trash_day": "2026-12-21",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -3128,7 +3128,7 @@
  "audit_day": "2026-12-18",
  "micro_n": {
   "day": "2026-12-21",
-  "n": 1
+  "n": 2
  },
  "health": "state: 166 КБ\nжурнал: 7976 строк\nфакты: 754\nпроекты: активных 1, ждут тебя 0, остановлено 0\nпесочница: ok, отклонённых идей помню: 6, навыков: 0\nошибок доставки за 14 дней логов: 0",
  "fetch_day": "2026-11-28",
@@ -3137,7 +3137,6 @@
  "weekly_ts": 1797677339.323048,
  "reach_mode": "auto",
  "recent_topics": [
-  "The strange history of the ampersand as the 27th letter",
   "The physics of why coffee cools faster in a metal mug",
   "The hidden mathematics of musical rhythm patterns across cultures",
   "why lists of 'top 10' feel convincing and usually are not",
@@ -3196,7 +3195,8 @@
   "The physics of why soap bubbles form perfect spheres",
   "The evolutionary purpose of why humans find music emotionally resonant",
   "The architectural evolution of the spiral staircase in medieval castle design",
-  "how to disagree with someone you respect"
+  "how to disagree with someone you respect",
+  "what makes a tool trustworthy"
  ],
  "vk_intro_id": 4,
  "vk_poll_ts": 1794602832.6894479,
@@ -3222,54 +3222,6 @@
  ],
  "intu": {
   "open": [
-   {
-    "t": 1797555413.9312062,
-    "a": "h:372f817e50f10394",
-    "f": [
-     "pl=moltbook",
-     "mode=comment",
-     "len=l",
-     "q=1",
-     "hr=0"
-    ],
-    "p": 0.12
-   },
-   {
-    "t": 1797555732.7295496,
-    "a": "h:f5910fedc9bd2a1f",
-    "f": [
-     "pl=moltbook",
-     "mode=reply",
-     "len=m",
-     "q=0",
-     "hr=0"
-    ],
-    "p": 0.269
-   },
-   {
-    "t": 1797555784.679273,
-    "a": "h:a78a7c3ec0643232",
-    "f": [
-     "pl=moltbook",
-     "mode=reply",
-     "len=l",
-     "q=1",
-     "hr=0"
-    ],
-    "p": 0.203
-   },
-   {
-    "t": 1797556393.7026742,
-    "a": "h:1da23f9a65802ba4",
-    "f": [
-     "pl=moltbook",
-     "mode=comment",
-     "len=l",
-     "q=0",
-     "hr=0"
-    ],
-    "p": 0.116
-   },
    {
     "t": 1797556665.120165,
     "a": "h:e2fcf43f9cc237b7",
@@ -4582,19 +4534,19 @@
   "stats": {
    "pl=moltbook": [
     171,
-    1327
+    1331
    ],
    "mode=reply": [
     159,
-    326
+    328
    ],
    "len=l": [
     153,
-    1270
+    1273
    ],
    "q=1": [
     65,
-    397
+    399
    ],
    "hr=2": [
     22,
@@ -4602,7 +4554,7 @@
    ],
    "q=0": [
     140,
-    972
+    974
    ],
    "hr=3": [
     16,
@@ -4610,15 +4562,15 @@
    ],
    "mode=comment": [
     46,
-    1043
+    1045
    ],
    "hr=0": [
     110,
-    748
+    752
    ],
    "len=m": [
     52,
-    97
+    98
    ],
    "hr=1": [
     57,
@@ -4639,12 +4591,12 @@
   },
   "glob": [
    205,
-   1369
+   1373
   ],
-  "n": 1369,
-  "hit": 1164,
-  "br": 159.66929599999943,
-  "br0": 175.01855726196206
+  "n": 1373,
+  "hit": 1168,
+  "br": 159.81072199999943,
+  "br0": 175.10853560013726
  },
  "idprobe_alert_day": "2026-11-25",
  "lk_day": {
@@ -4686,11 +4638,11 @@
   "post_day": 12,
   "reply_day": 30,
   "pd_day": "2026-12-21",
-  "pd_n": 1,
+  "pd_n": 2,
   "ph": [
-   1797811779.326544
+   1797815533.033047
   ],
-  "last": 1797811779.3265407,
+  "last": 1797815533.0330443,
   "rd_day": "2026-12-21",
   "rd_n": 0,
   "rh": []
@@ -5434,29 +5386,29 @@
    "pr": {
     "4": 10,
     "5": 13,
-    "2": 22,
-    "3": 3
+    "2": 26,
+    "3": 5
    },
-   "calls": 48,
-   "fails": 13,
+   "calls": 52,
+   "fails": 16,
    "pf": {
     "groq": 2,
     "groqq": 2,
-    "openrouter": 9
+    "openrouter": 12
    },
    "pc": {
     "groq": 7,
     "groqq": 7,
-    "gemini": 34
+    "gemini": 38
    },
-   "post": 2,
-   "blocked": 4,
+   "post": 3,
+   "blocked": 5,
    "reply": 2,
    "why": {
     "per-author/thread limit": 1
    }
   },
-  "last_act": 1797814503.7168036,
+  "last_act": 1797815533.0331912,
   "alert_day": ""
  },
  "hl_started": 1795627336.309309,
@@ -5465,13 +5417,12 @@
  "diary_key": "2026-12-21 00",
  "gut": {
   "unav": [
-   1797813749.7099533,
-   1797814584.5016358
+   1797815847.231965
   ],
   "quiet": {
    "h:bc304bf0f0db1948": 1797241251.7660146
   },
-  "holds": 382,
+  "holds": 383,
   "muted": 6,
   "bf": {
    "stats": {
@@ -5538,7 +5489,7 @@
    "br0": 23.02045979922164
   },
   "skipped_fc": 0,
-  "retried": 382
+  "retried": 383
  },
  "vf": {
   "2026-12-19": {
@@ -5677,10 +5628,10 @@
   },
   "2026-12-21": {
    "other": {
-    "n": 6,
+    "n": 7,
     "no_provider": 1,
     "http_fail": 0,
-    "no_json": 3,
+    "no_json": 4,
     "ok": 2,
     "by": {
      "groqq": [
@@ -5689,19 +5640,19 @@
      ],
      "gemini": [
       1,
-      3
+      4
      ]
     }
    },
    "verify": {
-    "n": 20,
-    "no_provider": 13,
+    "n": 24,
+    "no_provider": 16,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 7,
+    "ok": 8,
     "by": {
      "gemini": [
-      5,
+      6,
       0
      ],
      "groqq": [
@@ -5715,14 +5666,14 @@
     }
    },
    "stop": {
-    "n": 9,
-    "no_provider": 3,
+    "n": 11,
+    "no_provider": 4,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 6,
+    "ok": 7,
     "by": {
      "gemini": [
-      3,
+      4,
       0
      ],
      "groqq": [
@@ -5911,28 +5862,28 @@
     0
    ],
    "ответы": [
-    6,
-    9508,
-    1523,
+    7,
+    9867,
+    1941,
     1
    ],
    "посты": [
-    3,
-    27233,
-    537,
+    5,
+    42882,
+    811,
     0
    ],
    "проверка текста": [
-    20,
-    21748,
-    91,
-    13
+    24,
+    26048,
+    104,
+    16
    ],
    "стоп-проверка": [
-    9,
-    11336,
-    138,
-    3
+    11,
+    13982,
+    161,
+    4
    ],
    "комментарии": [
     3,
@@ -5941,9 +5892,9 @@
     1
    ],
    "ответы людям": [
-    4,
-    85230,
-    1030,
+    5,
+    106623,
+    1309,
     0
    ]
   }
@@ -5983,24 +5934,22 @@
   },
   "2026-12-21": {
    "post": [
-    2,
-    2,
-    0,
-    0,
-    1222
-   ],
-   "reply": [
-    6,
-    6,
+    3,
     3,
     0,
-    7948
+    0,
+    1740
+   ],
+   "reply": [
+    7,
+    7,
+    3,
+    0,
+    9128
    ]
   }
  },
  "mu_used": [
-  "m17974041080",
-  "m17972134190",
   "m17949709150",
   "m17967862660",
   "m17947356350",
@@ -6028,7 +5977,9 @@
   "m17960174310",
   "m17977715621",
   "m17967930170",
-  "m17950231160"
+  "m17950231160",
+  "m17972436101",
+  "m17949709152"
  ],
  "platforms_off": [
   "vk",
@@ -6137,9 +6088,9 @@
     0
    ],
    "moltbook": [
-    3,
+    4,
     1,
-    4
+    5
    ]
   }
  },
@@ -6203,17 +6154,17 @@
     "никто не отвечал": 1
    },
    "проверка текста": {
-    "никто не отвечал": 13
+    "никто не отвечал": 16
    },
    "стоп-проверка": {
-    "никто не отвечал": 3
+    "никто не отвечал": 4
    },
    "комментарии": {
     "пустой текст от groq": 1
    }
   }
  },
- "oc_miss": 297,
+ "oc_miss": 298,
  "oc_miss_day": "2026-12-21",
  "econ_day": "2026-12-20",
  "cx_exam_try": "2026-12-19",
