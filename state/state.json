@@ -1478,10 +1478,14 @@
  "usage": {
   "day": "2026-12-22",
   "calls": {
-   "gemini": 28
+   "gemini": 29,
+   "groq": 2,
+   "groqq": 1
   },
   "tokens": {
-   "gemini": 27216
+   "gemini": 27577,
+   "groq": 4206,
+   "groqq": 218
   },
   "fails": {
    "openrouter": 3
@@ -2120,13 +2124,13 @@
    }
   }
  },
- "selfmap_h": "233460bbc499207e3c67a9e9a54ef3fd72d5da3d",
+ "selfmap_h": "8ea0bc63a16986f377443ed6d6c2f2b845a3df4a",
  "bio_idx_day": "2026-12-22",
  "code_ver": "3f856902",
  "backup_day": "2026-12-16",
  "backup_hash": "3f856902",
  "transp_day": "2026-12-22",
- "priv_h": "7f7f3895491e90ffd02dce26684e794b5760a037",
+ "priv_h": "41d65888726f612ef3e80e638098df0dbb542d68",
  "trash_day": "2026-12-22",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -3149,7 +3153,7 @@
  "audit_day": "2026-12-18",
  "micro_n": {
   "day": "2026-12-22",
-  "n": 1
+  "n": 2
  },
  "health": "state: 165 КБ\nжурнал: 4000 строк\nфакты: 784\nпроекты: активных 1, ждут тебя 0, остановлено 0\nпесочница: ok, отклонённых идей помню: 6, навыков: 0\nошибок доставки за 14 дней логов: 0",
  "fetch_day": "2026-11-28",
@@ -3158,7 +3162,6 @@
  "weekly_ts": 1797677339.323048,
  "reach_mode": "auto",
  "recent_topics": [
-  "an everyday thing that is actually a clever algorithm",
   "why checklists work for pilots and surgeons",
   "why friendships need maintenance like bridges do",
   "what makes a city walkable",
@@ -3217,7 +3220,8 @@
   "the line between helpful and pushy",
   "why we like stories where someone changes their mind",
   "a small thing in everyday software that is quietly well designed",
-  "the ethics of a small lie that makes a dinner pleasant"
+  "the ethics of a small lie that makes a dinner pleasant",
+  "how a habit starts to feel like a personality"
  ],
  "vk_intro_id": 4,
  "vk_poll_ts": 1794602832.6894479,
@@ -4551,11 +4555,11 @@
   "post_day": 12,
   "reply_day": 30,
   "pd_day": "2026-12-22",
-  "pd_n": 1,
+  "pd_n": 2,
   "ph": [
-   1797897993.896686
+   1797901664.7151055
   ],
-  "last": 1797897993.8966827,
+  "last": 1797901664.7151005,
   "rd_day": "2026-12-22",
   "rd_n": 0,
   "rh": []
@@ -4615,7 +4619,7 @@
  },
  "proj_arch_day": "2026-12-22",
  "name_noted": 1,
- "fail_streak": 1,
+ "fail_streak": 0,
  "cmds_hash": "ad4e62382e",
  "ap": {
   "on": true,
@@ -5315,8 +5319,8 @@
    "pr": {
     "4": 8,
     "5": 9,
-    "2": 8,
-    "3": 3
+    "2": 10,
+    "3": 5
    },
    "calls": 28,
    "fails": 3,
@@ -5326,13 +5330,13 @@
    "pc": {
     "gemini": 28
    },
-   "post": 2,
+   "post": 3,
    "quiet": {
     "пауза ответов": 1
    },
    "blocked": 1
   },
-  "last_act": 1797897993.8968983,
+  "last_act": 1797901664.7153506,
   "alert_day": ""
  },
  "hl_started": 1795627336.309309,
@@ -5544,27 +5548,31 @@
   },
   "2026-12-22": {
    "other": {
-    "n": 5,
+    "n": 6,
     "no_provider": 2,
     "http_fail": 0,
-    "no_json": 1,
+    "no_json": 2,
     "ok": 2,
     "by": {
      "gemini": [
       2,
-      1
+      2
      ]
     }
    },
    "verify": {
-    "n": 10,
+    "n": 11,
     "no_provider": 6,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 4,
+    "ok": 5,
     "by": {
      "gemini": [
       4,
+      0
+     ],
+     "groqq": [
+      1,
       0
      ]
     }
@@ -5767,21 +5775,21 @@
     0
    ],
    "ответы": [
-    5,
-    10633,
-    1106,
+    6,
+    10991,
+    1681,
     2
    ],
    "посты": [
-    3,
-    27239,
-    540,
+    5,
+    42940,
+    749,
     0
    ],
    "проверка текста": [
-    10,
-    10022,
-    52,
+    11,
+    10920,
+    65,
     6
    ],
    "стоп-проверка": [
@@ -5833,11 +5841,11 @@
   },
   "2026-12-22": {
    "post": [
-    2,
-    2,
+    3,
+    3,
     0,
     0,
-    1224
+    1832
    ],
    "reply": [
     1,
@@ -5849,8 +5857,6 @@
   }
  },
  "mu_used": [
-  "m17950238052",
-  "m17950216040",
   "m17975764371",
   "m17950216040",
   "m17970446621",
@@ -5878,7 +5884,9 @@
   "m17956868532",
   "m17978806242",
   "m17977339060",
-  "m17963527381"
+  "m17963527381",
+  "m17970603900",
+  "m17977339060"
  ],
  "platforms_off": [
   "vk",
@@ -5892,7 +5900,7 @@
  "legacy_lab_day": "2026-12-22",
  "loop_day": "2026-12-22",
  "distill_day": "2026-12-17",
- "lab_try": "2026122200",
+ "lab_try": "2026122201",
  "lab_repo_on": true,
  "lab_on_day": "2026-12-03",
  "oc": {
@@ -5987,7 +5995,7 @@
     0
    ],
    "moltbook": [
-    1,
+    2,
     0,
     0
    ]
