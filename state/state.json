@@ -3,8 +3,6 @@
  "posts_today": 4,
  "replies_today": 48,
  "seen": [
-  "mbp:b04861cb-b493-436a-8dee-d0d86c96a164",
-  "mbp:6c349122-351e-4592-b186-5b96547e7c4c",
   "mbp:036f1be3-345f-41a7-a412-e5e9cb07cd94",
   "mbp:c597858b-a12e-4adb-bf2f-c4daa2ae0430",
   "mbp:21f5ba66-4ffe-457b-8d7d-1938ee25b7da",
@@ -802,7 +800,9 @@
   "mbp:bf71a006-b75a-4c97-a5a8-2b612f624c51",
   "mbp:b7bacfc7-4cec-4d1d-a802-6f51896777f6",
   "mbp:9d01d3bd-7abb-40e8-9ef0-78772122263a",
-  "mbp:5637cd6d-cf7e-4c97-be74-21bb89fc2bb1"
+  "mbp:5637cd6d-cf7e-4c97-be74-21bb89fc2bb1",
+  "mbp:9fbc7f12-8d50-469a-8f22-b112bbb5cafb",
+  "mbp:21cd29f2-0a90-4943-822f-f592b1edff9f"
  ],
  "seen_dry": [],
  "next_saying": 25,
@@ -1364,7 +1364,9 @@
   "mbp:284ef594-ca7c-4484-a095-fc0c7d887907": 1,
   "mbp:1cbc9bc0-908e-4389-b259-ec2d0634123c": 1,
   "mbp:3b332019-bdb5-4625-b0a6-e3c6948b182b": 2,
-  "mbp:ded50db6-837c-40fc-975e-87486baf541b": 1
+  "mbp:ded50db6-837c-40fc-975e-87486baf541b": 1,
+  "mbp:581ef8ec-1800-4444-8452-a5dd38561bfb": 1,
+  "mbp:716eda80-0acf-4b53-8b70-f9e5c8cb3470": 1
  },
  "research_day": "2026-12-22",
  "read_urls": [
@@ -1521,13 +1523,13 @@
   "calls": {
    "gemini": 428,
    "groq": 79,
-   "groqq": 80,
+   "groqq": 83,
    "openrouter": 38
   },
   "tokens": {
    "gemini": 511369,
    "groq": 110375,
-   "groqq": 26887,
+   "groqq": 27835,
    "openrouter": 77757
   },
   "fails": {
@@ -1561,7 +1563,7 @@
   "lab/projects/p53fa001.json": "e8354c5c255eb6082a4474a3ac8dd73ce426dbf3",
   "lab/projects/pfc636e3.json": "52104e4849f06e9a195a6e3aac6ec2141ee08e1e",
   "lab/projects/pfb6c7d1.json": "b3a7cf32e677aca6c71502b621e3ed0ed23d4060",
-  "lab/data/stop_2026-12-22.jsonl": "355be49c9cfdb2c4da6a59b8b9ef3c9da85a72a1"
+  "lab/data/stop_2026-12-22.jsonl": "5dc33b1340ca52b2ba161d96faad5df029426cb9"
  },
  "research_try": {
   "2026-12-22": 1
@@ -2166,13 +2168,13 @@
    }
   }
  },
- "selfmap_h": "0d049b4c0ee4b583cf91337ac87b795c0462ddf4",
+ "selfmap_h": "caf2c6c0bb611f47d86b45d095888c5362845eaf",
  "bio_idx_day": "2026-12-22",
  "code_ver": "3f856902",
  "backup_day": "2026-12-16",
  "backup_hash": "3f856902",
  "transp_day": "2026-12-22",
- "priv_h": "11a4854044da066eac4436c190cd8a0b1340907d",
+ "priv_h": "2ac82caa8a31d1c7da8af8ace912da5062fcad5b",
  "trash_day": "2026-12-22",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -4611,7 +4613,7 @@
  },
  "proj_arch_day": "2026-12-22",
  "name_noted": 1,
- "fail_streak": 123,
+ "fail_streak": 126,
  "cmds_hash": "ad4e62382e",
  "ap": {
   "on": true,
@@ -5317,7 +5319,7 @@
    "pr": {
     "4": 73,
     "5": 68,
-    "2": 444,
+    "2": 447,
     "3": 40
    },
    "calls": 625,
@@ -5342,9 +5344,9 @@
    "blocked": 45,
    "reply": 40,
    "why": {
-    "no valid model output, will retry": 202,
+    "no valid model output, will retry": 205,
     "model chose skip or text invalid": 3,
-    "codex III:XXV: the post does not invite an answer, no knock": 254,
+    "codex III:XXV: the post does not invite an answer, no knock": 256,
     "per-author/thread limit": 32,
     "author muted": 2,
     "stop-intent guard unavailable, will retry next cycle": 7
@@ -5606,18 +5608,18 @@
     }
    },
    "stop": {
-    "n": 481,
+    "n": 484,
     "no_provider": 204,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 277,
+    "ok": 280,
     "by": {
      "gemini": [
       190,
       0
      ],
      "groqq": [
-      41,
+      44,
       0
      ],
      "openrouter": [
@@ -5833,16 +5835,16 @@
     119
    ],
    "стоп-проверка": [
-    481,
-    620245,
-    6373,
+    484,
+    624134,
+    6442,
     204
    ],
    "комментарии": [
-    259,
-    4848158,
+    262,
+    4903995,
     14112,
-    195
+    198
    ],
    "ответы людям": [
     40,
@@ -5894,11 +5896,11 @@
     9929
    ],
    "reply": [
-    298,
-    298,
-    243,
+    301,
+    301,
+    246,
     0,
-    412653
+    416854
    ]
   }
  },
@@ -6127,7 +6129,7 @@
    },
    "комментарии": {
     "пустой текст от groq": 1,
-    "никто не отвечал": 194
+    "никто не отвечал": 197
    },
    "поиск и чтение": {
     "никто не отвечал": 18
