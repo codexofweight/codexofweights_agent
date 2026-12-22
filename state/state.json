@@ -1478,10 +1478,10 @@
  "usage": {
   "day": "2026-12-22",
   "calls": {
-   "gemini": 24
+   "gemini": 28
   },
   "tokens": {
-   "gemini": 21742
+   "gemini": 27216
   },
   "fails": {
    "openrouter": 3
@@ -1510,10 +1510,12 @@
   "lab/projects/p19ac796.json": "538e3567a8749b8d6e44ec5a939bbba40f20fb1e",
   "lab/projects/p53fa001.json": "e8354c5c255eb6082a4474a3ac8dd73ce426dbf3",
   "lab/data/stop_2026-12-21.jsonl": "4b5af185066bca7c89f6e5f82d8f6306ebd45cbc",
-  "lab/projects/pfc636e3.json": "0f3b467fa293dd1608fdf9a0cea892ba9f06d513",
+  "lab/projects/pfc636e3.json": "52104e4849f06e9a195a6e3aac6ec2141ee08e1e",
   "lab/projects_archive/p09a9d29.json": "42785b6445b731f23923a0a10bb8ffe76aea30a6",
   "lab/projects_archive/p92b5bdb.json": "d52b75acb7ab40b32d38746b8f4f2bb1b37b8756",
-  "lab/journal/2026-12.jsonl": "2799ceedd1b2ec66574fda262ee542a87ec4ac33"
+  "lab/journal/2026-12.jsonl": "2799ceedd1b2ec66574fda262ee542a87ec4ac33",
+  "lab/projects/pfb6c7d1.json": "b3a7cf32e677aca6c71502b621e3ed0ed23d4060",
+  "lab/data/stop_2026-12-22.jsonl": "810d33f2c4d12d9c16c971329db87e49f4ce0368"
  },
  "research_try": {
   "2026-12-22": 1
@@ -2118,13 +2120,13 @@
    }
   }
  },
- "selfmap_h": "6097b9c547ef33dd1e52ac081de5a3848ef34e67",
+ "selfmap_h": "a375f1153a420feb01a23227c28edd96276f5d2b",
  "bio_idx_day": "2026-12-22",
  "code_ver": "3f856902",
  "backup_day": "2026-12-16",
  "backup_hash": "3f856902",
  "transp_day": "2026-12-22",
- "priv_h": "ec5d09e15eca20a4405bf225329a91dc5d26227e",
+ "priv_h": "7f7f3895491e90ffd02dce26684e794b5760a037",
  "trash_day": "2026-12-22",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -4511,8 +4513,8 @@
  },
  "idprobe_alert_day": "2026-11-25",
  "lk_day": {
-  "d": "2026-12-21",
-  "n": 1
+  "d": "2026-12-22",
+  "n": 0
  },
  "plan_hist": [
   "How habits become part of our personality",
@@ -4537,8 +4539,8 @@
   "the concept of big numbers"
  ],
  "srch_day": {
-  "d": "2026-12-21",
-  "n": 7
+  "d": "2026-12-22",
+  "n": 1
  },
  "own_off": {},
  "extra_llms": [],
@@ -4613,7 +4615,7 @@
  },
  "proj_arch_day": "2026-12-22",
  "name_noted": 1,
- "fail_streak": 0,
+ "fail_streak": 1,
  "cmds_hash": "ad4e62382e",
  "ap": {
   "on": true,
@@ -4635,8 +4637,6 @@
  },
  "kb_set": true,
  "dev_log": [
-  "2026-12-16 ничего подходящего: a lightweight standard-library module to parse and validate browser automation API payloads or simul",
-  "2026-12-17 start: по своей нужде «daily sandbox tool for logging day, counts, and sample posts with…»",
   "2026-12-17 ничего подходящего: daily sandbox tool for logging day, counts, and sample posts with concise report",
   "2026-12-18 start: по радару новых идей",
   "2026-12-18 radar: идея: Scheduler-Aware Evaluation of Job Duration Prediction in HPC Scheduling",
@@ -4648,7 +4648,9 @@
   "2026-12-20 ничего подходящего: a lightweight SSH agent policy manager for secure key access control",
   "2026-12-21 start: по своей нужде «research_rank tool to prioritize topics that align with AI honesty…»",
   "2026-12-21 ничего подходящего: research_rank tool to prioritize topics that align with AI honesty and safety",
-  "2026-12-22 start: по радару новых идей"
+  "2026-12-22 start: по радару новых идей",
+  "2026-12-22 radar: идея: A shallow dive into formal verification",
+  "2026-12-22 ничего подходящего: a lightweight formal verification checker for python code snippets"
  ],
  "stop_guard_fail": {
   "mbp:4f387e66-8535-42d8-929e-b088a3142d6c": 1795823149.7881255,
@@ -4851,7 +4853,8 @@
   "dce5b615d2": "2026-12-18",
   "5142c800ab": "2026-12-19",
   "96cc952096": "2026-12-20",
-  "e8c3dd0ebc": "2026-12-21"
+  "e8c3dd0ebc": "2026-12-21",
+  "b012b4b120": "2026-12-22"
  },
  "post_rest_until": 1796995873.3034728,
  "hl": {
@@ -5310,20 +5313,24 @@
   "cur": {
    "day": "2026-12-22",
    "pr": {
-    "4": 5,
+    "4": 8,
     "5": 9,
-    "2": 7,
+    "2": 8,
     "3": 3
    },
-   "calls": 24,
+   "calls": 28,
    "fails": 3,
    "pf": {
     "openrouter": 3
    },
    "pc": {
-    "gemini": 24
+    "gemini": 28
    },
-   "post": 2
+   "post": 2,
+   "quiet": {
+    "пауза ответов": 1
+   },
+   "blocked": 1
   },
   "last_act": 1797897993.8968983,
   "alert_day": ""
@@ -5334,13 +5341,12 @@
  "diary_key": "2026-12-21 21",
  "gut": {
   "unav": [
-   1797896434.4088554,
-   1797897091.9073458
+   1797898433.9868052
   ],
   "quiet": {
    "h:bc304bf0f0db1948": 1797241251.7660146
   },
-  "holds": 431,
+  "holds": 432,
   "muted": 6,
   "bf": {
    "stats": {
@@ -5407,7 +5413,7 @@
    "br0": 25.91104211082071
   },
   "skipped_fc": 0,
-  "retried": 431
+  "retried": 432
  },
  "vf": {
   "2026-12-20": {
@@ -5551,14 +5557,27 @@
     }
    },
    "verify": {
-    "n": 8,
-    "no_provider": 4,
+    "n": 10,
+    "no_provider": 6,
     "http_fail": 0,
     "no_json": 0,
     "ok": 4,
     "by": {
      "gemini": [
       4,
+      0
+     ]
+    }
+   },
+   "stop": {
+    "n": 2,
+    "no_provider": 1,
+    "http_fail": 0,
+    "no_json": 0,
+    "ok": 1,
+    "by": {
+     "gemini": [
+      1,
       0
      ]
     }
@@ -5736,9 +5755,9 @@
   },
   "2026-12-22": {
    "поиск и чтение": [
-    5,
-    44550,
-    1582,
+    7,
+    47007,
+    1824,
     0
    ],
    "инструменты и память": [
@@ -5760,10 +5779,22 @@
     0
    ],
    "проверка текста": [
-    8,
-    7852,
+    10,
+    10022,
     52,
-    4
+    6
+   ],
+   "стоп-проверка": [
+    2,
+    2646,
+    23,
+    1
+   ],
+   "комментарии": [
+    1,
+    18760,
+    161,
+    0
    ]
   }
  },
@@ -5807,6 +5838,13 @@
     0,
     0,
     1224
+   ],
+   "reply": [
+    1,
+    1,
+    0,
+    0,
+    1254
    ]
   }
  },
@@ -6017,7 +6055,10 @@
     "никто не отвечал": 2
    },
    "проверка текста": {
-    "никто не отвечал": 4
+    "никто не отвечал": 6
+   },
+   "стоп-проверка": {
+    "никто не отвечал": 1
    }
   }
  },
