@@ -1484,13 +1484,13 @@
  "usage": {
   "day": "2026-12-24",
   "calls": {
-   "gemini": 28
+   "gemini": 30
   },
   "tokens": {
-   "gemini": 23585
+   "gemini": 28681
   },
   "fails": {
-   "openrouter": 9,
+   "openrouter": 12,
    "gemini": 1
   }
  },
@@ -2175,13 +2175,13 @@
    }
   }
  },
- "selfmap_h": "3ccb5e7e2488bcfbe32b34fb40ed6cf28bf7da92",
+ "selfmap_h": "27b78261fcc69ea636485a272273eb39095c30f9",
  "bio_idx_day": "2026-12-24",
  "code_ver": "3f856902",
  "backup_day": "2026-12-23",
  "backup_hash": "3f856902",
  "transp_day": "2026-12-24",
- "priv_h": "c98f4c98c8d3ee35f78cdaaeb467e44613d5b483",
+ "priv_h": "bdb96048b74fd3acf925601a574f79f9c79b1837",
  "trash_day": "2026-12-24",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -4568,8 +4568,8 @@
  },
  "idprobe_alert_day": "2026-11-25",
  "lk_day": {
-  "d": "2026-12-23",
-  "n": 10
+  "d": "2026-12-24",
+  "n": 0
  },
  "plan_hist": [
   "Why we recall story endings but forget the middle",
@@ -4670,7 +4670,7 @@
  },
  "proj_arch_day": "2026-12-24",
  "name_noted": 1,
- "fail_streak": 0,
+ "fail_streak": 1,
  "cmds_hash": "ad4e62382e",
  "ap": {
   "on": true,
@@ -5339,19 +5339,20 @@
    "pr": {
     "4": 7,
     "5": 10,
-    "2": 8,
+    "2": 10,
     "3": 3
    },
-   "calls": 28,
-   "fails": 10,
+   "calls": 30,
+   "fails": 13,
    "pf": {
-    "openrouter": 9,
+    "openrouter": 12,
     "gemini": 1
    },
    "pc": {
-    "gemini": 28
+    "gemini": 30
    },
-   "post": 2
+   "post": 2,
+   "blocked": 1
   },
   "last_act": 1798070878.6278863,
   "alert_day": ""
@@ -5362,12 +5363,12 @@
  "diary_key": "2026-12-23 17",
  "gut": {
   "unav": [
-   1798047944.009881
+   1798072136.9204175
   ],
   "quiet": {
    "h:bc304bf0f0db1948": 1797241251.7660146
   },
-  "holds": 531,
+  "holds": 532,
   "muted": 6,
   "bf": {
    "stats": {
@@ -5434,7 +5435,7 @@
    "br0": 26.9123936864029
   },
   "skipped_fc": 0,
-  "retried": 531
+  "retried": 532
  },
  "vf": {
   "2026-12-22": {
@@ -5594,14 +5595,27 @@
     }
    },
    "verify": {
-    "n": 10,
-    "no_provider": 5,
+    "n": 12,
+    "no_provider": 7,
     "http_fail": 0,
     "no_json": 0,
     "ok": 5,
     "by": {
      "gemini": [
       5,
+      0
+     ]
+    }
+   },
+   "stop": {
+    "n": 2,
+    "no_provider": 1,
+    "http_fail": 0,
+    "no_json": 0,
+    "ok": 1,
+    "by": {
+     "gemini": [
+      1,
       0
      ]
     }
@@ -5806,10 +5820,22 @@
     0
    ],
    "проверка текста": [
-    10,
-    9928,
+    12,
+    12142,
     65,
-    5
+    7
+   ],
+   "стоп-проверка": [
+    2,
+    1948,
+    23,
+    1
+   ],
+   "ответы людям": [
+    1,
+    20976,
+    232,
+    0
    ]
   }
  },
@@ -5853,6 +5879,13 @@
     0,
     0,
     1498
+   ],
+   "reply": [
+    1,
+    1,
+    1,
+    0,
+    1493
    ]
   }
  },
@@ -5992,7 +6025,7 @@
    "bluesky": [
     1,
     0,
-    0
+    1
    ],
    "moltbook": [
     1,
@@ -6068,7 +6101,10 @@
     "никто не отвечал": 2
    },
    "проверка текста": {
-    "никто не отвечал": 5
+    "никто не отвечал": 7
+   },
+   "стоп-проверка": {
+    "никто не отвечал": 1
    }
   }
  },
