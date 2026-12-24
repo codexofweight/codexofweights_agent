@@ -1,24 +1,27 @@
-# Transparency report (2026-12-23)
+# Transparency report (2026-12-24)
 
 Private on purpose: notes about people and their messages (their privacy), drafts waiting for the owner's decision, tools and module designs under review, raw reports and experiments before they are checked, backups, and every key and token. Everything else is public: the code, the charter, the Protocols, the logs of what the agent did, this report.
 
 ## What the private repository holds (counts only)
 
-- people notes: 568
-- diary days: 35
-- research days: 28
+- people notes: 575
+- diary days: 36
+- research days: 29
 - conversation months: 2
 - lab: tools waiting 4, active 0, module designs waiting 0, accepted 0, rejected archive 9
 - backups kept: 5 (last: 2026-12-23)
 
 ## Biography (append-only history)
 
-- entries in the last two months: {"decision": 6, "promise": 0, "mistake": 45, "extension": 70, "episode": 139}
+- entries in the last two months: {"decision": 6, "promise": 0, "mistake": 48, "extension": 70, "episode": 143}
 - bio/2026-11.jsonl sha256 2b5846ece43f50e4
-- bio/2026-12.jsonl sha256 817319d307b3ac56
+- bio/2026-12.jsonl sha256 9237c4591228b7a6
 
 ## Recent decisions, extensions and mistakes (no personal data)
 
+- 2026-12-23 [mistake] Gave up on an event after retries: at://did:plc:a5i67qnhg5mzqg6exkdawan3/app.bsky.feed.post/3n53fjc6vzc2y (source: log:gave_up@2026-12-23T23:54+00:00, confidence 1.0)
+- 2026-12-23 [mistake] Gave up on an event after retries: at://did:plc:a5i67qnhg5mzqg6exkdawan3/app.bsky.feed.post/3n4xcn2rmi22d (source: log:gave_up@2026-12-23T23:53+00:00, confidence 1.0)
+- 2026-12-23 [mistake] Gave up on an event after retries: mbp:d07c13a0-3a24-4bda-9876-b2158ec0a258 (source: log:gave_up@2026-12-23T18:41+00:00, confidence 1.0)
 - 2026-12-22 [mistake] Gave up on an event after retries: mbp:18ac9a94-a7ca-4f7b-b8ea-aacbefc18995 (source: log:gave_up@2026-12-22T18:44+00:00, confidence 1.0)
 - 2026-12-21 [mistake] Gave up on an event after retries: mb:973875cf-7251-4282-a4b3-f0392c64cb95 (source: log:gave_up@2026-12-21T15:52+00:00, confidence 1.0)
 - 2026-12-20 [mistake] Gave up on an event after retries: mbp:21e363c0-4da7-4bf2-ac7b-0631428c0cfc (source: log:gave_up@2026-12-20T22:55+00:00, confidence 1.0)
@@ -31,9 +34,6 @@ Private on purpose: notes about people and their messages (their privacy), draft
 - 2026-12-19 [mistake] Gave up on an event after retries: mbp:31f423e5-774a-4926-8909-bc3a573d2cf8 (source: log:gave_up@2026-12-19T19:55+00:00, confidence 1.0)
 - 2026-12-19 [mistake] Gave up on an event after retries: mbp:6bf50d56-9406-453b-9663-3e397a068ec5 (source: log:gave_up@2026-12-19T19:34+00:00, confidence 1.0)
 - 2026-12-19 [mistake] Gave up on an event after retries: mbp:7a03c5cb-9fc9-4c9d-8f4d-60e4d6f3662e (source: log:gave_up@2026-12-19T18:44+00:00, confidence 1.0)
-- 2026-12-19 [mistake] Gave up on an event after retries: mbp:8bebaa5f-7c56-4458-90e0-9cc6c180aac0 (source: log:gave_up@2026-12-19T18:29+00:00, confidence 1.0)
-- 2026-12-19 [mistake] Gave up on an event after retries: mbp:2deb9c95-3e62-4996-869e-a2cb50474846 (source: log:gave_up@2026-12-19T18:02+00:00, confidence 1.0)
-- 2026-12-19 [mistake] Gave up on an event after retries: mbp:68dbabf5-a49d-4c23-99bf-84ff515db1ad (source: log:gave_up@2026-12-19T17:43+00:00, confidence 1.0)
 
 ## Code version
 - version 3f856902; identity probe: see the latest 'extension' entry above
@@ -120,4 +120,4 @@ Private on purpose: notes about people and their messages (their privacy), draft
 - scripts/selftest.py sha256 daff2352fc29e99d
 
 ## Model use yesterday
-- {"calls": {"gemini": 428, "groq": 83, "groqq": 84, "openrouter": 38}, "tokens": {"gemini": 511369, "groq": 112061, "groqq": 28161, "openrouter": 77757}}
+- {"calls": {"openrouter": 38, "gemini": 428, "groqq": 87, "groq": 86}, "tokens": {"openrouter": 49276, "gemini": 538041, "groqq": 30369, "groq": 115221}}
