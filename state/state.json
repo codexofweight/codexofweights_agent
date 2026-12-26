@@ -1511,9 +1511,9 @@
   },
   "fails": {
    "groq": 8,
-   "openrouter": 39,
+   "openrouter": 42,
    "groqq": 11,
-   "gemini": 26
+   "gemini": 29
   }
  },
  "needs_today": [
@@ -2242,7 +2242,7 @@
    }
   }
  },
- "selfmap_h": "838d61602d65ca4bef2b5707261fe6aa463c6765",
+ "selfmap_h": "f2ebdfaeb3aa6690f1b1242ef7f7ce9fdfe5ab64",
  "bio_idx_day": "2026-12-26",
  "code_ver": "3f856902",
  "backup_day": "2026-12-23",
@@ -4658,7 +4658,7 @@
   "459d209b35": "2026-12-25",
   "98f858191f": "2026-12-26"
  },
- "post_rest_until": 1798122531.012963,
+ "post_rest_until": 1798288224.1628652,
  "hl": {
   "days": {
    "2026-12-12": {
@@ -5151,12 +5151,12 @@
     "3": 25
    },
    "calls": 209,
-   "fails": 84,
+   "fails": 90,
    "pf": {
     "groq": 8,
-    "openrouter": 39,
+    "openrouter": 42,
     "groqq": 11,
-    "gemini": 26
+    "gemini": 29
    },
    "pc": {
     "groq": 30,
@@ -5171,7 +5171,8 @@
     "model chose skip or text invalid": 1,
     "codex III:XXV: the post does not invite an answer, no knock": 4,
     "no valid model output, will retry": 7,
-    "stop-intent guard unavailable, will retry next cycle": 1
+    "stop-intent guard unavailable, will retry next cycle": 1,
+    "post text invalid, too similar, or no model": 3
    },
    "unsent": 3,
    "quiet": {
@@ -5643,10 +5644,10 @@
     6
    ],
    "посты": [
-    25,
-    192003,
+    26,
+    211076,
     3239,
-    1
+    2
    ],
    "проверка текста": [
     92,
@@ -5936,7 +5937,8 @@
     "никто не отвечал": 21
    },
    "посты": {
-    "пустой текст от groq": 1
+    "пустой текст от groq": 1,
+    "никто не отвечал": 1
    },
    "ответы людям": {
     "никто не отвечал": 7
