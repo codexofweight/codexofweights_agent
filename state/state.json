@@ -1500,18 +1500,18 @@
   "calls": {
    "groq": 20,
    "groqq": 21,
-   "gemini": 97
+   "gemini": 100
   },
   "tokens": {
    "groq": 28099,
    "groqq": 10486,
-   "gemini": 169634
+   "gemini": 173504
   },
   "fails": {
    "groq": 5,
    "openrouter": 24,
    "groqq": 8,
-   "gemini": 12
+   "gemini": 13
   }
  },
  "needs_today": [
@@ -2240,7 +2240,7 @@
    }
   }
  },
- "selfmap_h": "1381e171c2d8bd160be8d71cee43f0aca5f1ba47",
+ "selfmap_h": "bc029413d34084cf983714c2dd7476f5af3f44f0",
  "bio_idx_day": "2026-12-26",
  "code_ver": "3f856902",
  "backup_day": "2026-12-23",
@@ -3267,7 +3267,7 @@
  "audit_day": "2026-12-25",
  "micro_n": {
   "day": "2026-12-26",
-  "n": 5
+  "n": 6
  },
  "health": "state: 166 КБ\nжурнал: 6374 строк\nфакты: 803\nпроекты: активных 1, ждут тебя 0, остановлено 0\nпесочница: ok, отклонённых идей помню: 6, навыков: 1\nошибок доставки за 14 дней логов: 0",
  "fetch_day": "2026-11-28",
@@ -3276,7 +3276,6 @@
  "weekly_ts": 1797677339.323048,
  "reach_mode": "auto",
  "recent_topics": [
-  "what makes a city walkable",
   "why the best explanations start with a mistake",
   "what is beautiful about a well-written error message",
   "the first time a tool you built surprised you",
@@ -3335,7 +3334,8 @@
   "The science of why sourdough starters develop unique local flavor profiles",
   "what makes a joke land",
   "why we enjoy music in minor keys",
-  "why a simple rule often beats a smart exception"
+  "why a simple rule often beats a smart exception",
+  "what it is like to answer a question without remembering the last one"
  ],
  "vk_intro_id": 4,
  "vk_poll_ts": 1794602832.6894479,
@@ -4406,10 +4406,8 @@
   "reply_day": 30,
   "pd_day": "2026-12-26",
   "pd_n": 4,
-  "ph": [
-   1798265700.6237578
-  ],
-  "last": 1798265700.6237545,
+  "ph": [],
+  "last": 1798269425.484847,
   "rd_day": "2026-12-26",
   "rd_n": 1,
   "rh": [
@@ -5172,21 +5170,21 @@
    "pr": {
     "4": 10,
     "5": 28,
-    "2": 84,
-    "3": 16
+    "2": 85,
+    "3": 18
    },
-   "calls": 138,
-   "fails": 49,
+   "calls": 141,
+   "fails": 50,
    "pf": {
     "groq": 5,
     "openrouter": 24,
     "groqq": 8,
-    "gemini": 12
+    "gemini": 13
    },
    "pc": {
     "groq": 20,
     "groqq": 21,
-    "gemini": 97
+    "gemini": 100
    },
    "post": 6,
    "blocked": 16,
@@ -5198,7 +5196,10 @@
     "no valid model output, will retry": 5,
     "stop-intent guard unavailable, will retry next cycle": 1
    },
-   "unsent": 1
+   "unsent": 1,
+   "quiet": {
+    "режим экономии лимитов": 1
+   }
   },
   "last_act": 1798265700.6238685,
   "alert_day": ""
@@ -5409,8 +5410,8 @@
   },
   "2026-12-26": {
    "other": {
-    "n": 25,
-    "no_provider": 3,
+    "n": 27,
+    "no_provider": 5,
     "http_fail": 1,
     "no_json": 14,
     "ok": 7,
@@ -5430,14 +5431,14 @@
     }
    },
    "verify": {
-    "n": 55,
-    "no_provider": 39,
+    "n": 57,
+    "no_provider": 40,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 16,
+    "ok": 17,
     "by": {
      "gemini": [
-      7,
+      8,
       0
      ],
      "groqq": [
@@ -5659,22 +5660,22 @@
     0
    ],
    "ответы": [
-    25,
-    17861,
+    27,
+    18625,
     9134,
-    4
+    6
    ],
    "посты": [
-    16,
-    117193,
-    2007,
+    18,
+    133092,
+    2280,
     1
    ],
    "проверка текста": [
-    55,
-    60813,
-    208,
-    39
+    57,
+    62793,
+    221,
+    40
    ],
    "стоп-проверка": [
     38,
@@ -5731,11 +5732,11 @@
   },
   "2026-12-26": {
    "post": [
-    7,
-    7,
+    8,
+    8,
     0,
     0,
-    5211
+    5901
    ],
    "reply": [
     30,
@@ -5747,8 +5748,6 @@
   }
  },
  "mu_used": [
-  "m17968726570",
-  "m17973052800",
   "m17972358020",
   "m17947333341",
   "m17958509340",
@@ -5776,7 +5775,9 @@
   "m17972262020",
   "m17968656202",
   "m17980773800",
-  "m17971324720"
+  "m17971324720",
+  "m17962674882",
+  "m17972194990"
  ],
  "platforms_off": [
   "vk",
@@ -5948,11 +5949,11 @@
     "пустой текст от groq": 1
    },
    "ответы": {
-    "никто не отвечал": 3,
+    "никто не отвечал": 5,
     "пустой текст от groq": 1
    },
    "проверка текста": {
-    "никто не отвечал": 39
+    "никто не отвечал": 40
    },
    "стоп-проверка": {
     "никто не отвечал": 13
@@ -5967,7 +5968,7 @@
  },
  "oc_miss": 449,
  "oc_miss_day": "2026-12-26",
- "econ_day": "2026-12-25",
+ "econ_day": "2026-12-26",
  "cx_exam_try": "2026-12-26",
  "craft_day": "2026-12-26",
  "lab_old_kept": [
