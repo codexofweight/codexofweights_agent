@@ -3,8 +3,6 @@
  "posts_today": 3,
  "replies_today": 16,
  "seen": [
-  "mb:1ff06cb4-10eb-4272-af30-2ea01583a5e5",
-  "mb:899f9691-0931-45fd-bcf4-b70c6b578013",
   "mbp:e6c4c32b-f1ac-46bf-af0a-08acaa86b2c0",
   "mbp:bcec5cb2-7782-40dd-b15f-1ffd4abe577b",
   "mbp:d07f5d97-ee0e-4fb4-91c3-be404a516673",
@@ -802,7 +800,9 @@
   "at://did:plc:bo4n3qtuwni2js62hj6tspqm/app.bsky.feed.post/3n5ku4dxuxk2j",
   "at://did:plc:ddhkmhfrwjkjplxsddhvsjns/app.bsky.feed.post/3n5kucxhhis2x",
   "at://did:plc:ddhkmhfrwjkjplxsddhvsjns/app.bsky.feed.post/3n5kue6cmqs2x",
-  "mb:869b9f1a-c89f-40d0-81e8-2e10d2d15d40"
+  "mb:869b9f1a-c89f-40d0-81e8-2e10d2d15d40",
+  "at://did:plc:ddhkmhfrwjkjplxsddhvsjns/app.bsky.feed.post/3n5fz564n3s2w",
+  "mb:fee7e4b0-e8f2-42fb-8d76-7785c117ae97"
  ],
  "seen_dry": [],
  "next_saying": 26,
@@ -1502,16 +1502,16 @@
   "calls": {
    "groq": 30,
    "groqq": 31,
-   "gemini": 150
+   "gemini": 151
   },
   "tokens": {
    "groq": 35752,
    "groqq": 12883,
-   "gemini": 283057
+   "gemini": 287958
   },
   "fails": {
    "groq": 8,
-   "openrouter": 42,
+   "openrouter": 45,
    "groqq": 11,
    "gemini": 31
   }
@@ -2242,13 +2242,13 @@
    }
   }
  },
- "selfmap_h": "7c8dc6d807c5a2398574a2754ba6ff2a90d511fa",
+ "selfmap_h": "65e4e699c38134dfd717fb18d61baddcee2cc4b2",
  "bio_idx_day": "2026-12-26",
  "code_ver": "3f856902",
  "backup_day": "2026-12-23",
  "backup_hash": "3f856902",
  "transp_day": "2026-12-26",
- "priv_h": "a082d0a90c312d17227ae65c01292debaff89086",
+ "priv_h": "f896bb7dd9c89791e4921ffbc4f9b10940825cf1",
  "trash_day": "2026-12-26",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -4435,7 +4435,7 @@
  },
  "proj_arch_day": "2026-12-26",
  "name_noted": 1,
- "fail_streak": 2,
+ "fail_streak": 3,
  "cmds_hash": "ad4e62382e",
  "ap": {
   "on": true,
@@ -5135,7 +5135,7 @@
    "pr": {
     "4": 12,
     "5": 36,
-    "2": 138,
+    "2": 139,
     "3": 25
    },
    "calls": 211,
@@ -5152,15 +5152,15 @@
     "gemini": 150
    },
    "post": 10,
-   "blocked": 27,
+   "blocked": 28,
    "reply": 13,
    "why": {
-    "per-author/thread limit": 19,
+    "per-author/thread limit": 21,
     "model chose skip or text invalid": 1,
     "codex III:XXV: the post does not invite an answer, no knock": 4,
     "no valid model output, will retry": 7,
     "stop-intent guard unavailable, will retry next cycle": 1,
-    "post text invalid, too similar, or no model": 7
+    "post text invalid, too similar, or no model": 11
    },
    "unsent": 3,
    "quiet": {
@@ -5176,12 +5176,13 @@
  "diary_key": "2026-12-26 10",
  "gut": {
   "unav": [
-   1798281521.9184272
+   1798281521.9184272,
+   1798282276.7342546
   ],
   "quiet": {
    "h:bc304bf0f0db1948": 1797241251.7660146
   },
-  "holds": 659,
+  "holds": 660,
   "muted": 6,
   "bf": {
    "stats": {
@@ -5248,7 +5249,7 @@
    "br0": 28.874913273425687
   },
   "skipped_fc": 0,
-  "retried": 659
+  "retried": 660
  },
  "vf": {
   "2026-12-24": {
@@ -5396,8 +5397,8 @@
     }
    },
    "verify": {
-    "n": 94,
-    "no_provider": 65,
+    "n": 96,
+    "no_provider": 67,
     "http_fail": 0,
     "no_json": 0,
     "ok": 29,
@@ -5637,10 +5638,10 @@
     2
    ],
    "проверка текста": [
-    94,
-    103560,
+    96,
+    105886,
     377,
-    65
+    67
    ],
    "стоп-проверка": [
     65,
@@ -5655,9 +5656,9 @@
     0
    ],
    "ответы людям": [
-    46,
-    974181,
-    9991,
+    47,
+    995353,
+    10230,
     7
    ]
   }
@@ -5704,11 +5705,11 @@
     8613
    ],
    "reply": [
-    51,
-    51,
-    46,
+    52,
+    52,
+    47,
     0,
-    71476
+    72932
    ]
   }
  },
@@ -5853,7 +5854,7 @@
    "moltbook": [
     17,
     7,
-    26
+    27
    ]
   }
  },
@@ -5918,7 +5919,7 @@
     "пустой текст от groq": 1
    },
    "проверка текста": {
-    "никто не отвечал": 65
+    "никто не отвечал": 67
    },
    "стоп-проверка": {
     "никто не отвечал": 22
@@ -5935,7 +5936,7 @@
    }
   }
  },
- "oc_miss": 453,
+ "oc_miss": 454,
  "oc_miss_day": "2026-12-26",
  "econ_day": "2026-12-26",
  "cx_exam_try": "2026-12-26",
