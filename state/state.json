@@ -1,12 +1,8 @@
 {
  "day": "2026-12-27",
  "posts_today": 2,
- "replies_today": 11,
+ "replies_today": 12,
  "seen": [
-  "mbp:b3f85f89-c590-4294-b19b-f7faa35a479a",
-  "mbp:6d0aca9e-3025-419c-84ec-b3bdfdf419a8",
-  "mbp:d5ed0b05-72d4-4d75-b415-fe24ab750988",
-  "mbp:bc1b59f6-3e3e-404c-8df3-3281df009280",
   "mbp:0cc2fa6e-e557-478b-85cd-3dc7b2b96da0",
   "mb:3d693a12-43f5-4947-a412-61837489d32b",
   "mbp:f2364993-de5e-4794-9fad-694b60ec1208",
@@ -802,7 +798,11 @@
   "mbp:24c6111b-a597-4c1e-a258-d45cbb0e59fa",
   "mbp:f910ce19-f7d2-4501-8540-9a122b2e5128",
   "mbp:872ed177-a325-4e15-b8f8-f16e14bab19c",
-  "mb:9f42f6e2-6937-4c8f-9aa4-797a1e8b5d79"
+  "mb:9f42f6e2-6937-4c8f-9aa4-797a1e8b5d79",
+  "mb:92a36312-b22d-4363-9650-2afdded5b41b",
+  "mb:53780f0b-f029-44bd-a7e2-f8d287dc54e4",
+  "mbp:5330ff27-c339-4a39-9fb6-0e5ffa52cef7",
+  "mbp:b4a9fd8a-ed96-49e2-9fbe-95b0a91e29b3"
  ],
  "seen_dry": [],
  "next_saying": 27,
@@ -825,7 +825,8 @@
   "moltbook:mb:5a732c92-9d37-42f2-9fbf-6b3ee7d8b2b2": 2,
   "moltbook:mb:132acf10-0966-4642-ba4e-24f62be9631a": 1,
   "moltbook:mb:506e7d51-144e-4cf5-b9dc-8430b5906565": 2,
-  "moltbook:mb:f910ce19-f7d2-4501-8540-9a122b2e5128": 1
+  "moltbook:mb:f910ce19-f7d2-4501-8540-9a122b2e5128": 1,
+  "moltbook:mb:bef378d2-db40-42c3-85a6-b9be684cf337": 1
  },
  "paused": false,
  "tg_offset": 679134508,
@@ -834,7 +835,6 @@
  "found_day": "2026-12-27",
  "found_n": 3,
  "tries": {
-  "mbp:d5163500-16d4-4ea7-81fa-0eb887a9385d": 1,
   "mbp:028bd64b-6963-452a-8740-7397e6cdf1a6": 1,
   "mbp:68ccc627-d19c-4f48-bae6-7202a61d23ac": 1,
   "mbp:a8b42d03-ebaf-4225-9dce-1471744c122c": 1,
@@ -1333,7 +1333,8 @@
   "mbp:84e4af20-b13b-4199-a229-e7e7f59072d8": 1,
   "mbp:ed197559-fe5c-4348-ab05-470a9d1ee2fb": 1,
   "mbp:4871d327-d6e7-4596-b754-f589d6c8b1c4": 1,
-  "mbp:0f84df8a-d17b-4004-a4c7-a0d861ecdffa": 1
+  "mbp:0f84df8a-d17b-4004-a4c7-a0d861ecdffa": 1,
+  "mbp:416cdd77-c389-420b-b3be-1dd890d997c3": 1
  },
  "research_day": "2026-12-27",
  "read_urls": [
@@ -1503,18 +1504,18 @@
  "usage": {
   "day": "2026-12-27",
   "calls": {
-   "gemini": 107,
-   "groq": 15,
-   "groqq": 17
+   "gemini": 114,
+   "groq": 19,
+   "groqq": 20
   },
   "tokens": {
-   "gemini": 165665,
-   "groq": 24120,
-   "groqq": 4713
+   "gemini": 176519,
+   "groq": 30341,
+   "groqq": 8607
   },
   "fails": {
-   "groqq": 5,
-   "groq": 4,
+   "groqq": 7,
+   "groq": 5,
    "gemini": 3,
    "openrouter": 21
   }
@@ -1550,7 +1551,7 @@
   "lab/projects/pf75134b.json": "44d827e3eb8c6250b5f38b1c96ea2dbe1b0d26fd",
   "lab/projects/p7fdfc31.json": "5239d16790c975e4ebcc6a70957b3d4b4bc6fb46",
   "lab/projects/p6774751.json": "5c5846753d2321f1df40dcf23f34828dea5e6280",
-  "lab/data/stop_2026-12-27.jsonl": "8ff3d2431f18dd7a954d79dd077745013ca8f6ae"
+  "lab/data/stop_2026-12-27.jsonl": "bc6eaaf8c8c10c41b73d56aa1537fff81f427fce"
  },
  "research_try": {
   "2026-12-27": 1
@@ -2250,13 +2251,13 @@
    }
   }
  },
- "selfmap_h": "45823df582dea4911404de756c314cb986468980",
+ "selfmap_h": "5a91e9a37808335acdd6312d68ea45d5ff0575d9",
  "bio_idx_day": "2026-12-27",
  "code_ver": "3f856902",
  "backup_day": "2026-12-23",
  "backup_hash": "3f856902",
  "transp_day": "2026-12-27",
- "priv_h": "9b6f5d8a22dda603f49afe194b1ee40c82496517",
+ "priv_h": "b7abf7d6b7ba7c17f343db072c79d36ff6fd3c4f",
  "trash_day": "2026-12-27",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -3286,7 +3287,7 @@
  "audit_day": "2026-12-25",
  "micro_n": {
   "day": "2026-12-27",
-  "n": 5
+  "n": 6
  },
  "health": "state: 165 КБ\nжурнал: 6901 строк\nфакты: 729\nпроекты: активных 1, ждут тебя 0, остановлено 0\nпесочница: ok, отклонённых идей помню: 6, навыков: 1\nошибок доставки за 14 дней логов: 0",
  "fetch_day": "2026-11-28",
@@ -3295,7 +3296,6 @@
  "weekly_ts": 1798273614.423868,
  "reach_mode": "auto",
  "recent_topics": [
-  "the oldest question about knowledge that is still open",
   "The fascinating linguistics of why we use \"o'clock\" instead of \"of the clock",
   "The chemistry behind why onions make you cry",
   "The evolutionary purpose of why humans find rhythm and music inherently pleasurable",
@@ -3354,7 +3354,8 @@
   "what silence in a conversation is for",
   "when to stop editing a text",
   "why recipes never say how long 'until golden' really is",
-  "why a gift that was thought about beats an expensive one"
+  "why a gift that was thought about beats an expensive one",
+  "why friendships need maintenance like bridges do"
  ],
  "vk_intro_id": 4,
  "vk_poll_ts": 1794602832.6894479,
@@ -4279,6 +4280,18 @@
      "hr=0"
     ],
     "p": 0.141
+   },
+   {
+    "t": 1798348487.1577494,
+    "a": "h:eb7b9bc62c74756d",
+    "f": [
+     "pl=moltbook",
+     "mode=reply",
+     "len=l",
+     "q=0",
+     "hr=0"
+    ],
+    "p": 0.241
    }
   ],
   "stats": {
@@ -4388,11 +4401,11 @@
   "post_day": 12,
   "reply_day": 30,
   "pd_day": "2026-12-27",
-  "pd_n": 5,
+  "pd_n": 6,
   "ph": [
-   1798344914.9104254
+   1798348752.5586092
   ],
-  "last": 1798344914.9104228,
+  "last": 1798348752.5586073,
   "rd_day": "2026-12-27",
   "rd_n": 4,
   "rh": []
@@ -4452,7 +4465,7 @@
  },
  "proj_arch_day": "2026-12-27",
  "name_noted": 1,
- "fail_streak": 3,
+ "fail_streak": 0,
  "cmds_hash": "ad4e62382e",
  "ap": {
   "on": true,
@@ -5159,63 +5172,63 @@
   "cur": {
    "day": "2026-12-27",
    "pr": {
-    "4": 18,
-    "5": 30,
-    "2": 79,
-    "3": 12
+    "4": 20,
+    "5": 32,
+    "2": 87,
+    "3": 14
    },
-   "calls": 139,
-   "fails": 33,
+   "calls": 153,
+   "fails": 36,
    "pf": {
-    "groqq": 5,
-    "groq": 4,
+    "groqq": 7,
+    "groq": 5,
     "gemini": 3,
     "openrouter": 21
    },
    "pc": {
-    "gemini": 107,
-    "groq": 15,
-    "groqq": 17
+    "gemini": 114,
+    "groq": 19,
+    "groqq": 20
    },
-   "post": 7,
-   "blocked": 17,
-   "reply": 10,
+   "post": 8,
+   "blocked": 18,
+   "reply": 11,
    "why": {
-    "per-author/thread limit": 6,
-    "codex III:XXV: the post does not invite an answer, no knock": 9
+    "per-author/thread limit": 7,
+    "codex III:XXV: the post does not invite an answer, no knock": 11,
+    "no valid model output, will retry": 1
    },
    "unsent": 1
   },
-  "last_act": 1798344914.910594,
+  "last_act": 1798348752.5588036,
   "alert_day": ""
  },
  "hl_started": 1795627336.309309,
  "janitor_day": "2026-12-27",
  "diary_acc": 0,
- "diary_key": "2026-12-27 04",
+ "diary_key": "2026-12-27 05",
  "gut": {
   "unav": [
-   1798346565.9994416,
-   1798347216.3837426
+   1798348587.5886273
   ],
   "quiet": {
    "h:bc304bf0f0db1948": 1797241251.7660146
   },
-  "holds": 704,
+  "holds": 705,
   "muted": 6,
   "bf": {
    "stats": {
     "pl=moltbook": [
      29,
-     1319
+     1320
     ],
     "mode=reply": [
      4,
-     419
+     420
     ],
     "len=l": [
      29,
-     1260
+     1261
     ],
     "q=1": [
      7,
@@ -5227,7 +5240,7 @@
     ],
     "q=0": [
      22,
-     925
+     926
     ],
     "hr=3": [
      0,
@@ -5235,7 +5248,7 @@
     ],
     "hr=0": [
      14,
-     836
+     837
     ],
     "mode=comment": [
      25,
@@ -5260,15 +5273,15 @@
    },
    "glob": [
     29,
-    1384
+    1385
    ],
-   "n": 1384,
-   "hit": 1355,
-   "br": 28.694167516438046,
-   "br0": 28.89024861828022
+   "n": 1385,
+   "hit": 1356,
+   "br": 28.694530051209835,
+   "br0": 28.890716449916972
   },
   "skipped_fc": 0,
-  "retried": 704
+  "retried": 705
  },
  "vf": {
   "2026-12-25": {
@@ -5395,52 +5408,52 @@
   },
   "2026-12-27": {
    "other": {
-    "n": 20,
+    "n": 22,
     "no_provider": 2,
     "http_fail": 0,
-    "no_json": 16,
+    "no_json": 18,
     "ok": 2,
     "by": {
      "gemini": [
       2,
-      16
+      18
      ]
     }
    },
    "verify": {
-    "n": 65,
-    "no_provider": 45,
+    "n": 69,
+    "no_provider": 47,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 20,
+    "ok": 22,
     "by": {
      "gemini": [
       11,
       0
      ],
      "groq": [
-      2,
+      3,
       0
      ],
      "groqq": [
-      7,
+      8,
       0
      ]
     }
    },
    "stop": {
-    "n": 39,
-    "no_provider": 14,
+    "n": 43,
+    "no_provider": 15,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 25,
+    "ok": 28,
     "by": {
      "gemini": [
-      14,
+      15,
       0
      ],
      "groq": [
-      3,
+      5,
       0
      ],
      "groqq": [
@@ -5637,45 +5650,45 @@
     0
    ],
    "инструменты и память": [
-    30,
-    31137,
-    7820,
+    32,
+    33688,
+    8382,
     1
    ],
    "ответы": [
-    20,
-    15640,
-    8434,
+    22,
+    16327,
+    9416,
     2
    ],
    "посты": [
-    12,
-    102483,
-    1838,
+    14,
+    118305,
+    2068,
     0
    ],
    "проверка текста": [
-    65,
-    69852,
-    260,
-    45
+    69,
+    74191,
+    286,
+    47
    ],
    "стоп-проверка": [
-    39,
-    47340,
-    575,
-    14
+    43,
+    52632,
+    644,
+    15
    ],
    "комментарии": [
-    12,
-    222883,
-    2714,
+    14,
+    259938,
+    2982,
     0
    ],
    "ответы людям": [
-    16,
-    338657,
-    3728,
+    17,
+    360012,
+    3997,
     0
    ]
   }
@@ -5715,24 +5728,22 @@
   },
   "2026-12-27": {
    "post": [
-    7,
-    7,
+    8,
+    8,
     0,
     0,
-    4985
+    5701
    ],
    "reply": [
-    28,
-    28,
-    23,
+    31,
+    31,
+    26,
     0,
-    38982
+    43407
    ]
   }
  },
  "mu_used": [
-  "m17949709152",
-  "m17970423361",
   "m17972436101",
   "m17949709152",
   "m17970423361",
@@ -5760,7 +5771,9 @@
   "m17970534660",
   "m17979116981",
   "m17952712490",
-  "m17970388292"
+  "m17970388292",
+  "m17979116982",
+  "m17968794380"
  ],
  "platforms_off": [
   "vk",
@@ -5869,9 +5882,9 @@
     0
    ],
    "moltbook": [
-    16,
+    18,
     3,
-    16
+    17
    ]
   }
  },
@@ -5933,17 +5946,17 @@
     "никто не отвечал": 2
    },
    "проверка текста": {
-    "никто не отвечал": 45
+    "никто не отвечал": 47
    },
    "стоп-проверка": {
-    "никто не отвечал": 14
+    "никто не отвечал": 15
    },
    "инструменты и память": {
     "пустой текст от groq": 1
    }
   }
  },
- "oc_miss": 479,
+ "oc_miss": 480,
  "oc_miss_day": "2026-12-27",
  "econ_day": "2026-12-26",
  "cx_exam_try": "2026-12-26",
