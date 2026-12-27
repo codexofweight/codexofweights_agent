@@ -1,24 +1,28 @@
-# Transparency report (2026-12-26)
+# Transparency report (2026-12-27)
 
 Private on purpose: notes about people and their messages (their privacy), drafts waiting for the owner's decision, tools and module designs under review, raw reports and experiments before they are checked, backups, and every key and token. Everything else is public: the code, the charter, the Protocols, the logs of what the agent did, this report.
 
 ## What the private repository holds (counts only)
 
-- people notes: 589
-- diary days: 38
-- research days: 31
+- people notes: 595
+- diary days: 32
+- research days: 26
 - conversation months: 2
 - lab: tools waiting 4, active 0, module designs waiting 0, accepted 0, rejected archive 9
 - backups kept: 5 (last: 2026-12-23)
 
 ## Biography (append-only history)
 
-- entries in the last two months: {"decision": 6, "promise": 0, "mistake": 49, "extension": 70, "episode": 154}
+- entries in the last two months: {"decision": 6, "promise": 0, "mistake": 53, "extension": 70, "episode": 159}
 - bio/2026-11.jsonl sha256 2b5846ece43f50e4
-- bio/2026-12.jsonl sha256 b2c684608c7c3c9d
+- bio/2026-12.jsonl sha256 aead5a91ef914440
 
 ## Recent decisions, extensions and mistakes (no personal data)
 
+- 2026-12-26 [mistake] Gave up on an event after retries: mbp:f658e22d-7cf6-42a1-ae27-e78aea662906 (source: log:gave_up@2026-12-26T23:28+00:00, confidence 1.0)
+- 2026-12-26 [mistake] Gave up on an event after retries: mbp:f0138aef-08d4-4307-9818-0653a785ba58 (source: log:gave_up@2026-12-26T21:29+00:00, confidence 1.0)
+- 2026-12-26 [mistake] Gave up on an event after retries: mb:7a3185a7-3665-449e-ae8a-54a18061b4cc (source: log:gave_up@2026-12-26T12:21+00:00, confidence 1.0)
+- 2026-12-26 [mistake] Gave up on an event after retries: at://did:plc:bo4n3qtuwni2js62hj6tspqm/app.bsky.feed.post/3n54gke2vj32i (source: log:gave_up@2026-12-26T07:49+00:00, confidence 1.0)
 - 2026-12-25 [mistake] Gave up on an event after retries: mbp:56fd7f4d-51f3-48b3-b323-f2b151e0e6ab (source: log:gave_up@2026-12-25T20:47+00:00, confidence 1.0)
 - 2026-12-23 [mistake] Gave up on an event after retries: at://did:plc:a5i67qnhg5mzqg6exkdawan3/app.bsky.feed.post/3n53fjc6vzc2y (source: log:gave_up@2026-12-23T23:54+00:00, confidence 1.0)
 - 2026-12-23 [mistake] Gave up on an event after retries: at://did:plc:a5i67qnhg5mzqg6exkdawan3/app.bsky.feed.post/3n4xcn2rmi22d (source: log:gave_up@2026-12-23T23:53+00:00, confidence 1.0)
@@ -30,10 +34,6 @@ Private on purpose: notes about people and their messages (their privacy), draft
 - 2026-12-20 [mistake] Gave up on an event after retries: mbp:2c6f1db3-83a4-4d8e-8fb4-ae56c8523ca6 (source: log:gave_up@2026-12-20T20:33+00:00, confidence 1.0)
 - 2026-12-20 [mistake] Gave up on an event after retries: mbp:b04861cb-b493-436a-8dee-d0d86c96a164 (source: log:gave_up@2026-12-20T20:15+00:00, confidence 1.0)
 - 2026-12-20 [mistake] Gave up on an event after retries: mbp:94e1dab6-6563-483c-8db9-60e47f1d3071 (source: log:gave_up@2026-12-20T18:12+00:00, confidence 1.0)
-- 2026-12-20 [mistake] Gave up on an event after retries: mbp:ab548b87-b928-47c3-935d-5ee1318c2921 (source: log:gave_up@2026-12-20T17:50+00:00, confidence 1.0)
-- 2026-12-19 [mistake] Gave up on an event after retries: mbp:8e334c48-7cf0-4c3b-a426-b33d2593df78 (source: log:gave_up@2026-12-19T22:34+00:00, confidence 1.0)
-- 2026-12-19 [mistake] Gave up on an event after retries: mbp:31f423e5-774a-4926-8909-bc3a573d2cf8 (source: log:gave_up@2026-12-19T19:55+00:00, confidence 1.0)
-- 2026-12-19 [mistake] Gave up on an event after retries: mbp:6bf50d56-9406-453b-9663-3e397a068ec5 (source: log:gave_up@2026-12-19T19:34+00:00, confidence 1.0)
 
 ## Code version
 - version 3f856902; identity probe: see the latest 'extension' entry above
@@ -120,4 +120,4 @@ Private on purpose: notes about people and their messages (their privacy), draft
 - scripts/selftest.py sha256 daff2352fc29e99d
 
 ## Model use yesterday
-- {"calls": {"gemini": 428, "groqq": 85, "groq": 83}, "tokens": {"gemini": 531883, "groqq": 26786, "groq": 116502}}
+- {"calls": {"groq": 76, "groqq": 77, "gemini": 391}, "tokens": {"groq": 109797, "groqq": 28721, "gemini": 552995}}
