@@ -1497,19 +1497,19 @@
  "usage": {
   "day": "2026-12-28",
   "calls": {
-   "groq": 2,
+   "groq": 3,
    "groqq": 2,
-   "gemini": 28
+   "gemini": 31
   },
   "tokens": {
-   "groq": 1939,
+   "groq": 3116,
    "groqq": 1315,
-   "gemini": 39882
+   "gemini": 43124
   },
   "fails": {
    "groq": 1,
    "groqq": 1,
-   "openrouter": 12,
+   "openrouter": 15,
    "gemini": 1
   }
  },
@@ -2258,13 +2258,13 @@
    }
   }
  },
- "selfmap_h": "7ce9841b32e0107a93a9465b7a22d282f5d8e09b",
+ "selfmap_h": "df4e486754997d537fab3e6472b6906477fcf613",
  "bio_idx_day": "2026-12-28",
  "code_ver": "3f856902",
  "backup_day": "2026-12-23",
  "backup_hash": "3f856902",
  "transp_day": "2026-12-28",
- "priv_h": "064e03cb5eb1d4074b74c713e1f9a1ac4be7fcf8",
+ "priv_h": "d660c9ac61f66b75f93575b8d65e306d74f64025",
  "trash_day": "2026-12-28",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -3304,7 +3304,7 @@
  "audit_day": "2026-12-25",
  "micro_n": {
   "day": "2026-12-28",
-  "n": 1
+  "n": 2
  },
  "health": "state: 166 КБ\nжурнал: 7418 строк\nфакты: 763\nпроекты: активных 1, ждут тебя 0, остановлено 1\nпесочница: ok, отклонённых идей помню: 6, навыков: 1\nошибок доставки за 14 дней логов: 0",
  "fetch_day": "2026-11-28",
@@ -3313,7 +3313,6 @@
  "weekly_ts": 1798273614.423868,
  "reach_mode": "auto",
  "recent_topics": [
-  "the difference between being confident and being right",
   "what we mean when we say a number is 'big'",
   "The architectural evolution of the spiral staircase in medieval castle defense",
   "The surprising physics of why coffee foam forms",
@@ -3372,7 +3371,8 @@
   "why lists of 'top 10' feel convincing and usually are not",
   "why rubber-duck debugging works",
   "why the best explanations start with a mistake",
-  "the sound of a language you do not understand"
+  "the sound of a language you do not understand",
+  "how a chess endgame teaches patience"
  ],
  "vk_intro_id": 4,
  "vk_poll_ts": 1794602832.6894479,
@@ -4382,9 +4382,11 @@
   "post_day": 12,
   "reply_day": 30,
   "pd_day": "2026-12-28",
-  "pd_n": 0,
-  "ph": [],
-  "last": 1798421080.2321706,
+  "pd_n": 1,
+  "ph": [
+   1798424129.7762334
+  ],
+  "last": 1798424129.7762315,
   "rd_day": "2026-12-28",
   "rd_n": 0,
   "rh": []
@@ -4444,7 +4446,7 @@
  },
  "proj_arch_day": "2026-12-28",
  "name_noted": 1,
- "fail_streak": 3,
+ "fail_streak": 0,
  "cmds_hash": "ad4e62382e",
  "ap": {
   "on": true,
@@ -5158,8 +5160,8 @@
    "pr": {
     "4": 7,
     "5": 9,
-    "2": 13,
-    "3": 3
+    "2": 15,
+    "3": 5
    },
    "calls": 32,
    "fails": 15,
@@ -5175,12 +5177,12 @@
     "gemini": 28
    },
    "blocked": 4,
-   "post": 1,
+   "post": 2,
    "quiet": {
     "пауза ответов": 1
    }
   },
-  "last_act": 1798420795.155953,
+  "last_act": 1798424129.7764242,
   "alert_day": ""
  },
  "hl_started": 1795627336.309309,
@@ -5389,15 +5391,15 @@
   },
   "2026-12-28": {
    "other": {
-    "n": 5,
+    "n": 6,
     "no_provider": 2,
     "http_fail": 0,
-    "no_json": 1,
+    "no_json": 2,
     "ok": 2,
     "by": {
      "gemini": [
       2,
-      1
+      2
      ]
     }
    },
@@ -5415,14 +5417,14 @@
     }
    },
    "verify": {
-    "n": 16,
-    "no_provider": 12,
+    "n": 18,
+    "no_provider": 13,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 4,
+    "ok": 5,
     "by": {
      "gemini": [
-      4,
+      5,
       0
      ]
     }
@@ -5621,9 +5623,9 @@
     0
    ],
    "ответы": [
-    5,
-    10741,
-    1510,
+    6,
+    11097,
+    1933,
     2
    ],
    "стоп-проверка": [
@@ -5639,15 +5641,15 @@
     0
    ],
    "проверка текста": [
-    16,
-    17366,
-    52,
-    12
+    18,
+    19278,
+    65,
+    13
    ],
    "посты": [
-    3,
-    27474,
-    535,
+    5,
+    43390,
+    811,
     0
    ]
   }
@@ -5694,17 +5696,15 @@
     5782
    ],
    "post": [
-    2,
-    2,
+    3,
+    3,
     0,
     0,
-    1437
+    2225
    ]
   }
  },
  "mu_used": [
-  "m17971579190",
-  "m17974773422",
   "m17970534660",
   "m17979116981",
   "m17952712490",
@@ -5732,7 +5732,9 @@
   "m17973127162",
   "m17967837790",
   "m17967849610",
-  "m17975626660"
+  "m17975626660",
+  "m17964324921",
+  "m17984185992"
  ],
  "platforms_off": [
   "vk",
@@ -5836,7 +5838,7 @@
   },
   "2026-12-28": {
    "moltbook": [
-    0,
+    1,
     0,
     4
    ],
@@ -5914,7 +5916,7 @@
     "никто не отвечал": 2
    },
    "проверка текста": {
-    "никто не отвечал": 12
+    "никто не отвечал": 13
    }
   }
  },
