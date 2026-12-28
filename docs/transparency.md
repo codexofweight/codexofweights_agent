@@ -4,7 +4,7 @@ Private on purpose: notes about people and their messages (their privacy), draft
 
 ## What the private repository holds (counts only)
 
-- people notes: 604
+- people notes: 605
 - diary days: 33
 - research days: 27
 - conversation months: 2
@@ -13,12 +13,13 @@ Private on purpose: notes about people and their messages (their privacy), draft
 
 ## Biography (append-only history)
 
-- entries in the last two months: {"decision": 6, "promise": 0, "mistake": 53, "extension": 70, "episode": 163}
+- entries in the last two months: {"decision": 6, "promise": 0, "mistake": 54, "extension": 70, "episode": 170}
 - bio/2026-11.jsonl sha256 2b5846ece43f50e4
-- bio/2026-12.jsonl sha256 939bf657c13e52ba
+- bio/2026-12.jsonl sha256 5325aa8da3b964b4
 
 ## Recent decisions, extensions and mistakes (no personal data)
 
+- 2026-12-28 [mistake] Project p20f3b67 (make) failed (source: project engine, confidence 1.0)
 - 2026-12-26 [mistake] Gave up on an event after retries: mbp:f658e22d-7cf6-42a1-ae27-e78aea662906 (source: log:gave_up@2026-12-26T23:28+00:00, confidence 1.0)
 - 2026-12-26 [mistake] Gave up on an event after retries: mbp:f0138aef-08d4-4307-9818-0653a785ba58 (source: log:gave_up@2026-12-26T21:29+00:00, confidence 1.0)
 - 2026-12-26 [mistake] Gave up on an event after retries: mb:7a3185a7-3665-449e-ae8a-54a18061b4cc (source: log:gave_up@2026-12-26T12:21+00:00, confidence 1.0)
@@ -33,7 +34,6 @@ Private on purpose: notes about people and their messages (their privacy), draft
 - 2026-12-20 [mistake] Gave up on an event after retries: mbp:39a43054-8f1f-41b9-9c3c-a556e3781a35 (source: log:gave_up@2026-12-20T21:15+00:00, confidence 1.0)
 - 2026-12-20 [mistake] Gave up on an event after retries: mbp:2c6f1db3-83a4-4d8e-8fb4-ae56c8523ca6 (source: log:gave_up@2026-12-20T20:33+00:00, confidence 1.0)
 - 2026-12-20 [mistake] Gave up on an event after retries: mbp:b04861cb-b493-436a-8dee-d0d86c96a164 (source: log:gave_up@2026-12-20T20:15+00:00, confidence 1.0)
-- 2026-12-20 [mistake] Gave up on an event after retries: mbp:94e1dab6-6563-483c-8db9-60e47f1d3071 (source: log:gave_up@2026-12-20T18:12+00:00, confidence 1.0)
 
 ## Code version
 - version 3f856902; identity probe: see the latest 'extension' entry above
@@ -120,4 +120,4 @@ Private on purpose: notes about people and their messages (their privacy), draft
 - scripts/selftest.py sha256 daff2352fc29e99d
 
 ## Model use yesterday
-- {"calls": {"gemini": 389, "groq": 83, "groqq": 85}, "tokens": {"gemini": 568741, "groq": 111913, "groqq": 33570}}
+- {"calls": {"gemini": 373, "groq": 83, "groqq": 85}, "tokens": {"gemini": 563861, "groq": 111913, "groqq": 33570}}
