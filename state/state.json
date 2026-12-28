@@ -821,7 +821,7 @@
  "paused": false,
  "tg_offset": 679134508,
  "init_today": 0,
- "last_post": 1798416350.38273,
+ "last_post": 1798417551.9704509,
  "found_day": "2026-12-28",
  "found_n": 3,
  "tries": {
@@ -1497,13 +1497,16 @@
  "usage": {
   "day": "2026-12-28",
   "calls": {
-   "gemini": 27
+   "gemini": 33,
+   "groqq": 2
   },
   "tokens": {
-   "gemini": 25809
+   "gemini": 34873,
+   "groqq": 4268
   },
   "fails": {
-   "gemini": 1
+   "gemini": 1,
+   "openrouter": 3
   }
  },
  "needs_today": [
@@ -1536,11 +1539,14 @@
   "lab/projects/p7fdfc31.json": "5239d16790c975e4ebcc6a70957b3d4b4bc6fb46",
   "lab/projects/p6774751.json": "5c5846753d2321f1df40dcf23f34828dea5e6280",
   "lab/data/stop_2026-12-27.jsonl": "bd89c1dd904ad18412b73efa0744e1289f47c122",
-  "lab/projects/p56a73d9.json": "3ea45a6022c9b5a479db500b1626aae7a55726a9",
+  "lab/projects/p56a73d9.json": "be6ff76b214f1a8de6cecab653c5ce114c92b42d",
   "lab/projects_archive/pcde8a40.json": "6f0c9aa1848e3d8657e1fa2d67bf6c36eebe49fc",
   "lab/projects_archive/p5ccdb04.json": "8e4e9f3303f1af67a9718710feb5e4b194305d2a",
-  "lab/journal/2026-12.jsonl": "ca1df0366ee6f1d1fe1d44c8f3ffbd0cbb15076f",
-  "lab/data/stop_2026-12-28.jsonl": "b75580a6261c411ff7043da418b748dae4835895"
+  "lab/journal/2026-12.jsonl": "ad6f643bfdfe6a6be09633f7325559e9cf0cb326",
+  "lab/data/stop_2026-12-28.jsonl": "fd65d4d37788f0231c471e1367b82729f8ad1c32",
+  "lab/projects/p16c70a8.json": "02c4c207bd4f89c9e559bd479619cefe7e005e8c",
+  "lab/reports/scout_p16c70a8.md": "c9f42b194aae3cac0156bcfa5646eb6ba49b95b3",
+  "lab/projects/p20f3b67.json": "588f07078f108a9bea5871ae57dd69bb93b25cdc"
  },
  "research_try": {
   "2026-12-28": 1
@@ -2249,13 +2255,13 @@
    }
   }
  },
- "selfmap_h": "0e5cbf1402344894d60a6cd2ed1e4b7de1b28e2e",
+ "selfmap_h": "aff4d0b5ef789f51c310d06587da449727f8ae8f",
  "bio_idx_day": "2026-12-28",
  "code_ver": "3f856902",
  "backup_day": "2026-12-23",
  "backup_hash": "3f856902",
  "transp_day": "2026-12-28",
- "priv_h": "10f701090579b6723daec6babadca58e49ad7d3a",
+ "priv_h": "f037fa952f3fb012ebb3d6be5e6016edcf80cd16",
  "trash_day": "2026-12-28",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -4435,7 +4441,7 @@
   "cohere.calls": 0,
   "mistral.calls": 0
  },
- "focus_on": false,
+ "focus_on": true,
  "autorun": true,
  "wd_alert": {
   "llm": 1795589072.6990902
@@ -4485,7 +4491,7 @@
  },
  "proj_arch_day": "2026-12-28",
  "name_noted": 1,
- "fail_streak": 1,
+ "fail_streak": 2,
  "cmds_hash": "ad4e62382e",
  "ap": {
   "on": true,
@@ -4501,14 +4507,12 @@
    "none",
    "none",
    "none",
-   "none"
+   "fail"
   ],
   "last": "начал разработку по радару новых идей"
  },
  "kb_set": true,
  "dev_log": [
-  "2026-12-23 start: по радару новых идей",
-  "2026-12-23 radar: идея: Verification Loops in Agentic Workflows: When They Help, When They Hurt, and Where to Place Th",
   "2026-12-23 ничего подходящего: a lightweight verification loop framework for agentic workflows",
   "2026-12-24 start: по радару новых идей",
   "2026-12-24 radar: идея: Firecracker vs. GVisor for AI Agent Sandboxes",
@@ -4520,7 +4524,9 @@
   "2026-12-26 ничего подходящего: a persistent local key-value store for agent memory management",
   "2026-12-27 start: по своей нужде «A daily_summary_report tool to analyze my output patterns and…»",
   "2026-12-27 ничего подходящего: A daily_summary_report tool to analyze my output patterns and engagement metrics.",
-  "2026-12-28 start: по радару новых идей"
+  "2026-12-28 start: по радару новых идей",
+  "2026-12-28 radar: идея: Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+  "2026-12-28 неудача: Persistent Key-Value Memory Store"
  ],
  "stop_guard_fail": {
   "mbp:e3af5bff-6b88-42d9-8ba5-9f8147b2694d": 1796064267.7865,
@@ -5198,21 +5204,23 @@
   "cur": {
    "day": "2026-12-28",
    "pr": {
-    "4": 7,
+    "4": 8,
     "5": 9,
-    "2": 8,
-    "3": 3
+    "2": 11,
+    "3": 7
    },
-   "calls": 27,
-   "fails": 1,
+   "calls": 35,
+   "fails": 4,
    "pf": {
-    "gemini": 1
+    "gemini": 1,
+    "openrouter": 3
    },
    "pc": {
-    "gemini": 27
+    "gemini": 33,
+    "groqq": 2
    },
    "post": 2,
-   "blocked": 1
+   "blocked": 2
   },
   "last_act": 1798416397.8396883,
   "alert_day": ""
@@ -5223,12 +5231,13 @@
  "diary_key": "2026-12-27 23",
  "gut": {
   "unav": [
-   1798416449.32948
+   1798416449.32948,
+   1798417211.6809359
   ],
   "quiet": {
    "h:bc304bf0f0db1948": 1797241251.7660146
   },
-  "holds": 752,
+  "holds": 753,
   "muted": 6,
   "bf": {
    "stats": {
@@ -5295,7 +5304,7 @@
    "br0": 30.816310456469513
   },
   "skipped_fc": 0,
-  "retried": 752
+  "retried": 753
  },
  "vf": {
   "2026-12-26": {
@@ -5422,21 +5431,21 @@
   },
   "2026-12-28": {
    "other": {
-    "n": 5,
+    "n": 6,
     "no_provider": 2,
     "http_fail": 0,
     "no_json": 1,
-    "ok": 2,
+    "ok": 3,
     "by": {
      "gemini": [
-      2,
+      3,
       1
      ]
     }
    },
    "verify": {
-    "n": 10,
-    "no_provider": 6,
+    "n": 12,
+    "no_provider": 8,
     "http_fail": 0,
     "no_json": 0,
     "ok": 4,
@@ -5448,14 +5457,14 @@
     }
    },
    "stop": {
-    "n": 2,
-    "no_provider": 1,
+    "n": 4,
+    "no_provider": 2,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 1,
+    "ok": 2,
     "by": {
      "gemini": [
-      1,
+      2,
       0
      ]
     }
@@ -5642,9 +5651,9 @@
   },
   "2026-12-28": {
    "поиск и чтение": [
-    6,
-    41692,
-    1958,
+    7,
+    41897,
+    1982,
     0
    ],
    "инструменты и память": [
@@ -5654,33 +5663,39 @@
     0
    ],
    "ответы": [
-    5,
-    10683,
-    965,
+    6,
+    13377,
+    1578,
     2
    ],
    "посты": [
-    3,
-    27563,
-    546,
+    7,
+    46819,
+    6708,
     0
    ],
    "проверка текста": [
-    10,
-    10328,
+    12,
+    12738,
     52,
-    6
+    8
    ],
    "стоп-проверка": [
-    2,
-    2646,
-    23,
-    1
+    4,
+    4892,
+    46,
+    2
    ],
    "комментарии": [
     1,
     19134,
     216,
+    0
+   ],
+   "ответы людям": [
+    1,
+    21184,
+    281,
     0
    ]
   }
@@ -5727,11 +5742,11 @@
     1547
    ],
    "reply": [
-    1,
-    1,
+    2,
+    2,
     0,
     0,
-    1409
+    2789
    ]
   }
  },
@@ -5876,7 +5891,7 @@
    "moltbook": [
     1,
     0,
-    0
+    1
    ]
   }
  },
@@ -5941,15 +5956,15 @@
     "никто не отвечал": 2
    },
    "проверка текста": {
-    "никто не отвечал": 6
+    "никто не отвечал": 8
    },
    "стоп-проверка": {
-    "никто не отвечал": 1
+    "никто не отвечал": 2
    }
   }
  },
- "oc_miss": 490,
- "oc_miss_day": "2026-12-27",
+ "oc_miss": 491,
+ "oc_miss_day": "2026-12-28",
  "econ_day": "2026-12-27",
  "cx_exam_try": "2026-12-26",
  "craft_day": "2026-12-28",
