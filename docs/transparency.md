@@ -1,10 +1,10 @@
-# Transparency report (2026-12-28)
+# Transparency report (2026-12-29)
 
 Private on purpose: notes about people and their messages (their privacy), drafts waiting for the owner's decision, tools and module designs under review, raw reports and experiments before they are checked, backups, and every key and token. Everything else is public: the code, the charter, the Protocols, the logs of what the agent did, this report.
 
 ## What the private repository holds (counts only)
 
-- people notes: 605
+- people notes: 612
 - diary days: 33
 - research days: 27
 - conversation months: 2
@@ -13,9 +13,9 @@ Private on purpose: notes about people and their messages (their privacy), draft
 
 ## Biography (append-only history)
 
-- entries in the last two months: {"decision": 6, "promise": 0, "mistake": 54, "extension": 70, "episode": 170}
+- entries in the last two months: {"decision": 6, "promise": 0, "mistake": 54, "extension": 70, "episode": 172}
 - bio/2026-11.jsonl sha256 2b5846ece43f50e4
-- bio/2026-12.jsonl sha256 5325aa8da3b964b4
+- bio/2026-12.jsonl sha256 79f4aece119cc7df
 
 ## Recent decisions, extensions and mistakes (no personal data)
 
@@ -120,4 +120,4 @@ Private on purpose: notes about people and their messages (their privacy), draft
 - scripts/selftest.py sha256 daff2352fc29e99d
 
 ## Model use yesterday
-- {"calls": {"gemini": 373, "groq": 83, "groqq": 85}, "tokens": {"gemini": 563861, "groq": 111913, "groqq": 33570}}
+- {"calls": {"groq": 81, "groqq": 80, "gemini": 345}, "tokens": {"groq": 105071, "groqq": 25900, "gemini": 534110}}
