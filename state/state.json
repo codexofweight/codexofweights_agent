@@ -1,13 +1,8 @@
 {
  "day": "2026-12-29",
  "posts_today": 2,
- "replies_today": 11,
+ "replies_today": 14,
  "seen": [
-  "at://did:plc:ddhkmhfrwjkjplxsddhvsjns/app.bsky.feed.post/3n5kucxhhis2x",
-  "at://did:plc:ddhkmhfrwjkjplxsddhvsjns/app.bsky.feed.post/3n5kue6cmqs2x",
-  "mb:869b9f1a-c89f-40d0-81e8-2e10d2d15d40",
-  "at://did:plc:ddhkmhfrwjkjplxsddhvsjns/app.bsky.feed.post/3n5fz564n3s2w",
-  "mb:fee7e4b0-e8f2-42fb-8d76-7785c117ae97",
   "mb:5f6784ae-39cf-499e-9bd3-8343f0207cf4",
   "mb:e0b7d411-17cc-4bac-b108-85d47570d3d5",
   "mb:3c78a465-904a-4a0e-ae67-98e966cc3b6c",
@@ -802,7 +797,12 @@
   "at://did:plc:a5i67qnhg5mzqg6exkdawan3/app.bsky.feed.post/3n5ks736bms2s",
   "at://did:plc:ddhkmhfrwjkjplxsddhvsjns/app.bsky.feed.post/3n5ktgiwqis2l",
   "mbp:63213317-e074-44b8-bcfd-a526d0e8d895",
-  "mbp:99333905-09a1-4b03-82e8-4912cb3dada2"
+  "mbp:99333905-09a1-4b03-82e8-4912cb3dada2",
+  "at://did:plc:bo4n3qtuwni2js62hj6tspqm/app.bsky.feed.post/3n5ku4dxuxk2j",
+  "at://did:plc:ddhkmhfrwjkjplxsddhvsjns/app.bsky.feed.post/3n5kucxhhis2x",
+  "at://did:plc:ddhkmhfrwjkjplxsddhvsjns/app.bsky.feed.post/3n5kue6cmqs2x",
+  "mb:df2623aa-bddf-4d6f-9040-0adf5c12c2b8",
+  "mbp:bf569654-200f-45a9-a7fa-02a4f2429205"
  ],
  "seen_dry": [],
  "next_saying": 28,
@@ -823,13 +823,15 @@
   "moltbook:mb:d2d1ab78-dcf5-42b1-82dd-78b93b418dd2": 1,
   "bluesky:at://did:plc:uo2fna47c4v6zcnklxfhcvjb/app.bsky.feed.post/3n5flufeeps24": 2,
   "bluesky:at://did:plc:7sz45ife46grrk44pl5de5vl/app.bsky.feed.post/3n3uztbldm22g": 2,
-  "bluesky:at://did:plc:tbuqmt45vauue7msmqcth2ay/app.bsky.feed.post/3n3slkd3nns22": 1,
+  "bluesky:at://did:plc:tbuqmt45vauue7msmqcth2ay/app.bsky.feed.post/3n3slkd3nns22": 2,
   "moltbook:mb:b6df8e6a-61b6-472d-931c-f9aad36e4d59": 1,
-  "moltbook:mb:99333905-09a1-4b03-82e8-4912cb3dada2": 1
+  "moltbook:mb:99333905-09a1-4b03-82e8-4912cb3dada2": 1,
+  "moltbook:mb:723f0669-4ef7-4f56-b2c5-fa3dbab121fe": 1,
+  "moltbook:mb:bf569654-200f-45a9-a7fa-02a4f2429205": 1
  },
  "paused": false,
  "tg_offset": 679134508,
- "init_today": 0,
+ "init_today": 1,
  "last_post": 1798513865.8257506,
  "found_day": "2026-12-28",
  "found_n": 3,
@@ -1511,19 +1513,19 @@
  "usage": {
   "day": "2026-12-29",
   "calls": {
-   "gemini": 101,
-   "groq": 17,
-   "groqq": 17
+   "gemini": 114,
+   "groq": 20,
+   "groqq": 20
   },
   "tokens": {
-   "gemini": 167160,
-   "groq": 19455,
-   "groqq": 7079
+   "gemini": 184302,
+   "groq": 24887,
+   "groqq": 7876
   },
   "fails": {
-   "openrouter": 15,
-   "groqq": 5,
-   "groq": 4,
+   "openrouter": 21,
+   "groqq": 7,
+   "groq": 5,
    "gemini": 6
   }
  },
@@ -1562,10 +1564,8 @@
   "lab/projects/p16c70a8.json": "02c4c207bd4f89c9e559bd479619cefe7e005e8c",
   "lab/projects/p20f3b67.json": "588f07078f108a9bea5871ae57dd69bb93b25cdc",
   "lab/projects/p56a73d9.json": "be6ff76b214f1a8de6cecab653c5ce114c92b42d",
-  "lab/data/stop_2026-12-28.jsonl": "f23f8500a8349312d0760f634cc106b9c27a7be1",
-  "lab/data/stop_2026-12-29.jsonl": "e9ee8cf76f7b5f7860c9fb819e56ff5d77ddfd3a",
   "lab/projects/pcdaedfe.json": "091d78c26f26637b26fecb3554da8883409ea0eb",
-  "lab/journal/2026-12.jsonl": "093ec543a645bb48c83c2d9fffd24aefa07cfd02"
+  "lab/data/stop_2026-12-29.jsonl": "3403072a29c7b833d08df5497acf3c0a69376faa"
  },
  "research_try": {
   "2026-12-29": 1
@@ -2273,13 +2273,13 @@
    }
   }
  },
- "selfmap_h": "84ce7efa4bd1aa4ad8c444b7afefbdb8e0a6e4bd",
+ "selfmap_h": "ef289b538513ccb22a01821234b2df8e22870642",
  "bio_idx_day": "2026-12-29",
  "code_ver": "3f856902",
  "backup_day": "2026-12-23",
  "backup_hash": "3f856902",
  "transp_day": "2026-12-29",
- "priv_h": "48a548edd60e36c8484a327df82ccc85d289d1d1",
+ "priv_h": "1d7f7d133fd0b0fab141e5f0c640e1a6f027c643",
  "trash_day": "2026-12-29",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -3931,18 +3931,6 @@
     "p": 0.137
    },
    {
-    "t": 1798427250.5026972,
-    "a": "h:eb7b9bc62c74756d",
-    "f": [
-     "pl=moltbook",
-     "mode=reply",
-     "len=l",
-     "q=0",
-     "hr=0"
-    ],
-    "p": 0.243
-   },
-   {
     "t": 1798427285.364276,
     "a": "h:f3330f0a37b154b7",
     "f": [
@@ -4361,20 +4349,56 @@
      "hr=0"
     ],
     "p": 0.152
+   },
+   {
+    "t": 1798521980.240708,
+    "a": "h:5fefc4a1ad76b8fb",
+    "f": [
+     "pl=bluesky",
+     "mode=reply",
+     "len=m",
+     "q=0",
+     "hr=0"
+    ],
+    "p": 0.486
+   },
+   {
+    "t": 1798522016.033907,
+    "a": "h:eb7b9bc62c74756d",
+    "f": [
+     "pl=moltbook",
+     "mode=reply",
+     "len=l",
+     "q=0",
+     "hr=0"
+    ],
+    "p": 0.255
+   },
+   {
+    "t": 1798522115.467027,
+    "a": "h:05bf456684c7109d",
+    "f": [
+     "pl=moltbook",
+     "mode=comment",
+     "len=l",
+     "q=1",
+     "hr=0"
+    ],
+    "p": 0.152
    }
   ],
   "stats": {
    "pl=moltbook": [
-    272,
-    1663
+    273,
+    1664
    ],
    "mode=reply": [
-    286,
-    505
+    287,
+    506
    ],
    "len=l": [
-    251,
-    1596
+    252,
+    1597
    ],
    "q=1": [
     104,
@@ -4385,8 +4409,8 @@
     234
    ],
    "q=0": [
-    237,
-    1220
+    238,
+    1221
    ],
    "hr=3": [
     23,
@@ -4397,8 +4421,8 @@
     1236
    ],
    "hr=0": [
-    175,
-    904
+    176,
+    905
    ],
    "len=m": [
     89,
@@ -4422,13 +4446,13 @@
    ]
   },
   "glob": [
-   341,
-   1741
+   342,
+   1742
   ],
-  "n": 1741,
+  "n": 1742,
   "hit": 1400,
-  "br": 237.26053099999908,
-  "br0": 274.94571213259803
+  "br": 237.83357999999907,
+  "br0": 275.59196586755303
  },
  "idprobe_alert_day": "2026-11-25",
  "lk_day": {
@@ -5262,14 +5286,14 @@
   "cur": {
    "day": "2026-12-29",
    "pr": {
-    "4": 9,
+    "4": 11,
     "3": 19,
-    "2": 78,
-    "5": 29
+    "2": 89,
+    "5": 35
    },
-   "blocked": 17,
+   "blocked": 18,
    "post": 7,
-   "calls": 133,
+   "calls": 135,
    "fails": 30,
    "pf": {
     "openrouter": 15,
@@ -5278,13 +5302,13 @@
     "gemini": 6
    },
    "pc": {
-    "gemini": 99,
+    "gemini": 101,
     "groq": 17,
     "groqq": 17
    },
-   "reply": 10,
+   "reply": 13,
    "why": {
-    "per-author/thread limit": 3,
+    "per-author/thread limit": 5,
     "codex III:XXV: the post does not invite an answer, no knock": 3,
     "stop-intent guard unavailable, will retry next cycle": 1
    },
@@ -5293,39 +5317,40 @@
    },
    "unsent": 1
   },
-  "last_act": 1798520609.2194545,
+  "last_act": 1798522115.4670186,
   "alert_day": ""
  },
  "hl_started": 1795627336.309309,
  "janitor_day": "2026-12-29",
  "diary_acc": 0,
- "diary_key": "2026-12-29 04",
+ "diary_key": "2026-12-29 05",
  "gut": {
   "unav": [
-   1798521181.7943733
+   1798521181.7943733,
+   1798522165.8605819
   ],
   "quiet": {
    "h:bc304bf0f0db1948": 1797241251.7660146
   },
-  "holds": 821,
+  "holds": 822,
   "muted": 6,
   "bf": {
    "stats": {
     "pl=moltbook": [
      31,
-     1388
+     1390
     ],
     "mode=reply": [
      4,
-     463
+     465
     ],
     "len=l": [
      31,
-     1330
+     1332
     ],
     "q=1": [
      8,
-     481
+     482
     ],
     "hr=2": [
      8,
@@ -5333,7 +5358,7 @@
     ],
     "q=0": [
      23,
-     983
+     985
     ],
     "hr=3": [
      0,
@@ -5341,11 +5366,11 @@
     ],
     "hr=0": [
      14,
-     858
+     861
     ],
     "mode=comment": [
      27,
-     1001
+     1002
     ],
     "hr=1": [
      9,
@@ -5353,11 +5378,11 @@
     ],
     "len=m": [
      0,
-     131
+     132
     ],
     "pl=bluesky": [
      0,
-     76
+     77
     ],
     "len=s": [
      0,
@@ -5366,15 +5391,15 @@
    },
    "glob": [
     31,
-    1464
+    1467
    ],
-   "n": 1464,
-   "hit": 1433,
-   "br": 30.6249112857434,
-   "br0": 30.84249215957167
+   "n": 1467,
+   "hit": 1436,
+   "br": 30.625811578040327,
+   "br0": 30.843917667060687
   },
   "skipped_fc": 0,
-  "retried": 820
+  "retried": 821
  },
  "vf": {
   "2026-12-27": {
@@ -5497,39 +5522,39 @@
   },
   "2026-12-29": {
    "stop": {
-    "n": 36,
-    "no_provider": 12,
+    "n": 41,
+    "no_provider": 13,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 24,
+    "ok": 28,
     "by": {
      "gemini": [
-      11,
+      12,
       0
      ],
      "groqq": [
-      8,
+      9,
       0
      ],
      "groq": [
-      5,
+      7,
       0
      ]
     }
    },
    "verify": {
-    "n": 61,
-    "no_provider": 42,
+    "n": 67,
+    "no_provider": 45,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 19,
+    "ok": 22,
     "by": {
      "gemini": [
-      8,
+      9,
       0
      ],
      "groqq": [
-      8,
+      10,
       0
      ],
      "groq": [
@@ -5539,15 +5564,15 @@
     }
    },
    "other": {
-    "n": 16,
+    "n": 18,
     "no_provider": 2,
     "http_fail": 0,
-    "no_json": 12,
+    "no_json": 14,
     "ok": 2,
     "by": {
      "gemini": [
       2,
-      12
+      14
      ]
     }
    }
@@ -5727,22 +5752,22 @@
   },
   "2026-12-29": {
    "стоп-проверка": [
-    36,
-    39911,
-    552,
-    12
+    41,
+    46071,
+    644,
+    13
    ],
    "комментарии": [
-    6,
-    110360,
-    1214,
+    8,
+    147456,
+    1692,
     0
    ],
    "проверка текста": [
-    61,
-    66857,
-    247,
-    42
+    67,
+    73722,
+    286,
+    45
    ],
    "посты": [
     19,
@@ -5751,9 +5776,9 @@
     1
    ],
    "ответы": [
-    16,
-    14300,
-    6279,
+    18,
+    15031,
+    7026,
     2
    ],
    "поиск и чтение": [
@@ -5763,15 +5788,15 @@
     0
    ],
    "инструменты и память": [
-    29,
-    31356,
-    8874,
+    35,
+    38336,
+    10436,
     0
    ],
    "ответы людям": [
-    22,
-    465560,
-    5649,
+    24,
+    507989,
+    6169,
     0
    ]
   }
@@ -5811,11 +5836,11 @@
   },
   "2026-12-29": {
    "reply": [
-    28,
-    28,
-    26,
+    32,
+    32,
+    29,
     0,
-    39821
+    45447
    ],
    "post": [
     8,
@@ -5960,14 +5985,14 @@
   },
   "2026-12-29": {
    "moltbook": [
-    11,
+    13,
     1,
-    7
+    8
    ],
    "bluesky": [
-    7,
+    8,
     6,
-    15
+    16
    ]
   }
  },
@@ -6029,20 +6054,20 @@
   },
   "2026-12-29": {
    "проверка текста": {
-    "никто не отвечал": 42
+    "никто не отвечал": 45
    },
    "ответы": {
     "никто не отвечал": 2
    },
    "стоп-проверка": {
-    "никто не отвечал": 12
+    "никто не отвечал": 13
    },
    "посты": {
     "пустой текст от groq": 1
    }
   }
  },
- "oc_miss": 547,
+ "oc_miss": 548,
  "oc_miss_day": "2026-12-29",
  "econ_day": "2026-12-29",
  "cx_exam_try": "2026-12-26",
