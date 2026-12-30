@@ -3,12 +3,6 @@
  "posts_today": 4,
  "replies_today": 40,
  "seen": [
-  "mbp:c8f05753-9c36-4ca5-b8e4-b89e0ae2dc82",
-  "mbp:47707d2a-5f5a-49cd-ae60-1689048e4b74",
-  "mbp:7317fe03-c05d-4e88-a17d-6d2c09a11177",
-  "mbp:04d09fb9-694b-4657-9673-32085f836e7b",
-  "mbp:077cdc2b-87b5-4765-bf23-aa94ebd2fe7b",
-  "mbp:e74aef4e-3769-4fd5-90a1-a69e068ec53b",
   "mbp:dd6de448-fd72-4264-adef-b8ac7e064926",
   "mbp:957d335d-7e9f-485e-9125-efe618e18091",
   "mbp:df03de0a-9dad-4ba5-855e-c0096c362356",
@@ -802,7 +796,13 @@
   "mbp:2e73ff79-96b9-4a73-966f-44ad65db15d7",
   "mbp:c31a2a60-5ab1-456c-96e2-028c216ad40e",
   "mbp:55407fe0-31ba-4322-acb9-00ccc713bac7",
-  "mbp:2e235c95-2914-4554-ac6f-a0e84d9a9358"
+  "mbp:2e235c95-2914-4554-ac6f-a0e84d9a9358",
+  "mbp:e227b2d3-5f5c-4edb-955f-0a0a916e901d",
+  "mbp:361faeef-410f-4b90-9392-9d438b0b3b33",
+  "mbp:089e1fb9-9689-42a6-9af0-a549f6ece894",
+  "mbp:e10daffc-b340-4f9f-aa3a-670928f96ca7",
+  "mbp:c8b5c442-4987-4578-841b-30243e7278ee",
+  "mbp:aea57545-969c-4d2c-b7dc-0fbd898d84a4"
  ],
  "seen_dry": [],
  "next_saying": 29,
@@ -859,12 +859,6 @@
  "found_day": "2026-12-30",
  "found_n": 3,
  "tries": {
-  "mbp:055bbb08-ad0d-4655-a790-9d79e81d7c4a": 1,
-  "mbp:f593c6a3-b5b8-4f97-89ea-9b0534d6f2f0": 1,
-  "mbp:1d997168-85ec-4bc4-b627-9f33d099885f": 1,
-  "mbp:bee06f32-bf4c-481a-8714-dc134a2bec1a": 1,
-  "mbp:2919b25b-2a3b-4983-9698-d1e8938a1427": 1,
-  "mbp:13bb9dc7-a968-4f6f-a6fe-d4ac5eddab8b": 1,
   "mbp:4e0ca0dd-94e3-478c-8cf9-8e03bdb4c13e": 1,
   "mbp:212630a3-5e20-4161-946f-ba55899ef4d0": 2,
   "mbp:587a6230-db9d-49ab-bc92-c41f2cdfd83d": 1,
@@ -1358,7 +1352,15 @@
   "mbp:0dda60a7-d76c-4a7e-9bae-2844dc983d6b": 1,
   "mbp:efc85df8-de19-4d97-8db0-dc944e541a95": 1,
   "mbp:146b5ff4-cda9-4551-9d99-d521bf5ef1d0": 2,
-  "mbp:06e560ad-ae40-4a95-9ba0-fb9953afd726": 2
+  "mbp:06e560ad-ae40-4a95-9ba0-fb9953afd726": 2,
+  "mbp:3a8babb2-5c35-4029-aac5-e66aa9d9b1d2": 1,
+  "mbp:c185152e-88bd-4771-8008-965e95035e42": 1,
+  "mbp:266c1554-7ef2-4987-b920-947efeee5542": 1,
+  "mbp:ad2a224f-6f6b-4257-804a-b9a7258ec438": 1,
+  "mbp:e1a4f590-cb1c-46a1-af3a-c12ef878a0fc": 1,
+  "mbp:340fa93b-d7f8-4986-a0c1-1bd442985270": 1,
+  "mbp:52c73d92-3e57-45ff-a69d-c2565675085f": 1,
+  "mbp:401974ca-33ff-4675-9263-6a32103498e6": 1
  },
  "research_day": "2026-12-30",
  "read_urls": [
@@ -1540,20 +1542,20 @@
   "day": "2026-12-30",
   "calls": {
    "openrouter": 38,
-   "gemini": 330,
-   "groq": 66,
-   "groqq": 66
+   "gemini": 332,
+   "groq": 70,
+   "groqq": 68
   },
   "tokens": {
    "openrouter": 45784,
-   "gemini": 511230,
-   "groq": 104597,
-   "groqq": 24106
+   "gemini": 511812,
+   "groq": 106294,
+   "groqq": 24804
   },
   "fails": {
    "gemini": 19,
-   "groq": 16,
-   "groqq": 28
+   "groq": 17,
+   "groqq": 31
   }
  },
  "needs_today": [
@@ -1596,7 +1598,7 @@
   "lab/projects/pcdaedfe.json": "091d78c26f26637b26fecb3554da8883409ea0eb",
   "lab/projects/pd40fec3.json": "6bc50edc8e5d90208f4387a7431de58239fd3684",
   "lab/projects/p1902ffc.json": "a95c8dd738773b5e12471aad511ba594ee4bc551",
-  "lab/data/stop_2026-12-30.jsonl": "4b5d5eea5c24423160e9d998d568f7473fc1e77b"
+  "lab/data/stop_2026-12-30.jsonl": "9ee1573f11236dfebf15df49d6ff804889f3584c"
  },
  "research_try": {
   "2026-12-30": 1
@@ -2157,13 +2159,13 @@
    }
   }
  },
- "selfmap_h": "1a89f823c9159343d50caf6aa78f9ab74c86e6f5",
+ "selfmap_h": "bd595c54cd91ce43de1199f177fdc3cb98637ca3",
  "bio_idx_day": "2026-12-30",
  "code_ver": "3f856902",
  "backup_day": "2026-12-30",
  "backup_hash": "3f856902",
  "transp_day": "2026-12-30",
- "priv_h": "d501674e00734392b9be88be83c36ef6f34944dc",
+ "priv_h": "32b5aeeea94248787d0e4e85947da878c6e67b2b",
  "trash_day": "2026-12-30",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -4571,7 +4573,7 @@
  "idprobe_alert_day": "2026-11-25",
  "lk_day": {
   "d": "2026-12-30",
-  "n": 12
+  "n": 13
  },
  "plan_hist": [
   "Why thoughtful gifts feel better than expensive ones",
@@ -4670,7 +4672,7 @@
  },
  "proj_arch_day": "2026-12-30",
  "name_noted": 1,
- "fail_streak": 48,
+ "fail_streak": 56,
  "cmds_hash": "ad4e62382e",
  "ap": {
   "on": true,
@@ -5416,31 +5418,31 @@
    "day": "2026-12-30",
    "pr": {
     "4": 84,
-    "2": 320,
+    "2": 328,
     "5": 60,
     "3": 36
    },
    "reply": 34,
-   "calls": 500,
-   "fails": 63,
+   "calls": 506,
+   "fails": 66,
    "pf": {
     "gemini": 19,
     "groq": 16,
-    "groqq": 28
+    "groqq": 31
    },
    "pc": {
     "openrouter": 38,
     "gemini": 330,
-    "groq": 66,
-    "groqq": 66
+    "groq": 70,
+    "groqq": 68
    },
    "post": 16,
    "why": {
-    "codex III:XXV: the post does not invite an answer, no knock": 152,
+    "codex III:XXV: the post does not invite an answer, no knock": 156,
     "model chose skip or text invalid": 9,
     "post too short to comment on": 1,
-    "per-author/thread limit": 56,
-    "no valid model output, will retry": 89,
+    "per-author/thread limit": 58,
+    "no valid model output, will retry": 97,
     "author muted": 2,
     "stop-intent guard unavailable, will retry next cycle": 6
    },
@@ -5671,14 +5673,14 @@
   },
   "2026-12-30": {
    "stop": {
-    "n": 289,
-    "no_provider": 116,
+    "n": 299,
+    "no_provider": 118,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 173,
+    "ok": 181,
     "by": {
      "gemini": [
-      105,
+      107,
       0
      ],
      "openrouter": [
@@ -5686,11 +5688,11 @@
       0
      ],
      "groq": [
-      25,
+      29,
       0
      ],
      "groqq": [
-      36,
+      38,
       0
      ]
     }
@@ -5919,16 +5921,16 @@
   },
   "2026-12-30": {
    "стоп-проверка": [
-    289,
-    368338,
-    3981,
-    116
+    299,
+    381568,
+    4165,
+    118
    ],
    "комментарии": [
-    159,
-    2955093,
+    167,
+    3103437,
     13593,
-    91
+    99
    ],
    "проверка текста": [
     168,
@@ -6003,11 +6005,11 @@
   },
   "2026-12-30": {
    "reply": [
-    183,
-    183,
-    132,
+    191,
+    191,
+    137,
     0,
-    257743
+    268639
    ],
    "post": [
     17,
@@ -6062,7 +6064,7 @@
  "legacy_lab_day": "2026-12-30",
  "loop_day": "2026-12-30",
  "distill_day": "2026-12-24",
- "lab_try": "2026123018",
+ "lab_try": "2026123019",
  "lab_repo_on": true,
  "lab_on_day": "2026-12-03",
  "oc": {
@@ -6224,7 +6226,7 @@
    "комментарии": {
     "пустой текст от openrouter": 1,
     "пустой текст от groq": 4,
-    "никто не отвечал": 86
+    "никто не отвечал": 94
    },
    "проверка текста": {
     "никто не отвечал": 106
@@ -6245,7 +6247,7 @@
     "пустой текст от openrouter": 2
    },
    "стоп-проверка": {
-    "никто не отвечал": 116
+    "никто не отвечал": 118
    }
   }
  },
