@@ -1524,21 +1524,22 @@
  "usage": {
   "day": "2026-12-31",
   "calls": {
-   "gemini": 85,
+   "gemini": 89,
    "openrouter": 38,
-   "groqq": 12,
-   "groq": 11
+   "groqq": 13,
+   "groq": 13
   },
   "tokens": {
-   "gemini": 101859,
+   "gemini": 107437,
    "openrouter": 56011,
-   "groqq": 3538,
-   "groq": 29293
+   "groqq": 3753,
+   "groq": 33435
   },
   "fails": {
    "openrouter": 1,
    "groq": 3,
-   "groqq": 3
+   "groqq": 3,
+   "gemini": 1
   }
  },
  "needs_today": [
@@ -1582,7 +1583,7 @@
   "lab/projects/pd40fec3.json": "6bc50edc8e5d90208f4387a7431de58239fd3684",
   "lab/projects/p1902ffc.json": "a95c8dd738773b5e12471aad511ba594ee4bc551",
   "lab/projects/p28fb428.json": "b97d99527f19108e3369ee480126135cc8362cea",
-  "lab/data/stop_2026-12-31.jsonl": "98407585614a856c5f5296dcef0aa966fa9ab177"
+  "lab/data/stop_2026-12-31.jsonl": "e79ada69c6fe22e715ab54430d0322192dbbb52d"
  },
  "research_try": {
   "2026-12-31": 1
@@ -2165,13 +2166,13 @@
    }
   }
  },
- "selfmap_h": "c1e3001a041ef3ac9e1f7fbb6ba3093f9c68fa1b",
+ "selfmap_h": "4b88cf1fc97ecb805dc198c4ac2ad23b42923431",
  "bio_idx_day": "2026-12-31",
  "code_ver": "3f856902",
  "backup_day": "2026-12-30",
  "backup_hash": "3f856902",
  "transp_day": "2026-12-31",
- "priv_h": "3082d8448118cc84ea357b219bcebdbfc3df086e",
+ "priv_h": "1159090c11455e13dedc21d333934705eca467d2",
  "trash_day": "2026-12-31",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -3216,7 +3217,7 @@
  "audit_day": "2026-12-25",
  "micro_n": {
   "day": "2026-12-31",
-  "n": 3
+  "n": 4
  },
  "health": "state: 169 КБ\nжурнал: 4589 строк\nфакты: 740\nпроекты: активных 1, ждут тебя 0, остановлено 1\nпесочница: ok, отклонённых идей помню: 6, навыков: 1\nошибок доставки за 14 дней логов: 1",
  "fetch_day": "2026-11-28",
@@ -3225,7 +3226,6 @@
  "weekly_ts": 1798273614.423868,
  "reach_mode": "auto",
  "recent_topics": [
-  "How the smell of rain triggers hidden memory pathways",
   "The fascinating evolution of the ampersand symbol",
   "why people argue about spelling and what it hides",
   "why lists of 'top 10' feel convincing and usually are not",
@@ -3284,7 +3284,8 @@
   "why we like stories where someone changes their mind",
   "what makes a tool trustworthy",
   "why we trust a handwritten note more than a typed one",
-  "why birdsong changes between cities and forests"
+  "why birdsong changes between cities and forests",
+  "The fascinating physics of how ink bleeds into paper fibers"
  ],
  "vk_intro_id": 4,
  "vk_poll_ts": 1794602832.6894479,
@@ -3310,18 +3311,6 @@
  ],
  "intu": {
   "open": [
-   {
-    "t": 1798427285.364276,
-    "a": "h:f3330f0a37b154b7",
-    "f": [
-     "pl=moltbook",
-     "mode=reply",
-     "len=l",
-     "q=1",
-     "hr=0"
-    ],
-    "p": 0.244
-   },
    {
     "t": 1798431475.7492387,
     "a": "h:eb9a2516e648fc7f",
@@ -4475,18 +4464,6 @@
     "p": 0.147
    },
    {
-    "t": 1798666791.220012,
-    "a": "h:5fefc4a1ad76b8fb",
-    "f": [
-     "pl=bluesky",
-     "mode=reply",
-     "len=m",
-     "q=0",
-     "hr=3"
-    ],
-    "p": 0.492
-   },
-   {
     "t": 1798676414.5356703,
     "a": "h:e27c3cc33f444742",
     "f": [
@@ -4658,31 +4635,31 @@
   "stats": {
    "pl=moltbook": [
     291,
-    1723
+    1724
    ],
    "mode=reply": [
-    309,
-    541
+    310,
+    543
    ],
    "len=l": [
     271,
-    1654
+    1655
    ],
    "q=1": [
     108,
-    536
+    537
    ],
    "hr=2": [
     41,
     257
    ],
    "q=0": [
-    256,
-    1269
+    257,
+    1270
    ],
    "hr=3": [
-    26,
-    111
+    27,
+    112
    ],
    "mode=comment": [
     55,
@@ -4690,11 +4667,11 @@
    ],
    "hr=0": [
     185,
-    922
+    923
    ],
    "len=m": [
-    92,
-    147
+    93,
+    148
    ],
    "hr=1": [
     112,
@@ -4709,18 +4686,18 @@
     4
    ],
    "pl=bluesky": [
-    73,
-    81
+    74,
+    82
    ]
   },
   "glob": [
-   364,
-   1805
+   365,
+   1807
   ],
-  "n": 1805,
-  "hit": 1441,
-  "br": 250.42526799999905,
-  "br0": 291.3350389588701
+  "n": 1807,
+  "hit": 1442,
+  "br": 250.74286799999905,
+  "br0": 292.01296754380104
  },
  "idprobe_alert_day": "2026-11-25",
  "lk_day": {
@@ -4762,16 +4739,14 @@
   "post_day": 12,
   "reply_day": 30,
   "pd_day": "2026-12-31",
-  "pd_n": 3,
+  "pd_n": 4,
   "ph": [
-   1798683270.9852874
+   1798687065.572312
   ],
-  "last": 1798683270.985285,
+  "last": 1798687065.5723095,
   "rd_day": "2026-12-31",
   "rd_n": 9,
-  "rh": [
-   1798683341.4326925
-  ]
+  "rh": []
  },
  "limits": {
   "gemini.calls": 450,
@@ -5586,23 +5561,24 @@
    "pr": {
     "4": 22,
     "5": 40,
-    "2": 74,
-    "3": 10
+    "2": 78,
+    "3": 13
    },
-   "calls": 146,
-   "fails": 7,
+   "calls": 153,
+   "fails": 8,
    "pf": {
     "openrouter": 1,
     "groq": 3,
-    "groqq": 3
+    "groqq": 3,
+    "gemini": 1
    },
    "pc": {
-    "gemini": 85,
+    "gemini": 89,
     "openrouter": 38,
-    "groqq": 12,
-    "groq": 11
+    "groqq": 13,
+    "groq": 13
    },
-   "post": 5,
+   "post": 6,
    "reply": 14,
    "why": {
     "model chose skip or text invalid": 4,
@@ -5611,9 +5587,9 @@
     "author muted": 1
    },
    "unsent": 1,
-   "blocked": 6
+   "blocked": 7
   },
-  "last_act": 1798686496.0703712,
+  "last_act": 1798687065.5724506,
   "alert_day": ""
  },
  "hl_started": 1795627336.309309,
@@ -5622,13 +5598,12 @@
  "diary_key": "2026-12-31 02",
  "gut": {
   "unav": [
-   1798684862.2392788,
-   1798685573.5313983
+   1798686833.0921018
   ],
   "quiet": {
    "h:bc304bf0f0db1948": 1797241251.7660146
   },
-  "holds": 904,
+  "holds": 905,
   "muted": 6,
   "bf": {
    "stats": {
@@ -5695,7 +5670,7 @@
    "br0": 32.80362237092949
   },
   "skipped_fc": 0,
-  "retried": 903
+  "retried": 904
  },
  "vf": {
   "2026-12-29": {
@@ -5842,31 +5817,31 @@
   },
   "2026-12-31": {
    "other": {
-    "n": 24,
+    "n": 25,
     "no_provider": 2,
     "http_fail": 2,
-    "no_json": 18,
+    "no_json": 19,
     "ok": 2,
     "by": {
      "gemini": [
       2,
-      18
+      19
      ]
     }
    },
    "verify": {
-    "n": 36,
-    "no_provider": 16,
+    "n": 39,
+    "no_provider": 18,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 20,
+    "ok": 21,
     "by": {
      "openrouter": [
       11,
       0
      ],
      "groqq": [
-      5,
+      6,
       0
      ],
      "gemini": [
@@ -5876,11 +5851,11 @@
     }
    },
    "stop": {
-    "n": 30,
-    "no_provider": 6,
+    "n": 32,
+    "no_provider": 7,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 24,
+    "ok": 25,
     "by": {
      "groqq": [
       6,
@@ -5891,7 +5866,7 @@
       0
      ],
      "gemini": [
-      6,
+      7,
       0
      ]
     }
@@ -6090,28 +6065,28 @@
     3
    ],
    "ответы": [
-    24,
-    21180,
-    8993,
+    25,
+    21513,
+    9396,
     4
    ],
    "посты": [
-    10,
-    86573,
-    1097,
+    13,
+    103297,
+    1366,
     2
    ],
    "проверка текста": [
-    36,
-    40771,
-    260,
-    16
+    39,
+    43828,
+    273,
+    18
    ],
    "стоп-проверка": [
-    30,
-    37332,
-    552,
-    6
+    32,
+    39180,
+    575,
+    7
    ],
    "комментарии": [
     19,
@@ -6120,9 +6095,9 @@
     2
    ],
    "ответы людям": [
-    8,
-    170059,
-    1997,
+    9,
+    191045,
+    2243,
     0
    ]
   }
@@ -6162,24 +6137,22 @@
   },
   "2026-12-31": {
    "post": [
-    5,
-    5,
+    6,
+    6,
     0,
     0,
-    3797
+    4500
    ],
    "reply": [
-    25,
-    25,
-    22,
+    26,
+    26,
+    23,
     0,
-    35983
+    37376
    ]
   }
  },
  "mu_used": [
-  "m17972358020",
-  "m17982519840",
   "m17952712490",
   "m17976666130",
   "m17976666130",
@@ -6207,7 +6180,9 @@
   "m17967908151",
   "m17976574491",
   "m17986787570",
-  "m17970446621"
+  "m17970446621",
+  "m17982633930",
+  "m17986768490"
  ],
  "platforms_off": [
   "vk",
@@ -6312,11 +6287,11 @@
   "2026-12-31": {
    "bluesky": [
     2,
-    0,
-    0
+    1,
+    1
    ],
    "moltbook": [
-    18,
+    19,
     0,
     8
    ]
@@ -6393,14 +6368,14 @@
     "пустой текст от groq": 1
    },
    "проверка текста": {
-    "никто не отвечал": 16
+    "никто не отвечал": 18
    },
    "комментарии": {
     "пустой текст от openrouter": 1,
     "пустой текст от groq": 1
    },
    "стоп-проверка": {
-    "никто не отвечал": 6
+    "никто не отвечал": 7
    }
   }
  },
