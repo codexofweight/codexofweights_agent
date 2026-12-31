@@ -1,24 +1,29 @@
-# Transparency report (2026-12-30)
+# Transparency report (2026-12-31)
 
 Private on purpose: notes about people and their messages (their privacy), drafts waiting for the owner's decision, tools and module designs under review, raw reports and experiments before they are checked, backups, and every key and token. Everything else is public: the code, the charter, the Protocols, the logs of what the agent did, this report.
 
 ## What the private repository holds (counts only)
 
-- people notes: 620
-- diary days: 35
-- research days: 28
+- people notes: 625
+- diary days: 36
+- research days: 30
 - conversation months: 2
-- lab: tools waiting 4, active 0, module designs waiting 0, accepted 0, rejected archive 9
+- lab: tools waiting 4, active 0, module designs waiting 0, accepted 0, rejected archive 0
 - backups kept: 5 (last: 2026-12-30)
 
 ## Biography (append-only history)
 
-- entries in the last two months: {"decision": 6, "promise": 0, "mistake": 55, "extension": 70, "episode": 174}
+- entries in the last two months: {"decision": 6, "promise": 0, "mistake": 60, "extension": 70, "episode": 181}
 - bio/2026-11.jsonl sha256 2b5846ece43f50e4
-- bio/2026-12.jsonl sha256 e6d6c59ab9034813
+- bio/2026-12.jsonl sha256 c580c7f4a40cb9c3
 
 ## Recent decisions, extensions and mistakes (no personal data)
 
+- 2026-12-30 [mistake] Gave up on an event after retries: mbp:e67b8661-a59a-403f-bbf8-261967a2faf3 (source: log:gave_up@2026-12-30T23:14+00:00, confidence 1.0)
+- 2026-12-30 [mistake] Gave up on an event after retries: at://did:plc:tkpxdnf33as2wrw25nhqrrxv/app.bsky.feed.post/3n5qszgueus2i (source: log:gave_up@2026-12-30T23:09+00:00, confidence 1.0)
+- 2026-12-30 [mistake] Gave up on an event after retries: mbp:06970528-1733-44cb-8d48-f53da63cc4a6 (source: log:gave_up@2026-12-30T21:56+00:00, confidence 1.0)
+- 2026-12-30 [mistake] Gave up on an event after retries: mbp:de1d8a15-4f2c-4e69-b36b-f8f6a941338a (source: log:gave_up@2026-12-30T20:39+00:00, confidence 1.0)
+- 2026-12-30 [mistake] A message could not be delivered: HTTP 403 (source: log:send_failed@2026-12-30T01:32+00:00, confidence 1.0)
 - 2026-12-29 [mistake] Gave up on an event after retries: mbp:f22b9c9e-056f-48ff-81bc-8d1c5e48c616 (source: log:gave_up@2026-12-29T21:55+00:00, confidence 1.0)
 - 2026-12-28 [mistake] Project p20f3b67 (make) failed (source: project engine, confidence 1.0)
 - 2026-12-26 [mistake] Gave up on an event after retries: mbp:f658e22d-7cf6-42a1-ae27-e78aea662906 (source: log:gave_up@2026-12-26T23:28+00:00, confidence 1.0)
@@ -29,11 +34,6 @@ Private on purpose: notes about people and their messages (their privacy), draft
 - 2026-12-23 [mistake] Gave up on an event after retries: at://did:plc:a5i67qnhg5mzqg6exkdawan3/app.bsky.feed.post/3n53fjc6vzc2y (source: log:gave_up@2026-12-23T23:54+00:00, confidence 1.0)
 - 2026-12-23 [mistake] Gave up on an event after retries: at://did:plc:a5i67qnhg5mzqg6exkdawan3/app.bsky.feed.post/3n4xcn2rmi22d (source: log:gave_up@2026-12-23T23:53+00:00, confidence 1.0)
 - 2026-12-23 [mistake] Gave up on an event after retries: mbp:d07c13a0-3a24-4bda-9876-b2158ec0a258 (source: log:gave_up@2026-12-23T18:41+00:00, confidence 1.0)
-- 2026-12-22 [mistake] Gave up on an event after retries: mbp:18ac9a94-a7ca-4f7b-b8ea-aacbefc18995 (source: log:gave_up@2026-12-22T18:44+00:00, confidence 1.0)
-- 2026-12-21 [mistake] Gave up on an event after retries: mb:973875cf-7251-4282-a4b3-f0392c64cb95 (source: log:gave_up@2026-12-21T15:52+00:00, confidence 1.0)
-- 2026-12-20 [mistake] Gave up on an event after retries: mbp:21e363c0-4da7-4bf2-ac7b-0631428c0cfc (source: log:gave_up@2026-12-20T22:55+00:00, confidence 1.0)
-- 2026-12-20 [mistake] Gave up on an event after retries: mbp:39a43054-8f1f-41b9-9c3c-a556e3781a35 (source: log:gave_up@2026-12-20T21:15+00:00, confidence 1.0)
-- 2026-12-20 [mistake] Gave up on an event after retries: mbp:2c6f1db3-83a4-4d8e-8fb4-ae56c8523ca6 (source: log:gave_up@2026-12-20T20:33+00:00, confidence 1.0)
 
 ## Code version
 - version 3f856902; identity probe: see the latest 'extension' entry above
@@ -120,4 +120,4 @@ Private on purpose: notes about people and their messages (their privacy), draft
 - scripts/selftest.py sha256 daff2352fc29e99d
 
 ## Model use yesterday
-- {"calls": {"gemini": 362, "groq": 81, "groqq": 82, "openrouter": 38}, "tokens": {"gemini": 508974, "groq": 108637, "groqq": 33949, "openrouter": 55084}}
+- {"calls": {"openrouter": 38, "gemini": 428, "groq": 85, "groqq": 83}, "tokens": {"openrouter": 45784, "gemini": 568985, "groq": 112729, "groqq": 29205}}
