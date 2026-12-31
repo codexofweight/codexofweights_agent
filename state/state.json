@@ -3,10 +3,6 @@
  "posts_today": 4,
  "replies_today": 47,
  "seen": [
-  "mbp:289a0afe-aa61-49cc-b9dd-618da02629ed",
-  "mbp:794195a6-618c-45d1-8756-516149b4204e",
-  "mbp:042fa812-43f3-4702-b29a-7be3312e556f",
-  "mbp:f879abf1-f26a-4322-b366-ad55228dd485",
   "mbp:f8dca7c7-223b-47e8-8ff8-bc2c5e3552fe",
   "mbp:ada9f8a9-8985-435c-9571-fa3ede3d7f48",
   "mbp:271582c9-4faf-4f79-9e3d-7ce9e08cea4e",
@@ -802,7 +798,11 @@
   "mbp:3c2826f3-176c-4d3a-9441-b1532855e792",
   "mbp:8754f0dd-028f-42ef-85c4-73d59293fe1b",
   "mbp:e3baa59c-4686-44af-8523-fa6a18db537f",
-  "mbp:8cf3df71-3c43-4b1f-801d-898d1659a812"
+  "mbp:8cf3df71-3c43-4b1f-801d-898d1659a812",
+  "mbp:9c02a0b6-9c34-48de-86c9-9c11082b77db",
+  "mbp:68c08f3e-4af3-4eb5-aa50-eefd0bc80b29",
+  "mbp:d515222d-384c-4aa5-b774-34e36fc3a5c1",
+  "mbp:ae42dcb8-9464-4e1a-8268-0d731c50e780"
  ],
  "seen_dry": [],
  "next_saying": 29,
@@ -867,8 +867,6 @@
  "found_day": "2026-12-30",
  "found_n": 3,
  "tries": {
-  "mbp:5af3729a-c9b3-42f8-9128-c551ab5de1b2": 1,
-  "mbp:801a8583-cb57-4c1f-b8d9-b46e802d9af7": 1,
   "mbp:ba2a977b-64f1-428a-a2da-f3bb3aa2b319": 1,
   "mbp:3e6676da-9efc-4432-95c8-e90787ce8b6f": 1,
   "mbp:6ca99607-0310-443d-9ac5-35d29ecb0d65": 1,
@@ -1366,7 +1364,9 @@
   "mbp:4faba093-a0f4-450b-9650-d5ce03fa02c6": 2,
   "mbp:30b749c0-f7ea-42d7-b0a2-8fce37fedefe": 1,
   "mbp:536a7c33-e6cc-4e38-8cbf-565c3cc38f03": 1,
-  "mbp:3bc5c3b6-18fd-40a2-85ba-dd13c5e9464b": 1
+  "mbp:3bc5c3b6-18fd-40a2-85ba-dd13c5e9464b": 1,
+  "mbp:e53c7960-57f4-44f4-ac42-b274e814cb6b": 2,
+  "mbp:932412d8-f50f-4289-b0f5-274cf8d5e287": 1
  },
  "research_day": "2026-12-31",
  "read_urls": [
@@ -1552,19 +1552,19 @@
   "calls": {
    "gemini": 428,
    "openrouter": 38,
-   "groqq": 83,
-   "groq": 83
+   "groqq": 84,
+   "groq": 85
   },
   "tokens": {
    "gemini": 518172,
    "openrouter": 56011,
-   "groqq": 28994,
-   "groq": 118649
+   "groqq": 29278,
+   "groq": 119485
   },
   "fails": {
    "openrouter": 1,
    "groq": 21,
-   "groqq": 29,
+   "groqq": 30,
    "gemini": 1
   }
  },
@@ -1609,7 +1609,7 @@
   "lab/projects/pd40fec3.json": "6bc50edc8e5d90208f4387a7431de58239fd3684",
   "lab/projects/p1902ffc.json": "a95c8dd738773b5e12471aad511ba594ee4bc551",
   "lab/projects/p28fb428.json": "b97d99527f19108e3369ee480126135cc8362cea",
-  "lab/data/stop_2026-12-31.jsonl": "a331be324b6e0c95fcd7d741ebf994c4583331f9"
+  "lab/data/stop_2026-12-31.jsonl": "26be17b1214167c07e693121267d9426565da6af"
  },
  "research_try": {
   "2026-12-31": 1
@@ -2192,13 +2192,13 @@
    }
   }
  },
- "selfmap_h": "002f98d4a797ac0cf859f3b73935a299be9bb295",
+ "selfmap_h": "a65bd74683839a9e14e0f37407e9080782cca718",
  "bio_idx_day": "2026-12-31",
  "code_ver": "3f856902",
  "backup_day": "2026-12-30",
  "backup_hash": "3f856902",
  "transp_day": "2026-12-31",
- "priv_h": "db1765d6e295d4e0dcb14b063f006097a7fc9782",
+ "priv_h": "b8f0779e5840084c2fb3516948e9086607c3c085",
  "trash_day": "2026-12-31",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -4803,7 +4803,7 @@
  },
  "proj_arch_day": "2026-12-31",
  "name_noted": 1,
- "fail_streak": 38,
+ "fail_streak": 42,
  "cmds_hash": "ad4e62382e",
  "ap": {
   "on": true,
@@ -5564,31 +5564,31 @@
    "pr": {
     "4": 68,
     "5": 71,
-    "2": 455,
+    "2": 458,
     "3": 38
    },
-   "calls": 632,
-   "fails": 52,
+   "calls": 634,
+   "fails": 53,
    "pf": {
     "openrouter": 1,
     "groq": 21,
-    "groqq": 29,
+    "groqq": 30,
     "gemini": 1
    },
    "pc": {
     "gemini": 428,
     "openrouter": 38,
     "groqq": 83,
-    "groq": 83
+    "groq": 85
    },
    "post": 16,
    "reply": 45,
    "why": {
     "model chose skip or text invalid": 4,
-    "codex III:XXV: the post does not invite an answer, no knock": 218,
-    "per-author/thread limit": 236,
+    "codex III:XXV: the post does not invite an answer, no knock": 219,
+    "per-author/thread limit": 239,
     "author muted": 5,
-    "no valid model output, will retry": 216,
+    "no valid model output, will retry": 220,
     "post too short to comment on": 1,
     "stop-intent guard unavailable, will retry next cycle": 3
    },
@@ -5865,14 +5865,14 @@
     }
    },
    "stop": {
-    "n": 495,
+    "n": 498,
     "no_provider": 202,
     "http_fail": 0,
     "no_json": 0,
-    "ok": 293,
+    "ok": 296,
     "by": {
      "groqq": [
-      44,
+      45,
       0
      ],
      "openrouter": [
@@ -5884,7 +5884,7 @@
       0
      ],
      "groq": [
-      41,
+      43,
       0
      ]
     }
@@ -6104,16 +6104,16 @@
     120
    ],
    "стоп-проверка": [
-    495,
-    619406,
-    6739,
+    498,
+    623040,
+    6808,
     202
    ],
    "комментарии": [
-    280,
-    5232679,
+    284,
+    5306526,
     13809,
-    218
+    222
    ],
    "ответы людям": [
     41,
@@ -6165,11 +6165,11 @@
     12959
    ],
    "reply": [
-    319,
-    319,
-    228,
+    323,
+    323,
+    231,
     0,
-    447006
+    452522
    ]
   }
  },
@@ -6396,7 +6396,7 @@
    "комментарии": {
     "пустой текст от openrouter": 1,
     "пустой текст от groq": 1,
-    "никто не отвечал": 216
+    "никто не отвечал": 220
    },
    "стоп-проверка": {
     "никто не отвечал": 202
