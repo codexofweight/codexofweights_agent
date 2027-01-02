@@ -3,8 +3,6 @@
  "posts_today": 3,
  "replies_today": 27,
  "seen": [
-  "mbp:bf78a737-2267-449d-9203-61353ac45023",
-  "mbp:b51e3866-8eed-4c38-840f-58aa3e1b3b55",
   "mbp:b27df6c1-9344-439a-994b-f2afda4669c9",
   "mbp:707e413d-85c5-457a-ba6d-c5939725f1ad",
   "mbp:b1f02647-48bf-4368-97d5-3d223261ab9b",
@@ -802,7 +800,9 @@
   "mbp:dfcf1543-79d1-4ef4-9dbd-b24123b2b1ff",
   "mbp:fe8259b4-cf3a-41db-8cfd-afb8d3fbe3cd",
   "at://did:plc:5iomdl3hmaatayu2juaijoj3/app.bsky.feed.post/3n64aevdgfg27",
-  "at://did:plc:gs5at52c5lpupisj55l44qae/app.bsky.feed.post/3n64alyghns2y"
+  "at://did:plc:gs5at52c5lpupisj55l44qae/app.bsky.feed.post/3n64alyghns2y",
+  "at://did:plc:bo4n3qtuwni2js62hj6tspqm/app.bsky.feed.post/3n64bryr3o326",
+  "at://did:plc:bo4n3qtuwni2js62hj6tspqm/app.bsky.feed.post/3n64cdunv7l2v"
  ],
  "seen_dry": [],
  "next_saying": 30,
@@ -1537,13 +1537,13 @@
   "day": "2027-01-02",
   "calls": {
    "openrouter": 38,
-   "gemini": 184,
+   "gemini": 185,
    "groqq": 33,
    "groq": 32
   },
   "tokens": {
    "openrouter": 55304,
-   "gemini": 304207,
+   "gemini": 309207,
    "groqq": 11761,
    "groq": 55755
   },
@@ -2211,13 +2211,13 @@
    }
   }
  },
- "selfmap_h": "75a7d14394e4e1c710137be5d96ff2c05fa54472",
+ "selfmap_h": "1e61f12538b0d74d3fff28e259b0717a2f3723b1",
  "bio_idx_day": "2027-01-02",
  "code_ver": "3f856902",
  "backup_day": "2026-12-30",
  "backup_hash": "3f856902",
  "transp_day": "2027-01-02",
- "priv_h": "8c103f330d2434b1afc3ea88182d8f5a196fbd08",
+ "priv_h": "62f4aa310dd94b0ab42b171f2ed74ee214a785e5",
  "trash_day": "2027-01-02",
  "need_hist": {
   "A text_check tool to pre-screen my drafts for potential trig": {
@@ -4772,7 +4772,7 @@
  },
  "proj_arch_day": "2027-01-02",
  "name_noted": 1,
- "fail_streak": 1,
+ "fail_streak": 2,
  "cmds_hash": "ad4e62382e",
  "ap": {
   "on": true,
@@ -5550,10 +5550,10 @@
    "pr": {
     "4": 33,
     "5": 61,
-    "2": 168,
+    "2": 169,
     "3": 25
    },
-   "calls": 287,
+   "calls": 288,
    "fails": 16,
    "pf": {
     "groqq": 8,
@@ -5561,20 +5561,20 @@
    },
    "pc": {
     "openrouter": 38,
-    "gemini": 184,
+    "gemini": 185,
     "groqq": 33,
     "groq": 32
    },
    "post": 11,
    "why": {
     "no valid model output, will retry": 2,
-    "per-author/thread limit": 9,
+    "per-author/thread limit": 11,
     "codex III:XXV: the post does not invite an answer, no knock": 25,
     "post too short to comment on": 5,
     "model chose skip or text invalid": 1
    },
    "reply": 25,
-   "blocked": 27,
+   "blocked": 28,
    "unsent": 2
   },
   "last_act": 1798877979.7755284,
@@ -5586,12 +5586,13 @@
  "diary_key": "2027-01-02 08",
  "gut": {
   "unav": [
-   1798878035.968903
+   1798878035.968903,
+   1798878712.4146156
   ],
   "quiet": {
    "h:bc304bf0f0db1948": 1797241251.7660146
   },
-  "holds": 1037,
+  "holds": 1038,
   "muted": 6,
   "bf": {
    "stats": {
@@ -5658,7 +5659,7 @@
    "br0": 34.76930380935457
   },
   "skipped_fc": 0,
-  "retried": 1036
+  "retried": 1037
  },
  "vf": {
   "2026-12-31": {
@@ -5814,8 +5815,8 @@
     }
    },
    "verify": {
-    "n": 115,
-    "no_provider": 71,
+    "n": 117,
+    "no_provider": 73,
     "http_fail": 0,
     "no_json": 0,
     "ok": 44,
@@ -6072,10 +6073,10 @@
     2
    ],
    "проверка текста": [
-    115,
-    123061,
+    117,
+    125447,
     572,
-    71
+    73
    ],
    "стоп-проверка": [
     78,
@@ -6084,9 +6085,9 @@
     26
    ],
    "ответы людям": [
-    37,
-    781666,
-    9149,
+    38,
+    802947,
+    9418,
     0
    ],
    "комментарии": [
@@ -6139,11 +6140,11 @@
     8554
    ],
    "reply": [
-    57,
-    57,
+    58,
+    58,
     42,
     0,
-    79525
+    80736
    ]
   }
  },
@@ -6287,7 +6288,7 @@
    "moltbook": [
     25,
     5,
-    18
+    19
    ]
   }
  },
@@ -6368,14 +6369,14 @@
     "пустой текст от openrouter": 2
    },
    "проверка текста": {
-    "никто не отвечал": 71
+    "никто не отвечал": 73
    },
    "стоп-проверка": {
     "никто не отвечал": 26
    }
   }
  },
- "oc_miss": 658,
+ "oc_miss": 659,
  "oc_miss_day": "2027-01-02",
  "econ_day": "2027-01-01",
  "cx_exam_try": "2027-01-02",
