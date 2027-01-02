@@ -1515,18 +1515,19 @@
   "day": "2027-01-02",
   "calls": {
    "openrouter": 24,
-   "gemini": 13,
+   "gemini": 15,
    "groqq": 4,
    "groq": 4
   },
   "tokens": {
    "openrouter": 40925,
-   "gemini": 8126,
+   "gemini": 8823,
    "groqq": 4075,
    "groq": 9853
   },
   "fails": {
-   "groqq": 1
+   "groqq": 1,
+   "groq": 1
   }
  },
  "needs_today": [],
@@ -1555,9 +1556,10 @@
   "lab/tools_pending/jargon_filter_guard.json": "fea213179af345df863523c3f54d6abbbc20166b",
   "lab/projects/pd3599d9.json": "952aa6d4364895bf93e66ceb1a40f712f1be0bb9",
   "lab/data/stop_2027-01-01.jsonl": "8a9c004dab79b96e63bf22799c998c57045358f1",
-  "lab/projects/p7772478.json": "6a21314d158ad75781f2add17d1ade167a894c7d",
+  "lab/projects/p7772478.json": "c0f7d60b570842645ad58046eb5066d3d4d95d5c",
   "lab/projects_archive/pcdaedfe.json": "091d78c26f26637b26fecb3554da8883409ea0eb",
-  "lab/journal/2027-01.jsonl": "d7af7c724c181bd58c343b58ce1307cc826c7091"
+  "lab/journal/2027-01.jsonl": "d7af7c724c181bd58c343b58ce1307cc826c7091",
+  "lab/projects/pd684a78.json": "1b268bd62e7c4d5e8cc4fb93d04761960d22e69f"
  },
  "research_try": {
   "2027-01-02": 1
@@ -2187,7 +2189,7 @@
    }
   }
  },
- "selfmap_h": "310cc1318b937bc3755ff0a7b16bb78c1863ad1b",
+ "selfmap_h": "4614bb9a0208406c5d8c50ba9d0e0516b2cd7950",
  "bio_idx_day": "2027-01-02",
  "code_ver": "3f856902",
  "backup_day": "2026-12-30",
@@ -4782,8 +4784,6 @@
  },
  "kb_set": true,
  "dev_log": [
-  "2026-12-28 start: по радару новых идей",
-  "2026-12-28 radar: ничего подходящего",
   "2026-12-28 ничего подходящего: radar: fresh research and tools that fit the agent",
   "2026-12-29 start: по своей нужде «Implement the daily_summary_report tool to analyze my output patterns…»",
   "2026-12-29 ничего подходящего: Implement the daily_summary_report tool to analyze my output patterns and block frequency.",
@@ -4795,7 +4795,9 @@
   "2027-01-01 start: по радару новых идей",
   "2027-01-01 radar: идея: When a Second Look Helps Tool-Using Agents: Timing and Information in Pre-Execution Checks",
   "2027-01-01 ничего подходящего: a pre-execution validation module for verifying tool call parameters against a schema",
-  "2027-01-02 start: по радару новых идей"
+  "2027-01-02 start: по радару новых идей",
+  "2027-01-02 radar: идея: Retrieve, Expand, Decide: A Modular Design Framework for Long-Term Memory Access",
+  "2027-01-02 ничего подходящего: a simple local key-value store for long-term memory management"
  ],
  "stop_guard_fail": {
   "mbp:e3af5bff-6b88-42d9-8ba5-9f8147b2694d": 1796064267.7865,
@@ -5002,7 +5004,8 @@
   "9d51f6da24": "2026-12-29",
   "a4a6a78c06": "2026-12-30",
   "b49ee825dd": "2026-12-31",
-  "4b682495aa": "2027-01-01"
+  "4b682495aa": "2027-01-01",
+  "b98be40081": "2027-01-02"
  },
  "post_rest_until": 1798456320.6700742,
  "hl": {
@@ -5535,19 +5538,20 @@
   "cur": {
    "day": "2027-01-02",
    "pr": {
-    "4": 9,
+    "4": 11,
     "5": 16,
     "2": 15,
     "3": 5
    },
-   "calls": 45,
-   "fails": 1,
+   "calls": 47,
+   "fails": 2,
    "pf": {
-    "groqq": 1
+    "groqq": 1,
+    "groq": 1
    },
    "pc": {
     "openrouter": 24,
-    "gemini": 13,
+    "gemini": 15,
     "groqq": 4,
     "groq": 4
    },
@@ -5991,9 +5995,9 @@
   },
   "2027-01-02": {
    "поиск и чтение": [
-    9,
-    59169,
-    1157,
+    11,
+    61748,
+    1362,
     4
    ],
    "инструменты и память": [
