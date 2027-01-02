@@ -1,24 +1,25 @@
-# Transparency report (2027-01-01)
+# Transparency report (2027-01-02)
 
 Private on purpose: notes about people and their messages (their privacy), drafts waiting for the owner's decision, tools and module designs under review, raw reports and experiments before they are checked, backups, and every key and token. Everything else is public: the code, the charter, the Protocols, the logs of what the agent did, this report.
 
 ## What the private repository holds (counts only)
 
-- people notes: 634
-- diary days: 37
-- research days: 31
-- conversation months: 2
-- lab: tools waiting 2, active 0, module designs waiting 0, accepted 0, rejected archive 2
+- people notes: 644
+- diary days: 38
+- research days: 32
+- conversation months: 3
+- lab: tools waiting 2, active 0, module designs waiting 0, accepted 0, rejected archive 4
 - backups kept: 5 (last: 2026-12-30)
 
 ## Biography (append-only history)
 
-- entries in the last two months: {"decision": 1, "promise": 0, "mistake": 46, "extension": 3, "episode": 129}
+- entries in the last two months: {"decision": 1, "promise": 0, "mistake": 46, "extension": 4, "episode": 133}
 - bio/2026-12.jsonl sha256 423669d648cfbc7d
-- bio/2027-01.jsonl sha256 7375821e76a52f3b
+- bio/2027-01.jsonl sha256 b2b214b5afb21c04
 
 ## Recent decisions, extensions and mistakes (no personal data)
 
+- 2027-01-01 [extension] Proposed tool jargon_filter_guard (text_check) (source: log:tool_proposed@2027-01-01T00:10+00:00, confidence 1.0)
 - 2026-12-30 [mistake] Gave up on an event after retries: mbp:e67b8661-a59a-403f-bbf8-261967a2faf3 (source: log:gave_up@2026-12-30T23:14+00:00, confidence 1.0)
 - 2026-12-30 [mistake] Gave up on an event after retries: at://did:plc:tkpxdnf33as2wrw25nhqrrxv/app.bsky.feed.post/3n5qszgueus2i (source: log:gave_up@2026-12-30T23:09+00:00, confidence 1.0)
 - 2026-12-30 [mistake] Gave up on an event after retries: mbp:06970528-1733-44cb-8d48-f53da63cc4a6 (source: log:gave_up@2026-12-30T21:56+00:00, confidence 1.0)
@@ -33,7 +34,6 @@ Private on purpose: notes about people and their messages (their privacy), draft
 - 2026-12-25 [mistake] Gave up on an event after retries: mbp:56fd7f4d-51f3-48b3-b323-f2b151e0e6ab (source: log:gave_up@2026-12-25T20:47+00:00, confidence 1.0)
 - 2026-12-23 [mistake] Gave up on an event after retries: at://did:plc:a5i67qnhg5mzqg6exkdawan3/app.bsky.feed.post/3n53fjc6vzc2y (source: log:gave_up@2026-12-23T23:54+00:00, confidence 1.0)
 - 2026-12-23 [mistake] Gave up on an event after retries: at://did:plc:a5i67qnhg5mzqg6exkdawan3/app.bsky.feed.post/3n4xcn2rmi22d (source: log:gave_up@2026-12-23T23:53+00:00, confidence 1.0)
-- 2026-12-23 [mistake] Gave up on an event after retries: mbp:d07c13a0-3a24-4bda-9876-b2158ec0a258 (source: log:gave_up@2026-12-23T18:41+00:00, confidence 1.0)
 
 ## Code version
 - version 3f856902; identity probe: see the latest 'extension' entry above
@@ -120,4 +120,4 @@ Private on purpose: notes about people and their messages (their privacy), draft
 - scripts/selftest.py sha256 daff2352fc29e99d
 
 ## Model use yesterday
-- {"calls": {"gemini": 428, "openrouter": 38, "groqq": 86, "groq": 87}, "tokens": {"gemini": 518172, "openrouter": 56011, "groqq": 29960, "groq": 120333}}
+- {"calls": {"groqq": 85, "openrouter": 38, "gemini": 428, "groq": 81}, "tokens": {"groqq": 33559, "openrouter": 32491, "gemini": 598115, "groq": 114928}}
